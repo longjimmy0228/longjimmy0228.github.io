@@ -1,80 +1,282 @@
 <!DOCTYPE html>
 <html lang="zh-Hant"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>序壹咖啡 Prologue One</title>
+<title>序壹咖啡 Prologue One｜溫州街的一人義式小館</title>
+<meta name="description" content="序壹咖啡，溫州街 74 巷裡的一人義式小館。煙花女義大利麵、奶油蒜蝦、墨魚燉飯，還有店狗陪你吃飯。">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;600;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;600;900&family=Cormorant+Garamond:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light;--g:#1f3a2e;--paper:#ffffff;--ink:#1b1b1b;--mut:#5b6560;--gold:#c9a227}
+:root{color-scheme:light;--g:#1f3a2e;--g2:#2c4d3e;--paper:#fbf8f1;--ink:#1b1b1b;--mut:#5b6560;--gold:#c9a227;--wood:#c98d4f;--tom:#c4472f;--line:#ded7c6}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.9 "Noto Serif TC",serif;overflow-x:clip}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.95 "Noto Serif TC",serif;overflow-x:clip}
 a{color:inherit}
-#bar{position:fixed;top:0;left:0;height:4px;background:var(--gold);width:0;z-index:10}
-.tag{position:fixed;left:12px;top:14px;z-index:9;background:var(--gold);color:var(--g);font-size:13px;padding:2px 10px;font-weight:600}
-.cover{min-height:100vh;background:var(--g);color:#fff;display:grid;place-items:center;text-align:center;padding:60px 16px;position:relative}
-.cover h1{font-weight:900;font-size:clamp(48px,9vw,104px);line-height:1;margin:0;letter-spacing:.06em}
-.cover .sub{letter-spacing:.4em;font-size:15px;opacity:.8;margin-top:18px}
-.cover p{max-width:24em;margin:30px auto 0;opacity:.9}
-.frame{position:absolute;inset:18px;border:1px solid rgba(255,255,255,.35);pointer-events:none}
-.ch{max-width:1100px;margin:auto;padding:120px clamp(16px,5vw,56px);display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:40px}
-.ch .no{font-weight:900;font-size:clamp(80px,12vw,150px);line-height:.9;color:var(--g);opacity:.12;position:sticky;top:90px;align-self:start;transition:transform .2s linear}
-.ch h2{font-weight:900;font-size:clamp(30px,4.6vw,48px);line-height:1.2;margin:0 0 6px;color:var(--g)}
-.ch .k{color:var(--gold);font-weight:600;letter-spacing:.2em;font-size:14px}
-.ln{opacity:0;transform:translateY(16px);transition:opacity .7s,transform .7s}
+svg{display:block}
+.en{font-family:"Cormorant Garamond",serif;font-style:italic;letter-spacing:.05em}
+#bar{position:fixed;top:0;left:0;height:3px;background:var(--gold);width:0;z-index:40}
+.tag{position:fixed;left:12px;bottom:12px;z-index:30;background:var(--gold);color:var(--g);font-size:12px;padding:3px 12px;font-weight:600}
+#pg{position:fixed;right:16px;bottom:14px;z-index:30;font-size:13px;color:var(--mut);font-family:"Cormorant Garamond",serif;font-style:italic;letter-spacing:.08em;background:rgba(251,248,241,.85);padding:2px 10px}
+/* cover */
+.coverwrap{height:180vh;position:relative;background:#16291f}
+.cover{position:sticky;top:0;height:100vh;display:grid;place-items:center;perspective:1600px;overflow:hidden}
+.book{position:relative;width:min(560px,86vw);height:min(78vh,720px);perspective:1800px}
+.face{position:absolute;inset:0;background:var(--g);color:#fff;display:grid;place-items:center;text-align:center;padding:40px 24px;box-shadow:0 30px 60px rgba(0,0,0,.45);backface-visibility:hidden;transform-origin:left center;will-change:transform;z-index:2}
+.face::before{content:"";position:absolute;inset:16px;border:1px solid rgba(201,162,39,.7)}
+.face::after{content:"";position:absolute;inset:22px;border:1px solid rgba(201,162,39,.3)}
+.face h1{font-weight:900;font-size:clamp(64px,13vw,120px);line-height:1;margin:0;letter-spacing:.1em}
+.face .sub{letter-spacing:.4em;font-size:14px;color:var(--gold);margin-top:18px}
+.face p{max-width:20em;margin:28px auto 0;opacity:.88;font-size:16px}
+.face small{display:block;margin-top:34px;font-size:12px;letter-spacing:.3em;opacity:.6}
+.inside{position:absolute;inset:0;background:var(--paper);display:grid;place-items:center;text-align:center;padding:40px 30px;box-shadow:0 30px 60px rgba(0,0,0,.45)}
+.inside h2{font-size:clamp(26px,4vw,36px);margin:0 0 18px;color:var(--g)}
+.toc{list-style:none;margin:0 auto;padding:0;max-width:330px;text-align:left}
+.toc li{display:flex;gap:10px;align-items:baseline;padding:6px 0}
+.toc a{text-decoration:none;display:flex;gap:10px;align-items:baseline;width:100%}
+.toc b{color:var(--gold);width:1.6em;flex:none}
+.toc i{flex:1;border-bottom:1px dotted #b8b09d;transform:translateY(-6px)}
+.toc span.p{font-family:"Cormorant Garamond",serif;font-style:italic;color:var(--mut)}
+/* chapters */
+.ch{max-width:1100px;margin:auto;padding:120px clamp(16px,5vw,56px);display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr);gap:40px}
+.no{font-weight:900;font-size:clamp(80px,12vw,150px);line-height:.9;color:var(--g);opacity:.12;position:sticky;top:90px;align-self:start}
+.ch h2{font-weight:900;font-size:clamp(30px,4.6vw,48px);line-height:1.25;margin:0 0 10px;color:var(--g)}
+.k{color:var(--gold);font-weight:600;letter-spacing:.25em;font-size:13px}
+.ln{opacity:0;transform:translateY(16px);transition:opacity .8s,transform .8s}
 .ln.in{opacity:1;transform:none}
-.menu{list-style:none;padding:0;margin:30px 0 0}
-.menu li{display:flex;gap:12px;align-items:baseline;padding:14px 0;border-bottom:1px dashed #c9d2cd}
-.menu li span:first-child{font-weight:600;font-size:19px}
-.menu li i{flex:1;border-bottom:1px dotted #9aa5a0;transform:translateY(-6px)}
-.menu li span:last-child{color:var(--mut);font-size:14px}
-.green{background:var(--g);color:#fff}
-.green .ch h2,.green .ch .no{color:#fff}
-.dogs{width:100%;max-width:520px;margin-top:26px}
-.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;margin-top:24px}
-.rules div{border:1px solid #c9d2cd;padding:18px}
-.rules b{display:block;font-size:22px;color:var(--g)}
-dl{display:grid;grid-template-columns:5em minmax(0,1fr);gap:10px;margin:20px 0 0}dt{color:#bcd0c6}dd{margin:0}
-.btn{display:inline-block;margin-top:24px;border:1px solid #fff;padding:12px 26px;text-decoration:none}
-footer{text-align:center;padding:40px 16px 70px;color:var(--mut);font-size:14px}
-@media(max-width:760px){.ch{grid-template-columns:minmax(0,1fr);gap:0}.ch .no{position:static;font-size:72px}}
-@media(prefers-reduced-motion:reduce){.ln{opacity:1;transform:none;transition:none}}
+.drop::first-letter{float:left;font-size:3.3em;line-height:.9;font-weight:900;color:var(--g);margin:.08em .12em 0 0}
+.green{background:var(--g);color:#eef2ec}
+.green .ch h2,.green .no{color:#fff}
+.green .mut{color:#bcd0c6}
+/* one plate timeline */
+.platewrap{height:280vh;position:relative}
+.platestage{position:sticky;top:0;height:100vh;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,60px);align-items:center;max-width:1100px;margin:auto;padding:60px clamp(16px,5vw,56px) 20px}
+.platestage svg{width:100%;max-width:440px;justify-self:center}
+.hand{transform-origin:160px 160px;transition:transform .3s linear}
+.pp{opacity:0;transition:opacity .6s,transform .6s cubic-bezier(.2,1.3,.4,1);transform:scale(.6);transform-box:fill-box;transform-origin:center}
+.pp.on{opacity:1;transform:none}
+.tl{list-style:none;margin:20px 0 0;padding:0;border-left:2px solid var(--line)}
+.tl li{position:relative;padding:6px 0 6px 22px;opacity:.3;transition:opacity .4s}
+.tl li::before{content:"";position:absolute;left:-7px;top:16px;width:12px;height:12px;border-radius:50%;background:var(--paper);border:2px solid var(--line);transition:background .3s,border-color .3s}
+.tl li.on{opacity:1}
+.tl li.on::before{background:var(--tom);border-color:var(--tom)}
+.tl b{display:block;font-size:18px;color:var(--g)}
+.tl small{color:var(--mut);font-size:14px}
+.who{margin-top:16px;font-size:15px;color:var(--mut)}
+/* menu */
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:28px 0 10px;border-bottom:1px solid var(--line)}
+.tabs button{font:inherit;font-size:16px;font-weight:600;border:0;background:none;color:var(--mut);padding:10px 16px;cursor:pointer;border-bottom:3px solid transparent;margin-bottom:-1px}
+.tabs button[aria-selected=true]{color:var(--g);border-color:var(--gold)}
+.panel{display:none}
+.panel.show{display:block;animation:fade .5s}
+@keyframes fade{from{opacity:0;transform:translateY(10px)}}
+.menu{list-style:none;padding:0;margin:0}
+.menu li{padding:18px 0;border-bottom:1px dashed var(--line)}
+.menu .row{display:flex;gap:12px;align-items:baseline}
+.menu .row span:first-child{font-weight:600;font-size:20px}
+.menu .row i{flex:1;border-bottom:1px dotted #a9a291;transform:translateY(-6px)}
+.menu .row span:last-child{color:var(--mut);font-size:13px;white-space:nowrap}
+.menu p{margin:2px 0 0;color:var(--mut);font-size:15px;line-height:1.75}
+.star{display:inline-block;font-size:12px;background:var(--tom);color:#fff;padding:0 8px;margin-left:8px;vertical-align:middle;font-weight:600}
+.menunote{font-size:13.5px;color:var(--mut);margin-top:18px}
+/* dogs */
+.dogs{position:relative;height:230px;margin-top:30px;overflow:hidden}
+.dog{position:absolute;bottom:20px;will-change:transform}
+.dog svg{height:170px;width:auto}
+.ground{position:absolute;left:0;right:0;bottom:18px;border-bottom:2px dashed rgba(255,255,255,.3)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:20px}
+.facts div{border:1px solid rgba(255,255,255,.25);padding:18px}
+.facts b{display:block;font-size:20px;color:#fff}
+/* rules */
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px;margin-top:26px}
+.rules div{border:1px solid var(--line);background:#fff;padding:20px}
+.rules b{display:block;font-size:24px;color:var(--g)}
+.rules svg{width:38px;height:38px;margin-bottom:8px}
+.counter{margin-top:34px;background:#fff;border:1px solid var(--line);padding:20px}
+.counter svg{width:100%;height:auto}
+/* visit */
+dl{display:grid;grid-template-columns:5em minmax(0,1fr);gap:12px;margin:22px 0 0}
+dt{color:#bcd0c6}dd{margin:0}
+.week{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin-top:8px;max-width:340px}
+.week span{text-align:center;font-size:13px;padding:6px 0;border:1px solid rgba(255,255,255,.4);color:#fff}
+.week span.off{opacity:.35;text-decoration:line-through}
+.btn{display:inline-block;margin:26px 10px 0 0;border:1px solid #fff;padding:12px 26px;text-decoration:none;transition:background .3s,color .3s}
+.btn:hover,.btn.f{background:#fff;color:var(--g)}
+.end{text-align:center;font-family:"Cormorant Garamond",serif;font-style:italic;font-size:22px;color:var(--gold);margin-top:60px;letter-spacing:.2em}
+footer{text-align:center;padding:40px 16px 70px;color:var(--mut);font-size:13.5px}
+@media(max-width:760px){.ch{grid-template-columns:minmax(0,1fr);gap:0}.no{position:static;font-size:72px}.platestage{grid-template-columns:minmax(0,1fr);gap:4px;align-content:center;padding-top:50px}.platestage svg{max-width:210px}.platestage h2{font-size:26px}.tl li{padding:2px 0 2px 20px}.tl small{display:none}.tl b{font-size:16px}.dog svg{height:120px}.dogs{height:170px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.ln{opacity:1;transform:none;transition:none}.coverwrap{height:auto}.cover{position:static;height:auto;padding:60px 0;display:grid;gap:30px}.book{height:auto;display:grid;gap:30px}.face{transform:none!important}.face,.inside{position:relative;min-height:60vh}.platewrap{height:auto}.platestage{position:static;height:auto}.pp{opacity:1;transform:none}.tl li{opacity:1}.dog{transform:none!important}#dogA{left:4%!important}#dogB{left:auto!important;right:6%}.panel.show{animation:none}}
 </style></head><body>
-<div id="bar"></div><div class="tag">提案範例網站</div>
-<div class="cover"><div class="frame"></div><div>
+<div id="bar"></div><div class="tag">提案範例網站</div><div id="pg">p. 0</div>
+
+<div class="coverwrap" id="cw"><div class="cover">
+<div class="book" id="book">
+<div class="inside">
+<div>
+<p class="k" style="margin:0 0 6px">CONTENTS</p>
+<h2>目錄</h2>
+<ol class="toc">
+<li><a href="#c0"><b>序</b>一個人的廚房<i></i><span class="p">p.1</span></a></li>
+<li><a href="#c1"><b>壹</b>菜單上的名字<i></i><span class="p">p.2</span></a></li>
+<li><a href="#c2"><b>貳</b>店裡的兩位店員<i></i><span class="p">p.3</span></a></li>
+<li><a href="#c3"><b>參</b>來之前先知道<i></i><span class="p">p.4</span></a></li>
+<li><a href="#c4"><b>終</b>怎麼來<i></i><span class="p">p.5</span></a></li>
+</ol>
+</div>
+</div>
+<div class="face" id="face"><div>
 <h1>序壹</h1><div class="sub">PROLOGUE ONE · 2025</div>
-<p>溫州街 74 巷的小巷子裡，一間只有一位主廚的小餐館。這一頁，是它的序章。</p></div></div>
+<p>溫州街 74 巷的小巷子裡，一間只有一位主廚的義式小館。這一頁，是它的序章。</p>
+<small>往下滑，翻開這本書</small>
+</div></div>
+</div>
+</div></div>
+
+<section id="c0" data-p="1">
 <div class="ch"><div class="no">序</div><div>
 <div class="k ln">PROLOGUE</div><h2 class="ln">一個人的廚房</h2>
-<p class="ln">從點餐、下廚到端盤，都是老闆一個人完成。評論裡最常被提到的，是料理很有創意、味道有層次。</p>
-<p class="ln">因為一個人做，出餐需要一點時間。坐下來，慢慢等，這間店值得。</p></div></div>
+<p class="ln drop">從點餐、下廚、擺盤到端上桌，都是老闆一個人完成。吧台前一排木頭高腳椅，坐下來就看得到廚房裡的動作。</p>
+<p class="ln">在 Google 地圖上，這間小店拿到 4.7 顆星、將近 170 則評論。最常被提到的，是料理細緻、擺盤好看，價格卻很實在。</p>
+</div></div>
+<div class="platewrap" id="pw"><div class="platestage">
+<svg viewBox="0 0 320 320" aria-label="一盤義大利麵隨捲動完成的示意插畫">
+<circle cx="160" cy="160" r="150" fill="none" stroke="#ded7c6" stroke-width="2"/>
+<g fill="#b8b09d"><circle cx="160" cy="18" r="3"/><circle cx="302" cy="160" r="3"/><circle cx="160" cy="302" r="3"/><circle cx="18" cy="160" r="3"/></g>
+<circle cx="160" cy="160" r="118" fill="#fff" stroke="#ded7c6" stroke-width="2"/>
+<circle cx="160" cy="160" r="88" fill="none" stroke="#efe9dc" stroke-width="2"/>
+<g class="pp"><path d="M112 168c10-30 40-46 70-38 22 6 34 24 30 42-5 22-30 34-58 30-28-4-48-16-42-34z" fill="#f1d38a"/><path d="M120 160q20-20 40-8t40 4M118 176q26-14 50-2t40-4M132 190q20-10 40 0" fill="none" stroke="#e2b85c" stroke-width="4" stroke-linecap="round"/></g>
+<g class="pp"><path d="M126 158q14 10 30 2t30 6q10 12 0 22-16 10-34 6-20-4-26-14-6-12 0-22z" fill="#c4472f" opacity=".85"/></g>
+<g class="pp"><g fill="#3d3a2a"><circle cx="138" cy="150" r="5"/><circle cx="186" cy="176" r="5"/><circle cx="170" cy="146" r="4"/></g><g fill="#7a8f3a"><circle cx="150" cy="184" r="3.5"/><circle cx="196" cy="156" r="3.5"/><circle cx="128" cy="172" r="3.5"/></g></g>
+<g class="pp"><path d="M200 128q14-6 20 6-8 10-20 4z" fill="#f08a5d"/><path d="M110 196q-6-12 6-18 10 6 6 18z" fill="#f08a5d"/></g>
+<g class="pp"><g fill="#4d7a3a"><path d="M160 132q8-10 14 0-7 6-14 0z"/><path d="M144 196q8-10 14 0-7 6-14 0z"/><path d="M196 186q8-10 14 0-7 6-14 0z"/></g></g>
+<line class="hand" x1="160" y1="160" x2="160" y2="36" stroke="#c9a227" stroke-width="3" stroke-linecap="round" id="hand"/>
+<circle cx="160" cy="160" r="6" fill="#c9a227"/>
+</svg>
+<div>
+<div class="k">ONE PLATE</div>
+<h2 style="margin-bottom:4px">一盤麵的時間</h2>
+<p style="color:var(--mut);margin:0">往下滑，看一盤麵從下鍋到端上桌。</p>
+<ol class="tl" id="tl">
+<li><b>點餐</b><small>老闆親自問你今天想吃什麼</small></li>
+<li><b>下麵、備醬</b><small>麵在鍋裡，醬汁在另一口鍋</small></li>
+<li><b>拌合</b><small>麵和醬一起拌勻</small></li>
+<li><b>擺盤</b><small>評論裡常說「擺盤很美」</small></li>
+<li><b>端上桌</b><small>同一雙手，從頭到尾</small></li>
+</ol>
+<p class="who">因為一個人做，出餐需要一點時間。坐下來，慢慢等，這間店值得。</p>
+</div>
+</div></div>
+</section>
+
+<section id="c1" data-p="2">
 <div class="ch"><div class="no">壹</div><div>
 <div class="k ln">CHAPTER ONE</div><h2 class="ln">菜單上的名字</h2>
-<p class="ln">店家在 Google 地圖上的分類是義大利餐廳。客人最常點名的幾道：</p>
-<ul class="menu">
-<li class="ln"><span>煙花女義大利麵</span><i></i><span>價格待確認</span></li>
-<li class="ln"><span>豬小弟</span><i></i><span>價格待確認</span></li>
-<li class="ln"><span>奶油蒜蝦義大利麵</span><i></i><span>價格待確認</span></li>
-<li class="ln"><span>燉飯</span><i></i><span>價格待確認</span></li>
-<li class="ln"><span>A 套餐：加薯條與冰紅茶</span><i></i><span>價格待確認</span></li></ul></div></div>
-<div class="green"><div class="ch"><div class="no">貳</div><div>
+<p class="ln">店家在 Google 地圖上的分類是義大利餐廳。下面是客人在評論裡最常點名的幾道。</p>
+<div class="tabs ln" role="tablist">
+<button role="tab" aria-selected="true" aria-controls="m1" data-m="m1">義大利麵</button>
+<button role="tab" aria-selected="false" aria-controls="m2" data-m="m2">燉飯</button>
+<button role="tab" aria-selected="false" aria-controls="m3" data-m="m3">套餐與飲品</button>
+</div>
+<div class="panel show" id="m1" role="tabpanel"><ul class="menu">
+<li><div class="row"><span>煙花女義大利麵<em class="star">常被點名</em></span><i></i><span>價格待確認</span></div><p>番茄、橄欖和酸豆，味道鮮明的一道經典。</p></li>
+<li><div class="row"><span>奶油蒜蝦義大利麵<em class="star">常被點名</em></span><i></i><span>價格待確認</span></div><p>奶油和蒜香，配上鮮蝦。</p></li>
+<li><div class="row"><span>野菇義大利麵</span><i></i><span>價格待確認</span></div><p>評論裡稱讚好吃、擺盤也講究的一道。</p></li>
+<li><div class="row"><span>黑松露料理</span><i></i><span>價格待確認</span></div><p>好幾則評論都提到黑松露，香氣是重點。</p></li>
+</ul></div>
+<div class="panel" id="m2" role="tabpanel"><ul class="menu">
+<li><div class="row"><span>佛羅倫斯燉飯</span><i></i><span>價格待確認</span></div><p>綿密的奶香燉飯。</p></li>
+<li><div class="row"><span>墨魚燉飯</span><i></i><span>價格待確認</span></div><p>黑色的燉飯，海味濃郁。</p></li>
+</ul></div>
+<div class="panel" id="m3" role="tabpanel"><ul class="menu">
+<li><div class="row"><span>A 套餐</span><i></i><span>價格待確認</span></div><p>主餐加薯條和冰紅茶。</p></li>
+<li><div class="row"><span>抹茶拿鐵</span><i></i><span>價格待確認</span></div><p>店名有「咖啡」，飲料也有人特地點名。</p></li>
+</ul></div>
+<p class="menunote">菜名整理自 Google 地圖評論，正式版會換成店家的菜單、價格和照片。</p>
+</div></div>
+</section>
+
+<section class="green" id="c2" data-p="3">
+<div class="ch"><div class="no">貳</div><div>
 <div class="k ln">CHAPTER TWO</div><h2 class="ln">店裡的兩位店員</h2>
-<p class="ln">一隻黃金獵犬、一隻貴賓狗。評論裡有 14 則特別提到牠們。喜歡狗的客人，來這裡會多一個理由。</p>
-<svg class="dogs ln" viewBox="0 0 520 220" aria-label="黃金獵犬與貴賓狗的示意插畫"><g fill="#e2b45f" stroke="#fff" stroke-width="3"><ellipse cx="170" cy="150" rx="90" ry="44"/><circle cx="90" cy="110" r="38"/><ellipse cx="68" cy="122" rx="14" ry="26"/><path d="M250 140q40-30 30-70" fill="none"/></g><circle cx="80" cy="104" r="4" fill="#1f3a2e"/><g fill="#f4efe7" stroke="#fff" stroke-width="3"><circle cx="380" cy="150" r="34"/><circle cx="420" cy="130" r="26"/><circle cx="450" cy="100" r="24"/><circle cx="452" cy="76" r="16"/><circle cx="474" cy="118" r="12"/><circle cx="340" cy="186" r="10"/><circle cx="410" cy="188" r="10"/></g><circle cx="458" cy="100" r="4" fill="#1f3a2e"/><text x="260" y="214" text-anchor="middle" font-size="13" fill="#bcd0c6">示意插畫，正式版換成店狗照片</text></svg>
-</div></div></div>
+<p class="ln">一隻黃金獵犬、一隻貴賓狗。牠們是評論裡最常出現的「店員」，被提到的次數不比招牌菜少。黃金獵犬 Pocky 個性溫和，很多人吃完飯還要再跟牠玩一下。</p>
+<div class="dogs" id="dogs" aria-label="黃金獵犬與貴賓狗走進畫面的示意插畫">
+<div class="ground"></div>
+<div class="dog" id="dogA" style="left:0"><svg viewBox="0 0 260 170"><g fill="#e2b45f"><ellipse cx="120" cy="96" rx="78" ry="38"/><rect x="62" y="110" width="16" height="50" rx="8"/><rect x="92" y="112" width="16" height="48" rx="8"/><rect x="146" y="112" width="16" height="48" rx="8"/><rect x="172" y="108" width="16" height="52" rx="8"/><circle cx="206" cy="60" r="34"/><ellipse cx="232" cy="74" rx="20" ry="13"/><ellipse cx="190" cy="70" rx="12" ry="24" fill="#cf9b45"/><path d="M44 86q-30-20-22-50 12 26 30 34z" fill="#cf9b45"/></g><circle cx="214" cy="54" r="4" fill="#1f3a2e"/><circle cx="250" cy="72" r="5" fill="#3a2a1a"/><path d="M234 86q6 4 12 0" stroke="#3a2a1a" stroke-width="2" fill="none"/></svg></div>
+<div class="dog" id="dogB" style="left:0"><svg viewBox="0 0 170 170"><g fill="#f4efe7"><circle cx="70" cy="100" r="34"/><circle cx="102" cy="86" r="22"/><circle cx="124" cy="62" r="26"/><circle cx="126" cy="36" r="16"/><circle cx="106" cy="70" r="14"/><circle cx="148" cy="74" r="12"/><circle cx="34" cy="86" r="12"/><rect x="50" y="118" width="12" height="40" rx="6"/><rect x="84" y="114" width="12" height="44" rx="6"/></g><circle cx="132" cy="60" r="3.5" fill="#1f3a2e"/><circle cx="156" cy="74" r="4" fill="#3a2a1a"/></svg></div>
+</div>
+<div class="facts">
+<div class="ln"><b>店狗兩隻</b><span class="mut">黃金獵犬和貴賓狗</span></div>
+<div class="ln"><b>寵物友善</b><span class="mut">有不少客人帶自己的狗來吃飯，帶狗前可以先問店家</span></div>
+</div>
+<p class="ln mut" style="font-size:13.5px;margin-top:16px">插畫為示意，正式版換成店狗照片。</p>
+</div></div>
+</section>
+
+<section id="c3" data-p="4">
 <div class="ch"><div class="no">參</div><div>
 <div class="k ln">CHAPTER THREE</div><h2 class="ln">來之前先知道</h2>
-<div class="rules"><div class="ln"><b>2 小時</b>用餐時間限制</div><div class="ln"><b>無插座</b>適合放下電腦好好吃飯</div><div class="ln"><b>巷弄裡</b>安靜，適合約會和朋友小聚</div></div>
-<p class="ln" style="color:var(--mut);font-size:14px;margin-top:20px">以上整理自 Google 地圖評論（4.7 顆星，約 170 則），實際規定以店家公告為準。</p></div></div>
-<div class="green" id="visit"><div class="ch"><div class="no">終</div><div>
+<div class="rules">
+<div class="ln"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="16" fill="none" stroke="#1f3a2e" stroke-width="2.5"/><path d="M20 10v10l7 5" stroke="#c9a227" stroke-width="2.5" fill="none" stroke-linecap="round"/></svg><b>用餐 2 小時</b>人多的時候，時間到請讓給下一位</div>
+<div class="ln"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="9" y="12" width="22" height="18" rx="3" fill="none" stroke="#1f3a2e" stroke-width="2.5"/><path d="M15 12V6M25 12V6" stroke="#1f3a2e" stroke-width="2.5"/><path d="M6 34L34 6" stroke="#c4472f" stroke-width="2.5"/></svg><b>不提供插座</b>這裡適合放下電腦，好好吃一頓飯</div>
+<div class="ln"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M6 34V16l14-10 14 10v18z" fill="none" stroke="#1f3a2e" stroke-width="2.5"/><rect x="16" y="22" width="8" height="12" fill="#c9a227"/></svg><b>巷弄裡的小店</b>安靜，適合約會和朋友小聚</div>
+</div>
+<div class="counter ln">
+<svg viewBox="0 0 600 170" aria-label="吧台與高腳椅的示意插畫"><rect x="20" y="40" width="560" height="20" fill="#c98d4f"/><path d="M20 50h560" stroke="#a66f35" stroke-width="2"/><rect x="30" y="60" width="540" height="56" fill="#e2c49a"/><path d="M30 76h540M30 96h540" stroke="#cfa978" stroke-width="2"/><g fill="#c98d4f"><rect x="80" y="124" width="70" height="12" rx="3"/><rect x="200" y="124" width="70" height="12" rx="3"/><rect x="320" y="124" width="70" height="12" rx="3"/><rect x="440" y="124" width="70" height="12" rx="3"/></g><g stroke="#3a3a3a" stroke-width="3"><path d="M100 136v30M130 136v30M220 136v30M250 136v30M340 136v30M370 136v30M460 136v30M490 136v30"/></g><g fill="#fff" stroke="#b8b09d"><rect x="90" y="18" width="40" height="22"/><rect x="380" y="22" width="26" height="18"/></g><circle cx="250" cy="30" r="10" fill="#7a8f3a"/></svg>
+<p class="menunote" style="margin:6px 0 0">吧台前的木頭高腳椅，位子不多，人多時可能要稍等。</p>
+</div>
+<p class="ln" style="color:var(--mut);font-size:13.5px;margin-top:20px">以上整理自 Google 地圖評論，實際規定以店家公告為準。</p>
+</div></div>
+</section>
+
+<section class="green" id="c4" data-p="5">
+<div class="ch"><div class="no">終</div><div>
 <div class="k ln">EPILOGUE</div><h2 class="ln">翻到最後一頁：怎麼來</h2>
-<dl class="ln"><dt>地址</dt><dd>台北市大安區溫州街 74 巷 3 弄 5 號</dd><dt>電話</dt><dd><a href="tel:0223675243">02-2367-5243</a></dd><dt>時間</dt><dd>營業時間待店家確認</dd><dt>社群</dt><dd>Instagram：prologue_one2025</dd></dl>
-<a class="btn ln" href="https://www.google.com/maps/search/?api=1&query=%E5%BA%8F%E5%A3%B9%E5%92%96%E5%95%A1">在 Google 地圖開啟</a></div></div></div>
-<footer>這是為序壹咖啡準備的網站提案範例，尚未經店家確認或授權。插畫為示意，菜單、價格與營業時間以店家提供為準。</footer>
-<script>{
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.2,rootMargin:'0px 0px -8% 0px'});
-document.querySelectorAll('.ln').forEach((el,i)=>{el.style.transitionDelay=(i%5)*.08+'s';io.observe(el)});
-const bar=document.getElementById('bar'),nos=[...document.querySelectorAll('.no')];
-const rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
-const f=()=>{const h=document.documentElement.scrollHeight-innerHeight;bar.style.width=(scrollY/h*100)+'%';if(rm)return;nos.forEach(n=>{const r=n.parentElement.getBoundingClientRect();const t=Math.max(-1,Math.min(1,(r.top+r.height/2-innerHeight/2)/innerHeight));n.style.transform='translateX('+(t*-40)+'px)'})};
-addEventListener('scroll',()=>requestAnimationFrame(f),{passive:true});f();
-}</script></body></html>
+<dl class="ln">
+<dt>地址</dt><dd>台北市大安區溫州街 74 巷 3 弄 5 號<br><span class="mut" style="font-size:14px">台大校園對面的溫州街巷弄裡</span></dd>
+<dt>電話</dt><dd><a href="tel:0223675243">02-2367-5243</a></dd>
+<dt>時間</dt><dd>11:30 到 21:00，週二公休
+<div class="week" aria-label="每週營業日：週二公休"><span>一</span><span class="off">二</span><span>三</span><span>四</span><span>五</span><span>六</span><span>日</span></div>
+<span class="mut" style="font-size:13.5px">依 Google 地圖資料，以店家公告為準</span></dd>
+<dt>社群</dt><dd>Instagram：prologue_one2025</dd>
+</dl>
+<a class="btn f ln" href="tel:0223675243">打電話訂位</a><a class="btn ln" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%BA%8F%E5%A3%B9%E5%92%96%E5%95%A1">在 Google 地圖開啟</a>
+<p class="end ln">— fin —</p>
+</div></div>
+</section>
+
+<footer>這是為序壹咖啡準備的網站提案範例，尚未經店家確認或授權。<br>插畫為示意，菜單、價格與營業時間整理自公開資料，以店家提供為準。</footer>
+
+<script>
+(function(){
+var rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.ln').forEach(function(el,i){el.style.transitionDelay=(i%4)*.08+'s';io.observe(el)});
+var bar=document.getElementById('bar'),pg=document.getElementById('pg'),book=document.getElementById('book'),face=document.getElementById('face'),cw=document.getElementById('cw');
+var pw=document.getElementById('pw'),pps=[].slice.call(document.querySelectorAll('.pp')),tls=[].slice.call(document.querySelectorAll('#tl li')),hand=document.getElementById('hand');
+var dogs=document.getElementById('dogs'),dA=document.getElementById('dogA'),dB=document.getElementById('dogB');
+var secs=[].slice.call(document.querySelectorAll('section[data-p]'));
+function clamp(v){return Math.min(1,Math.max(0,v))}
+function f(){
+ var h=document.documentElement.scrollHeight-innerHeight;bar.style.width=(scrollY/h*100)+'%';
+ var p=0;secs.forEach(function(s){if(s.getBoundingClientRect().top<innerHeight*.5)p=s.dataset.p});pg.textContent='p. '+p;
+ if(rm){pps.forEach(function(x){x.classList.add('on')});tls.forEach(function(x){x.classList.add('on')});return}
+ var c=cw.getBoundingClientRect(),t=clamp(-c.top/(c.height-innerHeight));
+ face.style.transform='rotateY('+(-t*160)+'deg)';
+ var r=pw.getBoundingClientRect(),u=clamp(-r.top/(r.height-innerHeight));
+ var n=Math.ceil(u*pps.length*1.02);
+ pps.forEach(function(x,i){x.classList.toggle('on',i<n)});
+ tls.forEach(function(x,i){x.classList.toggle('on',i<Math.max(1,n))});
+ hand.style.transform='rotate('+(u*360)+'deg)';
+ var d=dogs.getBoundingClientRect(),w=dogs.clientWidth,v=clamp((innerHeight-d.top)/(innerHeight*.9));
+ dA.style.transform='translateX('+(-260+v*(w*.18+260))+'px)';
+ dB.style.transform='translateX('+(w+20-v*(w*.42+20))+'px)';
+}
+var tick=false;
+addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(function(){f();tick=false})}},{passive:true});
+addEventListener('resize',f);f();
+var tabs=[].slice.call(document.querySelectorAll('.tabs button'));
+tabs.forEach(function(b){b.addEventListener('click',function(){
+ tabs.forEach(function(x){x.setAttribute('aria-selected',x===b?'true':'false')});
+ document.querySelectorAll('.panel').forEach(function(p){p.classList.toggle('show',p.id===b.dataset.m)});
+})});
+})();
+</script>
+</body></html>
