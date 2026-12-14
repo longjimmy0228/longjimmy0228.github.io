@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Men's Hideout 男人藏匿處｜師大路理髮</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Noto+Serif+TC:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#141f33;--navy2:#1c2a44;--gold:#c9a45c;--cream:#f2eadb;--red:#a3262a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--navy);color:var(--cream);font:16px/1.85 "Noto Serif TC",serif;overflow-x:clip}
+a{color:inherit}
+.disp{font-family:"Abril Fatface",serif;font-weight:400}
+.tag{position:fixed;right:12px;bottom:12px;z-index:20;border:1px solid var(--gold);background:var(--navy);color:var(--gold);font-size:12px;padding:4px 12px}
+.pole{position:fixed;left:clamp(8px,2vw,24px);top:20vh;height:60vh;width:22px;border-radius:12px;border:2px solid var(--gold);overflow:hidden;z-index:5}
+.pole i{position:absolute;inset:-100px 0;background:repeating-linear-gradient(135deg,var(--red) 0 14px,var(--cream) 14px 28px,#2f4d8a 28px 42px,var(--cream) 42px 56px)}
+.hero{min-height:100vh;display:grid;place-items:center;text-align:center;padding:60px 60px}
+.frame{border:2px solid var(--gold);padding:clamp(30px,6vw,70px) clamp(20px,6vw,80px);position:relative;max-width:820px}
+.frame::before{content:"";position:absolute;inset:8px;border:1px solid var(--gold);pointer-events:none}
+.est{letter-spacing:.5em;font-size:13px;color:var(--gold)}
+h1{margin:.2em 0;font-size:clamp(44px,9vw,104px);line-height:.95;color:var(--gold)}
+.zh{font-size:clamp(22px,3vw,30px);letter-spacing:.4em}
+.hero p{max-width:28em;margin:20px auto 0}
+section{max-width:1100px;margin:auto;padding:100px clamp(50px,7vw,90px)}
+h2{font-size:clamp(30px,4.4vw,50px);margin:0 0 24px;color:var(--gold)}
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:20px}
+.tabs button{font:inherit;background:none;color:var(--cream);border:1px solid var(--gold);padding:8px 18px;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--gold);color:var(--navy)}
+.panel{display:grid;grid-template-columns:160px minmax(0,1fr);gap:30px;align-items:center;background:var(--navy2);padding:28px;min-height:200px}
+.panel svg{width:160px;height:160px}
+#hairline{transition:d .5s}
+.board{background:#0d1524;border:6px solid #3b2a17;padding:30px clamp(18px,4vw,40px);box-shadow:inset 0 0 40px #000}
+.line{display:flex;align-items:baseline;gap:10px;padding:10px 0;font-size:19px;opacity:0;transform:translateX(-20px);transition:.6s}
+.line.in{opacity:1;transform:none}
+.line .dots{flex:1;border-bottom:2px dotted #c9a45c88}
+.line em{font-style:normal;color:var(--gold);font-size:15px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;text-align:center}
+.stats b{display:block;font:400 clamp(44px,7vw,70px)/1 "Abril Fatface";color:var(--gold)}
+dl{display:grid;grid-template-columns:4.5em minmax(0,1fr);gap:10px 14px;margin:0}dt{color:var(--gold)}dd{margin:0}
+.btn{display:inline-block;margin:22px 12px 0 0;background:var(--gold);color:var(--navy);padding:12px 26px;text-decoration:none;font-weight:700}
+.btn.o{background:none;color:var(--gold);border:1px solid var(--gold)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px}
+footer{text-align:center;padding:30px 16px 70px;font-size:13px;color:#b9ae98}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .9s,transform .9s}.rv.in{opacity:1;transform:none}
+@media(max-width:760px){.panel{grid-template-columns:minmax(0,1fr)}.two{grid-template-columns:minmax(0,1fr)}.stats{grid-template-columns:minmax(0,1fr)}.pole{width:14px}section{padding-left:40px;padding-right:18px}.hero{padding:60px 18px 60px 40px}}
+@media(prefers-reduced-motion:reduce){.rv,.line{opacity:1;transform:none;transition:none}}
+</style></head><body>
+<div class="tag">提案範例網站</div>
+<div class="pole" aria-hidden="true"><i id="stripe"></i></div>
+<div class="hero"><div class="frame rv">
+<div class="est">BARBERSHOP・師大路 62 號</div>
+<h1 class="disp">Men's<br>Hideout</h1>
+<div class="zh">男人藏匿處</div>
+<p>一間復古理髮店。設計師會先看你的髮質和頭型，再決定怎麼剪。很多人是因為頭髮蓬、毛躁、很難整理才找來這裡。</p>
+<a class="btn" href="#visit">預約時段</a></div></div>
+<section><h2 class="rv">你的頭髮是哪一種？</h2>
+<div class="tabs" role="tablist"><button role="tab" aria-selected="true" data-k="0">很蓬</button><button role="tab" aria-selected="false" data-k="1">毛躁</button><button role="tab" aria-selected="false" data-k="2">髮量少</button><button role="tab" aria-selected="false" data-k="3">不知道</button></div>
+<div class="panel" role="tabpanel"><svg viewBox="0 0 160 160" aria-hidden="true"><circle cx="80" cy="95" r="42" fill="#e3c9a8"/><path id="hairline" fill="#2a1d14" d="M30 90 C 20 20, 140 20, 130 90 C 120 60, 40 60, 30 90 Z"/></svg>
+<div><h3 id="pt" style="margin:0;color:var(--gold);font-size:24px"></h3><p id="pd" style="margin:6px 0 0"></p></div></div>
+<p class="rv" style="font-size:14px;color:#b9ae98;margin-top:14px">以上是依評論整理的常見情況，實際建議以設計師現場判斷為準。</p></section>
+<section><h2 class="rv">服務價目</h2>
+<div class="board">
+<div class="line"><span>男士剪髮</span><span class="dots"></span><em>價格待店家確認</em></div>
+<div class="line"><span>剪髮＋洗髮</span><span class="dots"></span><em>價格待店家確認</em></div>
+<div class="line"><span>油頭造型</span><span class="dots"></span><em>價格待店家確認</em></div>
+<div class="line"><span>修鬢角・修容</span><span class="dots"></span><em>價格待店家確認</em></div>
+<div class="line"><span>燙髮・染髮</span><span class="dots"></span><em>依店家提供項目</em></div>
+</div><p class="rv" style="font-size:14px;color:#b9ae98">評論普遍說價格合理。項目與價格請店家提供後再放上。</p></section>
+<section><div class="stats">
+<div class="rv"><b>4.9</b>Google 評分</div><div class="rv"><b class="cnt" data-n="828">0</b>則評論</div><div class="rv"><b class="cnt" data-n="228">0</b>則提到設計師</div>
+</div><p class="rv" style="text-align:center;font-size:14px;color:#b9ae98">數字為 2026 年 12 月 Google 地圖上的資料。</p></section>
+<section id="visit"><div class="two">
+<div class="rv"><h2>預約</h2><dl><dt>地址</dt><dd>台北市大安區師大路 62 號</dd><dt>電話</dt><dd><a href="tel:0223635855">02-2363-5855</a></dd><dt>預約</dt><dd>LINE 預約（連結待店家提供）</dd><dt>時間</dt><dd>營業時間待店家確認</dd></dl>
+<a class="btn" href="tel:0223635855">打電話預約</a><a class="btn o" href="https://www.google.com/maps/search/?api=1&query=%E7%94%B7%E4%BA%BA%E8%97%8F%E5%8C%BF%E8%99%95%20Men%27s%20Hideout">在 Google 地圖開啟</a></div>
+<p class="rv" style="font-size:18px">正式網站可以放上每位設計師的作品和擅長的髮型，客人預約前就能挑人，不用在 LINE 裡一一問。</p></div></section>
+<footer>這是為 Men's Hideout 男人藏匿處準備的網站提案範例，尚未經店家確認或授權。插畫為示意，內容整理自公開評論，服務、價格與營業時間以店家提供為準。</footer>
+<script>{
+const rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const t=e.target;t.classList.add('in');t.querySelectorAll?.('.cnt').forEach(cnt);io.unobserve(t)}),{threshold:.25});
+document.querySelectorAll('.rv,.line').forEach((el,i)=>{if(el.classList.contains('line'))el.style.transitionDelay=(i%5)*.12+'s';io.observe(el)});
+function cnt(el){const n=+el.dataset.n,s=performance.now();const f=t=>{const k=Math.min(1,(t-s)/1200);el.textContent=Math.round(n*(1-(1-k)**3));if(k<1)requestAnimationFrame(f)};rm?el.textContent=n:requestAnimationFrame(f)}
+const data=[['蓬起來壓不下','評論常說設計師會用剪法把蓬的地方收進去，不靠大量髮品，隔天自己也好整理。','M30 90 C 10 0, 150 0, 130 90 C 120 50, 40 50, 30 90 Z'],
+['毛躁、亂翹','先看髮流和旋的位置，再決定長度和層次。','M30 90 C 22 18, 138 18, 130 90 C 118 58, 42 70, 30 90 Z'],
+['髮量偏少','可以和設計師討論能顯得比較有份量的長度和造型。','M38 84 C 40 34, 120 34, 122 84 C 110 66, 50 66, 38 84 Z'],
+['不知道怎麼剪','直接說你平常的作息和需求，評論說設計師會依髮質給建議。','M30 90 C 20 20, 140 20, 130 90 C 120 60, 40 60, 30 90 Z']];
+const pt=document.getElementById('pt'),pd=document.getElementById('pd'),hl=document.getElementById('hairline');
+function show(k){pt.textContent=data[k][0];pd.textContent=data[k][1];hl.setAttribute('d',data[k][2]);document.querySelectorAll('.tabs button').forEach(b=>b.setAttribute('aria-selected',b.dataset.k==k))}
+document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>show(+b.dataset.k));show(0);
+const st=document.getElementById('stripe');
+addEventListener('scroll',()=>requestAnimationFrame(()=>{if(!rm)st.style.transform='translateY('+((scrollY*.4)%79.2)+'px)'}),{passive:true});
+}</script></body></html>

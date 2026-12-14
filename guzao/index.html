@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>古早茶坊｜龍泉街・傍晚開門</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@500;900&family=Noto+Sans+TC:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--wood:#5b3a24;--lac:#8f2f22;--rice:#f4ecdd;--green:#2f5b45;--ink:#241a14}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--rice);color:var(--ink);font:16px/1.9 "Noto Sans TC",sans-serif;overflow-x:clip;transition:background .6s,color .6s}
+body.winter{--rice:#2a1c16;--ink:#f4ecdd}
+a{color:inherit}
+.tag{position:fixed;right:12px;top:12px;z-index:30;background:var(--lac);color:#fff;font:700 12px "Noto Sans TC";padding:4px 12px}
+.hero{min-height:100vh;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:30px;max-width:1200px;margin:auto;padding:70px clamp(18px,6vw,70px)}
+.hero h1{font:900 clamp(56px,11vw,140px)/1 "Noto Serif TC";margin:0;writing-mode:vertical-rl;justify-self:center;letter-spacing:.12em;color:var(--lac)}
+.lat{width:100%;max-width:420px;justify-self:center;aspect-ratio:1;border:14px solid var(--wood);background:#d9c4a0;position:relative;overflow:hidden}
+#lattice{width:100%;height:100%;display:block}
+.open{font:900 clamp(22px,3vw,30px) "Noto Serif TC"}
+.wrap{max-width:1100px;margin:auto;padding:90px clamp(18px,6vw,70px)}
+h2{font:900 clamp(32px,5vw,54px)/1.2 "Noto Serif TC";margin:0 0 20px}
+.sw{display:inline-flex;border:2px solid currentColor;border-radius:4px;overflow:hidden;margin:6px 0 26px}
+.sw button{font:700 17px "Noto Sans TC";padding:10px 26px;border:0;background:none;color:inherit;cursor:pointer}
+.sw button[aria-pressed=true]{background:var(--lac);color:#fff}
+.menu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;border-top:2px solid currentColor}
+.menu div{padding:20px 16px 20px 0;border-bottom:1px solid #8884;display:flex;gap:14px;align-items:baseline}
+.menu b{font:900 24px "Noto Serif TC";white-space:nowrap}
+.menu small{opacity:.75}
+.mix{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:40px;align-items:center}
+#cups{width:100%;max-width:300px;justify-self:center}
+.btn{display:inline-block;margin:18px 12px 0 0;padding:12px 26px;background:var(--green);color:#fff;text-decoration:none;font-weight:700}
+.btn.o{background:none;color:inherit;border:2px solid currentColor}
+footer{text-align:center;padding:30px 16px 60px;font-size:13px;opacity:.75}
+.rv{opacity:0;transform:translateY(20px);transition:opacity .8s,transform .8s}.rv.in{opacity:1;transform:none}
+@media(max-width:800px){.hero{grid-template-columns:minmax(0,1fr)}.hero h1{writing-mode:horizontal-tb}.lat{max-width:260px}.menu,.mix{grid-template-columns:minmax(0,1fr)}#cups{max-width:200px}}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}body{transition:none}}
+</style></head><body>
+<div class="tag">提案範例網站</div>
+<section class="hero">
+<h1>古早茶坊</h1>
+<div>
+<div class="lat"><svg id="lattice" viewBox="0 0 200 200" aria-hidden="true"><g id="lg" fill="none" stroke="#5b3a24" stroke-width="6"></g></svg></div>
+<p class="open" style="margin:24px 0 4px">傍晚四點半開門。</p>
+<p>白天拉下綠色鐵門，傍晚打開木雕窗。酸梅湯、洛神花茶、青草茶、白木耳，老味道，材料實在。</p>
+</div>
+</section>
+<section class="wrap">
+<h2 class="rv">今天喝冰的，還是熱的？</h2>
+<div class="sw" role="group" aria-label="選擇季節菜單"><button type="button" aria-pressed="true" data-s="summer">夏天・冰</button><button type="button" aria-pressed="false" data-s="winter">冬天・熱</button></div>
+<div class="menu" id="menu" aria-live="polite"></div>
+<p class="rv" style="font-size:14px;opacity:.75;margin-top:16px">品項依季節，價格全部待店家確認。</p>
+</section>
+<section class="wrap mix">
+<svg id="cups" viewBox="0 0 200 180" role="img" aria-label="青草茶和冬瓜茶混合的示意"><path d="M40 30 L160 30 L148 170 L52 170Z" fill="none" stroke="currentColor" stroke-width="4"/><clipPath id="cc"><path d="M42 32 L158 32 L146 168 L54 168Z"/></clipPath><g clip-path="url(#cc)"><rect id="lo" x="0" y="100" width="200" height="80" fill="#3d2a1a"/><rect id="hi" x="0" y="100" width="200" height="0" fill="#b07a3a"/></g></svg>
+<div><h2 class="rv">老闆的特調</h2><p class="rv">青草茶加冬瓜茶，半糖。一個怕苦、一個怕甜，兩個人一起來也能各自喜歡。很多人說這杯很適合情侶點。</p></div>
+</section>
+<section class="wrap">
+<h2 class="rv">龍泉街 40 號</h2>
+<p class="rv">台北市大安區龍泉街 40 號<br>電話 <a href="tel:0223633362">02-2363-3362</a><br>傍晚開門，詳細營業時間待店家確認</p>
+<a class="btn" href="tel:0223633362">打電話</a><a class="btn o" href="https://www.google.com/maps/search/?api=1&query=%E5%8F%A4%E6%97%A9%E8%8C%B6%E5%9D%8A%20%E9%BE%8D%E6%B3%89%E8%A1%97">在 Google 地圖開啟</a>
+</section>
+<footer>這是為古早茶坊準備的網站提案範例，尚未經店家確認或授權。插畫為示意，內容整理自公開評論，品項、價格與營業時間以店家提供為準。</footer>
+<script>{
+const rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.2});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const lg=document.getElementById('lg');let s='';for(let x=0;x<=200;x+=40)for(let y=0;y<=200;y+=40){s+=`<rect x="${x-14}" y="${y-14}" width="28" height="28" transform="rotate(45 ${x} ${y})"/><path d="M${x} ${y-20} V${y-34} M${x} ${y+20} V${y+34} M${x-20} ${y} H${x-34} M${x+20} ${y} H${x+34}"/>`}lg.innerHTML=s;
+const M={summer:[['酸梅湯','最多人點，冰涼解渴'],['洛神花茶','酸酸甜甜'],['青草茶','老味道，退火'],['綠豆薏仁湯','熟客才知道的隱藏版'],['冬瓜青草','夏天限定'],['白木耳','冰的也好喝']],winter:[['桂圓紅棗茶','冬天暖身'],['蓮子白木耳','熱熱的，很溫和'],['熱青草茶','冬天也有'],['綠豆薏仁湯','熱的版本'],['老闆特調','青草茶加冬瓜茶'],['洛神花茶','熱的也可以問問看']]};
+const menu=document.getElementById('menu');
+function show(k){menu.innerHTML=M[k].map(([a,b])=>`<div><b>${a}</b><small>${b}</small></div>`).join('');document.body.classList.toggle('winter',k==='winter')}
+document.querySelectorAll('.sw button').forEach(bt=>bt.addEventListener('click',()=>{document.querySelectorAll('.sw button').forEach(x=>x.setAttribute('aria-pressed',x===bt));show(bt.dataset.s)}));show('summer');
+const cups=document.getElementById('cups'),hi=document.getElementById('hi');
+function f(){if(!rm)lg.setAttribute('transform','rotate('+(scrollY*.06)+' 100 100)');const r=cups.getBoundingClientRect();const k=rm?1:Math.max(0,Math.min(1,(innerHeight-r.top)/(innerHeight*.8)));hi.setAttribute('y',100-70*k);hi.setAttribute('height',70*k)}
+addEventListener('scroll',()=>requestAnimationFrame(f),{passive:true});f();
+}</script></body></html>

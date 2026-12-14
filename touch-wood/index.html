@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>草根早午餐 TOUCH WOOD</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cactus+Classical+Serif&family=Noto+Sans+TC:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--wood:#3a281c;--wood2:#4b3424;--lamp:#ffcf6e;--ink:#fff7ea;--mut:#d8c6ae}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--wood);color:var(--ink);font:16px/1.8 "Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+h1,h2,h3,.serif{font-family:"Cactus Classical Serif","Noto Serif TC",serif;font-weight:400}
+.grain{background-image:repeating-linear-gradient(90deg,rgba(0,0,0,.08) 0 2px,transparent 2px 9px),repeating-linear-gradient(90deg,rgba(255,255,255,.03) 0 1px,transparent 1px 23px)}
+.tag{position:fixed;left:12px;top:12px;z-index:9;background:var(--lamp);color:var(--wood);font-size:13px;padding:4px 12px;border-radius:4px;font-weight:700}
+.hero{position:relative;min-height:100vh;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:20px;padding:0 clamp(16px,5vw,64px);overflow:hidden}
+.hero h1{font-size:clamp(46px,8vw,96px);line-height:1.02;margin:0}
+.hero .en{letter-spacing:.35em;color:var(--lamp);font-size:15px}
+.hero p{font-size:18px;color:var(--mut);max-width:24em}
+#lamp{width:100%;max-width:420px;justify-self:center;transform-origin:50% 0}
+#glow{position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at 72% 46%,rgba(255,207,110,.35),transparent 45%);opacity:.4}
+section{max-width:1240px;margin:auto;padding:100px clamp(16px,5vw,64px)}
+h2{font-size:clamp(34px,5vw,56px);line-height:1.15;margin:0 0 30px}
+h2 em{font-style:normal;color:var(--lamp)}
+.menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.dish{background:var(--wood2);border:1px solid rgba(255,207,110,.25);border-radius:6px;padding:26px;position:relative;overflow:hidden}
+.dish::after{content:"";position:absolute;left:0;top:0;height:3px;width:0;background:var(--lamp);transition:width 1s .2s}
+.dish.in::after{width:100%}
+.dish h3{font-size:26px;margin:0 0 6px}
+.dish p{margin:0;color:var(--mut)}
+.light{background:var(--ink);color:var(--wood);max-width:none}
+.light .w{max-width:1240px;margin:auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.light h2{color:var(--wood)}
+.nums{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.nums div{border-top:3px solid var(--wood);padding-top:10px}
+.nums b{display:block;font:400 54px/1 "Cactus Classical Serif",serif}
+dl{display:grid;grid-template-columns:5em minmax(0,1fr);gap:12px;margin:0;font-size:17px}dt{color:var(--mut)}dd{margin:0}
+.btn{display:inline-block;margin:22px 10px 0 0;background:var(--lamp);color:var(--wood);padding:13px 26px;border-radius:4px;text-decoration:none;font-weight:700}
+.btn.o{background:none;color:var(--lamp);border:1px solid var(--lamp)}
+footer{text-align:center;padding:36px 16px 70px;color:var(--mut);font-size:14px}
+.rv{opacity:0;transform:translateY(30px);transition:opacity .9s,transform .9s}.rv.in{opacity:1;transform:none}
+@media(max-width:760px){.hero,.light .w{grid-template-columns:minmax(0,1fr)}.hero{padding-top:60px}}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
+</style></head><body class="grain">
+<div class="tag">提案範例網站</div>
+<div class="hero"><div id="glow"></div>
+<div class="rv"><div class="en">TOUCH WOOD</div><h1>草根<br>早午餐</h1>
+<p>溫州街 74 巷，一間木頭和暖黃燈光的早午餐店。裝潢帶點歐洲味，適合和朋友坐下來慢慢聊。</p>
+<a class="btn" href="#visit">訂位與外帶</a></div>
+<svg id="lamp" viewBox="0 0 300 380" aria-label="吊燈示意插畫"><path d="M150 0v120" stroke="#d8c6ae" stroke-width="3"/><path d="M90 170q60-70 120 0z" fill="#2a1d14" stroke="#ffcf6e" stroke-width="3"/><circle cx="150" cy="175" r="16" fill="#ffcf6e"/><path id="cone" d="M110 180L20 380h260L190 180z" fill="#ffcf6e" opacity=".18"/></svg>
+</div>
+<section><h2 class="rv">桌上常見的<em>幾盤</em></h2>
+<div class="menu">
+<div class="dish rv"><h3>雙起司鐵鍋蛋餅</h3><p>鐵鍋上桌，起司拉得很長，是不少客人第一次來就點的。</p></div>
+<div class="dish rv"><h3>花生醬牛肉漢堡</h3><p>醬和配料很搭，套餐加薯條和飲料可以吃很飽。</p></div>
+<div class="dish rv"><h3>炸雞漢堡</h3><p>想吃得豐盛一點時的選擇。</p></div>
+<div class="dish rv"><h3>雞肉沙拉</h3><p>清爽的一份，適合配一杯紅茶。</p></div>
+<div class="dish rv"><h3>紅茶</h3><p>64 則評論提到，常常是套餐裡被稱讚的那一杯。</p></div>
+<div class="dish rv"><h3>湯圓</h3><p>33 則評論提到。早午餐店裡少見的甜點，吃完正餐再來一碗。</p></div>
+</div>
+<p class="rv" style="color:var(--mut);font-size:14px;margin-top:18px">完整菜單、套餐內容與價格待店家提供。</p></section>
+<section class="light"><div class="w">
+<div class="rv"><h2>適合聚會的地方</h2><p>評論常說環境舒服、燈光溫暖，是聊天聚會的好地方。份量剛好，多人來也能一起分著吃。</p></div>
+<div class="nums rv"><div><b class="cnt" data-n="1841">0</b>則 Google 評論</div><div><b>4.4</b>顆星平均</div><div><b class="cnt" data-n="49">0</b>則評論提到套餐</div><div><b>09:00</b>開門時間（待確認）</div></div>
+</div></section>
+<section id="visit"><h2 class="rv">來吃早午餐</h2>
+<div class="light" style="background:none;color:inherit;padding:0"><div class="w" style="max-width:none">
+<div class="rv"><dl><dt>地址</dt><dd>台北市大安區溫州街 74 巷 5 弄 3 號</dd><dt>電話</dt><dd><a href="tel:0223686060">02-2368-6060</a></dd><dt>時間</dt><dd>營業時間待店家確認</dd><dt>社群</dt><dd>Facebook 粉絲專頁</dd></dl>
+<a class="btn" href="tel:0223686060">打電話訂位</a><a class="btn o" href="https://www.google.com/maps/search/?api=1&query=%E8%8D%89%E6%A0%B9%E6%97%A9%E5%8D%88%E9%A4%90%20TOUCH%20WOOD">在 Google 地圖開啟</a></div>
+<p class="rv" style="color:var(--mut)">店家目前已有線上點餐與訂位系統，正式網站可以直接放上連結，讓客人一鍵訂位或外帶。</p></div></div></section>
+<footer>這是為草根早午餐 TOUCH WOOD 準備的網站提案範例，尚未經店家確認或授權。插畫為示意，菜單、價格與營業時間以店家提供為準。</footer>
+<script>{
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const t=e.target;t.classList.add('in');t.querySelectorAll('.cnt').forEach(count);io.unobserve(t)}),{threshold:.2});
+document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%3)*.1+'s';io.observe(el)});
+function count(el){const n=+el.dataset.n,s=performance.now();const f=now=>{const k=Math.min(1,(now-s)/1300);el.textContent=Math.round(n*(1-(1-k)**3)).toLocaleString();if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)}
+const lamp=document.getElementById('lamp'),cone=document.getElementById('cone'),glow=document.getElementById('glow');
+const rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const f=()=>{if(rm)return;const t=Math.min(1,scrollY/innerHeight);lamp.style.transform='rotate('+Math.sin(scrollY/140)*6+'deg)';cone.setAttribute('opacity',.18+t*.4);glow.style.opacity=.4+t*.6};
+addEventListener('scroll',()=>requestAnimationFrame(f),{passive:true});f();
+}</script></body></html>

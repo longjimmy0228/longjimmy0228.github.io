@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>傑陞洗衣店｜雲和街・師大</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;500;900&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--steam:#eef3f6;--blue:#2457a6;--ink:#1d2733;--tag:#fff3b0}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--steam);color:var(--ink);font:300 17px/1.9 "Noto Sans TC",sans-serif;overflow-x:clip}
+a{color:inherit}
+.tag{position:fixed;right:12px;top:12px;z-index:30;background:var(--tag);border:1px solid var(--ink);font:500 12px "Noto Sans TC";padding:4px 12px}
+.hero{max-width:1200px;margin:auto;padding:100px clamp(18px,6vw,70px) 40px}
+.hero h1{font:900 clamp(46px,9vw,110px)/1.05 "Noto Sans TC";margin:0}
+.hero h1 em{font-style:normal;color:var(--blue)}
+.rail{height:250vh;position:relative}
+.rail .st{position:sticky;top:0;height:100vh;overflow:hidden;display:flex;flex-direction:column;justify-content:center}
+.bar{height:6px;background:#9aa6b2;margin:0 -10vw;border-radius:3px}
+.track{display:flex;gap:40px;padding:0 10vw;will-change:transform}
+.g{flex:0 0 auto;width:200px;text-align:center}
+.g svg{width:200px;height:260px;display:block}
+.g .lbl{display:inline-block;background:var(--tag);border:1px solid var(--ink);font:500 14px "Noto Sans TC";padding:3px 10px;margin-top:6px;transform:rotate(-3deg)}
+.wrap{max-width:1100px;margin:auto;padding:90px clamp(18px,6vw,70px)}
+h2{font:900 clamp(30px,4.6vw,50px)/1.2 "Noto Sans TC";margin:0 0 22px}
+.flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;background:var(--ink)}
+.flow div{background:var(--steam);padding:28px 24px}
+.flow b{font:700 46px "Space Grotesk";color:var(--blue);display:block;line-height:1}
+.tips{columns:2;column-gap:40px}
+.tips p{break-inside:avoid;margin:0 0 18px;padding-left:18px;border-left:3px solid var(--blue)}
+.btn{display:inline-block;margin:18px 12px 0 0;padding:12px 26px;background:var(--blue);color:#fff;text-decoration:none;font-weight:500}
+.btn.o{background:none;color:var(--ink);border:2px solid var(--ink)}
+footer{text-align:center;padding:30px 16px 60px;font-size:13px;color:#5a6672}
+.rv{opacity:0;transform:translateY(20px);transition:opacity .8s,transform .8s}.rv.in{opacity:1;transform:none}
+@media(max-width:800px){.flow{grid-template-columns:minmax(0,1fr)}.tips{columns:1}.g,.g svg{width:150px}.g svg{height:200px}.track{gap:22px}}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.rail{height:auto}.rail .st{position:static;height:auto;padding:30px 0}.track{flex-wrap:wrap;justify-content:center}}
+</style></head><body>
+<div class="tag">提案範例網站</div>
+<section class="hero">
+<h1>先看過，<br><em>再告訴你</em>怎麼洗。</h1>
+<p style="max-width:28em">雲和街的洗衣店。每件衣服先檢查，老實說哪裡洗得掉、哪裡要小心。</p>
+</section>
+<div class="rail" id="rail"><div class="st">
+<div class="bar"></div>
+<div class="track" id="track"></div>
+</div></div>
+<section class="wrap">
+<h2 class="rv">送洗的流程</h2>
+<div class="flow">
+<div class="rv"><b>01</b>拿來店裡，老闆當場看衣服的布料和污漬。</div>
+<div class="rv"><b>02</b>老實告訴你能處理到什麼程度，建議怎麼洗。</div>
+<div class="rv"><b>03</b>洗好通知取件。價格與工期待店家確認。</div>
+</div>
+</section>
+<section class="wrap">
+<h2 class="rv">老闆常分享的洗衣知識</h2>
+<div class="tips">
+<p class="rv">評論常提到老闆懂布料，會教你哪些衣服適合乾洗、哪些水洗就好。（以下為網站可放的內容範例，待店家提供。）</p>
+<p class="rv">羽絨外套、西裝、羊毛大衣：送洗前先問一下保養方式。</p>
+<p class="rv">訂做的棉被、大件桌巾也能問。有人辦活動後把桌巾拿來洗，老闆還幫忙處理。</p>
+<p class="rv">價格依衣物種類計算，常見項目價格待店家確認。</p>
+</div>
+</section>
+<section class="wrap">
+<h2 class="rv">雲和街 10 號</h2>
+<p class="rv">台北市大安區雲和街 10 號<br>電話 <a href="tel:0223620890">02-2362-0890</a><br>營業時間待店家確認</p>
+<a class="btn" href="tel:0223620890">打電話</a><a class="btn o" href="https://www.google.com/maps/search/?api=1&query=%E5%82%91%E9%99%9E%E6%B4%97%E8%A1%A3%E5%BA%97">在 Google 地圖開啟</a>
+</section>
+<footer>這是為傑陞洗衣店準備的網站提案範例，尚未經店家確認或授權。插畫為示意，內容整理自公開評論，價格與營業時間以店家提供為準。</footer>
+<script>{
+const rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.2});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const hook='<path d="M100 0 v14 q0 8 -8 8" fill="none" stroke="#6b7580" stroke-width="3"/><path d="M40 40 L100 24 L160 40" fill="none" stroke="#6b7580" stroke-width="3"/>';
+const G=[['襯衫','#ffffff','<path d="M40 40 L100 30 L160 40 L176 90 L156 96 L152 250 L48 250 L44 96 L24 90Z"/><path d="M100 30 L100 250" stroke="#0002" fill="none"/>'],['西裝外套','#2d3a4f','<path d="M40 40 L100 30 L160 40 L178 120 L158 124 L154 240 L46 240 L42 124 L22 120Z"/><path d="M100 30 L86 120 L100 150 L114 120Z" fill="#fff"/>'],['洋裝','#d9645a','<path d="M64 40 L100 32 L136 40 L132 110 L174 250 L26 250 L68 110Z"/>'],['羽絨外套','#3f7f6a','<path d="M36 40 L100 30 L164 40 L180 150 L160 152 L158 230 L42 230 L40 152 L20 150Z"/><path d="M42 90 H158 M42 140 H158 M42 190 H158" stroke="#0003" fill="none"/>'],['大衣','#8a6a4a','<path d="M40 40 L100 30 L160 40 L176 140 L156 142 L156 256 L44 256 L44 142 L24 140Z"/>'],['桌巾','#f2e6c8','<path d="M30 30 H170 V250 L150 236 L130 250 L110 236 L90 250 L70 236 L50 250 L30 236Z"/>'],['訂做棉被','#b7c9e8','<rect x="34" y="30" width="132" height="220" rx="10"/><path d="M34 80 H166 M34 130 H166 M34 180 H166" stroke="#fff6" fill="none"/>']];
+const tr=document.getElementById('track');tr.innerHTML=G.map(([n,c,p])=>`<div class="g"><svg viewBox="0 0 200 260" aria-hidden="true">${hook}<g fill="${c}" stroke="#1d2733" stroke-width="2">${p}</g></svg><span class="lbl">${n}</span></div>`).join('');
+const rail=document.getElementById('rail');
+function f(){if(rm)return;const r=rail.getBoundingClientRect();const k=Math.max(0,Math.min(1,-r.top/(rail.offsetHeight-innerHeight)));const max=Math.max(0,tr.scrollWidth-innerWidth);tr.style.transform='translateX('+(-k*max)+'px)';[...tr.children].forEach((g,i)=>g.style.transform='rotate('+(Math.sin(scrollY/120+i)*3)+'deg)')}
+addEventListener('scroll',()=>requestAnimationFrame(f),{passive:true});addEventListener('resize',f);f();
+}</script></body></html>

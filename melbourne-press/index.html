@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>墨爾本布蕾斯咖啡 Melbourne Press</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&family=Caveat:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fffdf9;--ink:#151515;--mut:#5d5a55}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 "LXGW WenKai TC",serif;overflow-x:clip}
+a{color:inherit}
+.tag{position:fixed;right:12px;top:12px;z-index:9;background:#fff;border:2px solid var(--ink);font-size:14px;padding:4px 12px;transform:rotate(2deg)}
+.rb{height:10px;background:linear-gradient(90deg,#e40303 0 16.6%,#ff8c00 0 33.3%,#ffed00 0 50%,#008026 0 66.6%,#004dff 0 83.3%,#750787 0)}
+.hero{max-width:1240px;margin:auto;padding:60px clamp(16px,5vw,56px) 40px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px;align-items:center;min-height:86vh}
+.en{font:700 clamp(30px,5vw,52px)/1 Caveat,cursive}
+h1{font-size:clamp(40px,7vw,78px);line-height:1.05;margin:10px 0 18px;font-weight:700}
+.hero p{font-size:19px;color:var(--mut);max-width:26em}
+.sk path,.sk circle,.sk ellipse,.sk rect{fill:none;stroke:var(--ink);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.draw *{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 2.2s ease}
+.draw.in *{stroke-dashoffset:0}
+section{max-width:1240px;margin:auto;padding:100px clamp(16px,5vw,56px)}
+h2{font-size:clamp(32px,5vw,52px);line-height:1.15;margin:0 0 30px;font-weight:700}
+h2 small{display:block;font:700 26px Caveat,cursive;color:var(--mut)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:28px}
+.note{border:2px solid var(--ink);padding:24px;background:#fff;box-shadow:6px 6px 0 var(--ink)}
+.note:nth-child(odd){transform:rotate(-1deg)}.note:nth-child(even){transform:rotate(1deg)}
+.note h3{margin:8px 0;font-size:24px}
+.note p{margin:0;color:var(--mut)}
+.cake{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.layers{display:flex;flex-direction:column-reverse;gap:6px;max-width:360px;margin:auto;width:100%}
+.layers div{height:34px;border:2px solid var(--ink);border-radius:6px;transform:scaleX(0);transform-origin:left;transition:transform .7s cubic-bezier(.3,.8,.3,1)}
+.layers .top{height:22px;background:#fff;border-radius:40px 40px 6px 6px}
+.plate{background:var(--ink);color:#fff;max-width:none}
+.plate .w{max-width:1240px;margin:auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.plate .sk path,.plate .sk circle,.plate .sk ellipse{stroke:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:10px;padding:0;list-style:none}
+.chips li{border:2px solid var(--ink);padding:6px 14px;border-radius:99px}
+dl{display:grid;grid-template-columns:5em minmax(0,1fr);gap:12px;margin:0}dt{color:var(--mut)}dd{margin:0}
+.btn{display:inline-block;margin-top:20px;background:var(--ink);color:#fff;padding:12px 26px;text-decoration:none}
+footer{text-align:center;padding:40px 16px 70px;color:var(--mut);font-size:14px}
+.rv{opacity:0;transform:translateY(30px);transition:opacity .8s,transform .8s}
+.rv.in{opacity:1;transform:none}
+.grid .note.rv.in:nth-child(odd){transform:rotate(-1deg)}.grid .note.rv.in:nth-child(even){transform:rotate(1deg)}
+@media(max-width:760px){.hero,.cake,.plate .w{grid-template-columns:minmax(0,1fr)}.hero{min-height:auto}}
+@media(prefers-reduced-motion:reduce){.rv,.layers div{opacity:1;transform:none!important;transition:none}.draw *{stroke-dashoffset:0;transition:none}}
+</style></head><body>
+<div class="tag">提案範例網站</div>
+<div class="rb"></div>
+<div class="hero">
+<div class="rv"><div class="en">Melbourne Press Cafe</div><h1>墨爾本式的早午餐，<br>台大體育館對面。</h1>
+<p>班尼迪克蛋、布里歐、一杯好咖啡。盤子上的巧克力畫，是老闆親手畫的。</p></div>
+<svg class="sk draw" viewBox="0 0 420 360" aria-label="手繪咖啡與蛋的示意插畫"><ellipse pathLength="1" cx="210" cy="250" rx="180" ry="60"/><ellipse pathLength="1" cx="210" cy="245" rx="130" ry="38"/><path pathLength="1" d="M150 238c0-30 30-46 60-46s60 16 60 46"/><circle pathLength="1" cx="210" cy="222" r="18"/><path pathLength="1" d="M300 90h70v80a35 35 0 0 1-70 0z"/><path pathLength="1" d="M370 110h14a18 18 0 0 1 0 36h-14"/><path pathLength="1" d="M320 70c-8-14 8-20 0-34M345 70c-8-14 8-20 0-34"/><path pathLength="1" d="M60 120c20-40 60-40 80 0M70 140l60-10"/></svg>
+</div>
+<section><h2 class="rv"><small>what people come back for</small>客人最常點名的</h2>
+<div class="grid">
+<div class="note rv"><h3>班尼迪克蛋</h3><p>評論提到 34 次。半熟蛋配荷蘭醬，是店裡的招牌早午餐。</p></div>
+<div class="note rv"><h3>布里歐吐司</h3><p>評論提到 32 次。布里歐鮭魚吐司常被推薦。</p></div>
+<div class="note rv"><h3>捲捲薯條</h3><p>配餐的人氣選擇，客人說一定要加點。</p></div>
+<div class="note rv"><h3>火槍咖啡</h3><p>現場炙燒的特調咖啡，點了會有小小的表演。</p></div>
+</div></section>
+<section><div class="cake">
+<div class="layers" id="cake"><div style="background:#e40303"></div><div style="background:#ff8c00"></div><div style="background:#ffed00"></div><div style="background:#008026"></div><div style="background:#004dff"></div><div style="background:#750787"></div><div class="top"></div></div>
+<div class="rv"><h2><small>rainbow cake</small>彩虹蛋糕</h2><p>評論提到 35 次的甜點。一層一層切開，每一刀都是不同顏色。店裡是 LGBTQ+ 友善空間，這塊蛋糕也像是店的個性。</p><p style="color:var(--mut);font-size:14px">往下捲，蛋糕會一層一層疊起來。</p></div>
+</div></section>
+<section class="plate"><div class="w">
+<svg class="sk draw" viewBox="0 0 360 300" aria-label="盤子上的手繪巧克力畫示意"><circle pathLength="1" cx="180" cy="150" r="130"/><circle pathLength="1" cx="180" cy="150" r="100"/><path pathLength="1" d="M120 170c10-40 40-60 60-30s50 10 60-20M130 120c20 10 30 0 40-10M210 190c10 10 30 10 40 0"/><path pathLength="1" d="M150 90l8 14 16 2-12 10 3 16-15-8-15 8 3-16-12-10 16-2z"/></svg>
+<div class="rv"><h2><small>drawn by hand</small>盤子上的畫</h2><p>評論裡「畫」這個字出現了 52 次。老闆會用巧克力在盤子上畫圖，每一盤都不一樣，很多客人吃之前會先拍照。</p></div></div></section>
+<section><h2 class="rv"><small>good to know</small>來之前可以先知道</h2>
+<ul class="chips rv"><li>女性經營</li><li>LGBTQ+ 友善</li><li>不限時</li><li>有插座</li><li>只收現金</li><li>台大體育館停車場對面</li></ul>
+<p class="rv" style="color:var(--mut);margin-top:24px">店家最近在 Google 地圖分享過一道新菜：馬鈴薯泥、65 度溫泉蛋、牛排和慢燉牛肉醬汁的組合。季節新菜可以放在這一區。</p></section>
+<section id="visit"><div class="cake">
+<div class="rv"><h2><small>find us</small>怎麼來</h2>
+<dl><dt>地址</dt><dd>台北市大安區新生南路三段 56 巷 11 號</dd><dt>電話</dt><dd><a href="tel:0223678989">02-2367-8989</a></dd><dt>時間</dt><dd>營業時間待店家確認</dd><dt>社群</dt><dd>Facebook：MelbournePress</dd></dl>
+<a class="btn" href="https://www.google.com/maps/search/?api=1&query=%E5%A2%A8%E7%88%BE%E6%9C%AC%E5%B8%83%E8%95%BE%E6%96%AF%E5%92%96%E5%95%A1%E5%BB%B3">在 Google 地圖開啟</a></div>
+<svg class="sk draw" viewBox="0 0 360 260" aria-label="周邊手繪示意地圖"><rect pathLength="1" x="10" y="10" width="340" height="240" rx="10"/><path pathLength="1" d="M250 10v240"/><path pathLength="1" d="M10 140h240"/><rect pathLength="1" x="270" y="40" width="60" height="70"/><circle pathLength="1" cx="200" cy="120" r="12"/><path pathLength="1" d="M200 132v20"/></svg>
+</div></section>
+<div class="rb"></div>
+<footer>這是為墨爾本布蕾斯咖啡準備的網站提案範例，尚未經店家確認或授權。插畫為示意，菜單、價格與營業時間以店家提供為準。</footer>
+<script>{
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.2});
+document.querySelectorAll('.rv,.draw').forEach(el=>io.observe(el));
+const cake=document.getElementById('cake'),ls=[...cake.children];
+const rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const stack=()=>{const r=cake.getBoundingClientRect(),t=(innerHeight-r.top)/(innerHeight*.8);ls.forEach((l,i)=>{l.style.transform=(rm||t*ls.length>i+0.3)?'scaleX(1)':'scaleX(0)'})};
+addEventListener('scroll',()=>requestAnimationFrame(stack),{passive:true});stack();
+}</script></body></html>

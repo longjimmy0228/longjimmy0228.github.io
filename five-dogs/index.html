@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>5隻狗寵物美容生活館｜台電大樓站</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;900&display=swap" rel="stylesheet">
+<style>
+:root{--mint:#d8f0e6;--peach:#ffe1d2;--blue:#d6e6ff;--ink:#2f3a44;--accent:#ff7a59}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fffdf9;color:var(--ink);font:16px/1.85 "Zen Maru Gothic",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.tag{position:fixed;right:12px;top:12px;z-index:20;background:var(--accent);color:#fff;font-size:13px;padding:4px 14px;border-radius:20px}
+.lane{position:fixed;left:0;right:0;bottom:0;height:70px;z-index:8;pointer-events:none}
+.dog{position:absolute;bottom:4px;width:70px;height:56px;left:-90px;transition:left 1.4s cubic-bezier(.3,.8,.3,1)}
+.dog svg{width:100%;height:100%}
+.dog.walk svg{animation:hop .35s infinite alternate}
+@keyframes hop{to{transform:translateY(-4px)}}
+.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:60px clamp(18px,7vw,100px) 120px;background:radial-gradient(circle at 80% 30%,var(--peach),transparent 50%),radial-gradient(circle at 10% 80%,var(--mint),transparent 50%)}
+.five{font:900 clamp(120px,26vw,300px)/.85 "Zen Maru Gothic";color:var(--accent)}
+h1{font-size:clamp(34px,5.4vw,62px);line-height:1.15;margin:.1em 0}
+.hero p{max-width:26em;font-size:18px}
+section{padding:90px clamp(18px,7vw,100px)}
+.w{max-width:1100px;margin:auto}
+h2{font-size:clamp(28px,4.4vw,48px);margin:0 0 20px;line-height:1.25}
+.report{background:#fff;border-radius:22px;box-shadow:0 20px 50px -30px #2f3a4466;padding:30px clamp(18px,4vw,40px);max-width:620px;border:2px solid #eef}
+.report h3{margin:0 0 4px;font-size:22px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px}
+.report h3 small{font-size:13px;color:#7a8794;font-weight:500}
+.it{display:grid;grid-template-columns:34px minmax(0,1fr);gap:12px;padding:14px 0;border-bottom:2px dotted #e3e8ee;align-items:start}
+.ck{width:28px;height:28px;border-radius:50%;background:#eef2f6;display:grid;place-items:center;color:#fff;font-weight:900;transition:background .4s}
+.it.in .ck{background:#3bb38a}
+.it.in .ck::before{content:"✓"}
+.it b{font-size:18px}.it p{margin:0;color:#5c6a77;font-size:15px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.bubble{background:var(--blue);border-radius:30px 30px 30px 6px;padding:24px 28px;font-size:20px;position:relative}
+.bubble+.bubble{background:var(--mint);border-radius:30px 30px 6px 30px;margin-top:16px;margin-left:12%}
+.pill{display:inline-block;background:var(--peach);padding:6px 16px;border-radius:30px;margin:6px 8px 0 0;font-size:15px}
+dl{display:grid;grid-template-columns:4.5em minmax(0,1fr);gap:10px 14px;margin:0;font-size:17px}dt{color:#7a8794}dd{margin:0}
+.btn{display:inline-block;margin:22px 12px 0 0;background:var(--accent);color:#fff;padding:12px 26px;border-radius:30px;text-decoration:none;font-weight:900}
+.btn.o{background:none;color:var(--accent);border:2px solid var(--accent)}
+.foot{background:var(--mint)}
+footer{text-align:center;padding:30px 16px 110px;font-size:13px;color:#6b7785;background:var(--mint)}
+.rv{opacity:0;transform:translateY(24px) scale(.98);transition:opacity .8s,transform .8s}.rv.in{opacity:1;transform:none}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}.dog{width:54px;height:44px}}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.dog{transition:none}.dog.walk svg{animation:none}}
+</style></head><body>
+<div class="tag">提案範例網站</div>
+<div class="lane" id="lane" aria-hidden="true"></div>
+<div class="hero">
+<div class="five">5</div>
+<h1>5隻狗<br>寵物美容生活館</h1>
+<p>台電大樓站旁，羅斯福路三段 92 號。美容師把每一隻都當自己的孩子顧，洗完還會告訴你牠今天的皮膚狀況。往下滑，五隻狗會一隻一隻來報到。</p>
+</div>
+<section><div class="w two">
+<div><h2 class="rv">每一次的美容紀錄</h2><p class="rv">很多飼主說，最安心的是每次接回家時，美容師都會講牠的狀況。正式網站可以把這件事做成一張卡片：</p></div>
+<div class="report rv"><h3>美容紀錄卡 <small>範例・依店家流程調整</small></h3>
+<div class="it"><span class="ck"></span><div><b>洗澡</b><p>依毛量和膚質選擇洗劑。</p></div></div>
+<div class="it"><span class="ck"></span><div><b>吹整</b><p>慢慢吹乾，不怕吹風機的狗也會耐心處理。</p></div></div>
+<div class="it"><span class="ck"></span><div><b>修剪</b><p>指甲、腳底毛、造型，依你的需求。</p></div></div>
+<div class="it"><span class="ck"></span><div><b>皮膚檢查</b><p>看到紅、癢、皮屑會告訴你，提醒要不要看醫生。</p></div></div>
+<div class="it"><span class="ck"></span><div><b>回家前說明</b><p>今天的狀況，和下次建議的時間。</p></div></div>
+</div></div></section>
+<section style="background:#fff7f2"><div class="w two">
+<div class="rv"><div class="bubble">我家狗狗很怕生，第一次去會不會很緊張？</div><div class="bubble">評論常說店長很有耐心，也會注意到狗狗的小問題、給建議。第一次可以先打電話聊聊牠的個性。</div></div>
+<div class="rv"><h2>常被稱讚的地方</h2><span class="pill">美容師細心</span><span class="pill">環境乾淨</span><span class="pill">對狗有耐心</span><span class="pill">會講皮膚狀況</span><span class="pill">親切</span><p style="font-size:14px;color:#6b7785">整理自 Google 評論（2026 年 12 月，4.9 分、139 則）。</p></div>
+</div></section>
+<section class="foot" id="visit"><div class="w two">
+<div class="rv"><h2>預約美容</h2><dl><dt>地址</dt><dd>台北市中正區羅斯福路三段 92 號</dd><dt>電話</dt><dd><a href="tel:0223656676">02-2365-6676</a></dd><dt>時間</dt><dd>營業時間待店家確認</dd><dt>社群</dt><dd>Facebook 粉絲專頁</dd></dl>
+<a class="btn" href="tel:0223656676">打電話預約</a><a class="btn o" href="https://www.google.com/maps/search/?api=1&query=5%E9%9A%BB%E7%8B%97%E5%AF%B5%E7%89%A9%E7%BE%8E%E5%AE%B9%E7%94%9F%E6%B4%BB%E9%A4%A8">在 Google 地圖開啟</a></div>
+<p class="rv" style="font-size:18px">正式網站可以放上各體型的美容價目、可預約的時段，和「美容前請注意」的說明。價格待店家提供。</p></div></section>
+<footer>這是為 5隻狗寵物美容生活館準備的網站提案範例，尚未經店家確認或授權。插畫為示意，內容整理自公開評論，服務、價格與營業時間以店家提供為準。</footer>
+<script>{
+const rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.3});
+document.querySelectorAll('.rv,.it').forEach(el=>io.observe(el));
+document.querySelectorAll('.it').forEach((el,i)=>el.style.transitionDelay=i*.15+'s');
+const cols=['#c99a6b','#f3f0ea','#3d3d3d','#e8b860','#b07a54'],lane=document.getElementById('lane');
+const dogs=cols.map((c,i)=>{const d=document.createElement('div');d.className='dog';
+d.innerHTML='<svg viewBox="0 0 70 56"><ellipse cx="34" cy="32" rx="22" ry="12" fill="'+c+'" stroke="#2f3a44" stroke-width="2"/><circle cx="56" cy="22" r="10" fill="'+c+'" stroke="#2f3a44" stroke-width="2"/><path d="M52 14q-4-10 4-8" fill="'+c+'" stroke="#2f3a44" stroke-width="2"/><circle cx="59" cy="20" r="1.8" fill="#2f3a44"/><path d="M18 42v10M26 42v10M40 42v10M48 42v10" stroke="#2f3a44" stroke-width="3" stroke-linecap="round"/><path d="M12 28q-8-6-6-12" stroke="#2f3a44" stroke-width="3" fill="none" stroke-linecap="round"/></svg>';
+lane.appendChild(d);return d});
+let shown=-1;
+function f(){const k=Math.min(1,scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight));const n=rm?4:Math.min(4,Math.floor(k*5.5)-0);
+if(n===shown)return;shown=n;
+dogs.forEach((d,i)=>{const on=i<=n;const x=on?(6+i*(Math.min(innerWidth,900)/6.2))+'px':'-90px';if(d.style.left!==x){d.classList.add('walk');d.style.left=x;setTimeout(()=>d.classList.remove('walk'),1400)}})}
+addEventListener('scroll',()=>requestAnimationFrame(f),{passive:true});addEventListener('resize',()=>{shown=-2;f()});f();
+}</script></body></html>

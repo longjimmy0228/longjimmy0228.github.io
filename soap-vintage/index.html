@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Soap.VINTAGE｜古董與精品服飾・師大</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;1,6..96,400&family=Noto+Serif+TC:wght@300;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f5f0;--ink:#191714;--gold:#a8874a;--mut:#7d766b;--brick:#ece8df}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 16px/2 "Noto Serif TC",serif;overflow-x:clip}
+a{color:inherit}
+.bo{font-family:"Bodoni Moda",serif}
+.tag{position:fixed;left:12px;top:12px;z-index:20;background:var(--bg);border:1px solid var(--ink);font-size:11px;letter-spacing:.2em;padding:3px 10px}
+.hero{min-height:100vh;display:grid;place-items:center;text-align:center;padding:60px 18px;background-color:var(--brick);background-image:linear-gradient(#fff 2px,transparent 2px),linear-gradient(90deg,#fff 2px,transparent 2px),linear-gradient(90deg,#fff 2px,transparent 2px);background-size:100% 34px,80px 68px,80px 68px;background-position:0 0,0 0,40px 34px}
+.plate{background:var(--bg);padding:clamp(30px,6vw,70px) clamp(24px,7vw,90px);box-shadow:0 30px 60px -40px #0006}
+.plate .mini{letter-spacing:.5em;font-size:11px;color:var(--mut)}
+h1{font:400 italic clamp(56px,11vw,140px)/.9 "Bodoni Moda",serif;margin:.15em 0 .1em;letter-spacing:-.02em}
+h1 span{font-style:normal}
+.plate p{max-width:24em;margin:16px auto 0}
+.rule{height:1px;background:var(--ink);width:0;margin:20px auto;transition:width 1.4s}
+.rule.in{width:120px}
+section{max-width:1160px;margin:auto;padding:110px clamp(18px,6vw,70px)}
+h2{font:400 italic clamp(36px,6vw,72px)/1 "Bodoni Moda",serif;margin:0 0 10px}
+.sub{color:var(--mut);letter-spacing:.2em;font-size:13px}
+.lots{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:30px 24px;margin-top:60px}
+.lot{grid-column:span 4}
+.lot:nth-child(1){grid-column:1/span 5}.lot:nth-child(2){grid-column:7/span 5;margin-top:120px}.lot:nth-child(3){grid-column:2/span 4}.lot:nth-child(4){grid-column:8/span 5;margin-top:60px}
+.frame{aspect-ratio:4/5;background:#e9e4da;display:grid;place-items:center;overflow:hidden;border:1px solid #d6cfc1}
+.frame svg{width:70%;will-change:transform}
+.no{font:italic 400 15px "Bodoni Moda";color:var(--gold);margin-top:12px}
+.lot h3{font-weight:500;font-size:20px;margin:0}
+.lot p{margin:4px 0 0;color:var(--mut);font-size:15px}
+.big{font:400 italic clamp(28px,4vw,46px)/1.4 "Bodoni Moda",serif;max-width:20em}
+.cities{display:flex;gap:clamp(20px,5vw,60px);flex-wrap:wrap;margin-top:30px;font:400 clamp(22px,3vw,34px) "Bodoni Moda"}
+.cities span{opacity:.2;transition:opacity .8s}
+.cities.in span{opacity:1}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:50px}
+dl{display:grid;grid-template-columns:4.5em minmax(0,1fr);gap:10px 14px;margin:0}dt{color:var(--mut)}dd{margin:0}
+.btn{display:inline-block;margin:24px 12px 0 0;border:1px solid var(--ink);padding:10px 26px;text-decoration:none;letter-spacing:.15em;font-size:14px}
+.btn.f{background:var(--ink);color:var(--bg)}
+footer{text-align:center;padding:30px 16px 60px;font-size:13px;color:var(--mut)}
+.rv{opacity:0;transform:translateY(30px);transition:opacity 1.1s,transform 1.1s}.rv.in{opacity:1;transform:none}
+@media(max-width:760px){.lots{grid-template-columns:minmax(0,1fr)}.lot,.lot:nth-child(n){grid-column:auto;margin-top:0}.two{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.rule{width:120px}.cities span{opacity:1}}
+</style></head><body>
+<div class="tag">提案範例網站</div>
+<div class="hero"><div class="plate">
+<div class="mini">師大路 93 巷 5 號</div>
+<h1>Soap<span>.</span>VINTAGE</h1>
+<div class="rule rv"></div>
+<p>古董與精品服飾。白磚牆後面，是從巴黎、倫敦帶回來的包、飾品和歐洲老件。往下翻，像翻一本目錄。</p>
+</div></div>
+<section><h2 class="rv">Catalogue</h2><div class="sub rv">本季目錄・示意</div>
+<div class="lots">
+<div class="lot rv"><div class="frame"><svg data-sp=".12" viewBox="0 0 100 100" aria-hidden="true"><path d="M20 40h60l-6 46H26z" fill="#2a2621"/><path d="M36 40q0-22 14-22t14 22" fill="none" stroke="#a8874a" stroke-width="4"/><rect x="44" y="50" width="12" height="8" fill="#a8874a"/></svg></div><div class="no">Lot 01</div><h3>復古精品包</h3><p>評論說保存狀況都不錯，台灣少見的款式。</p></div>
+<div class="lot rv"><div class="frame"><svg data-sp="-.1" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="40" r="22" fill="none" stroke="#a8874a" stroke-width="3"/><path d="M50 62v20" stroke="#a8874a" stroke-width="3"/><circle cx="50" cy="86" r="5" fill="#8fb0b8"/></svg></div><div class="no">Lot 02</div><h3>飾品</h3><p>耳環、項鍊、胸針，適合慢慢挑。</p></div>
+<div class="lot rv"><div class="frame"><svg data-sp=".16" viewBox="0 0 100 100" aria-hidden="true"><path d="M30 18l20 10 20-10 8 70H22z" fill="#7a2f3a"/><path d="M50 28v60" stroke="#e7d2a6" stroke-width="2"/><path d="M22 60h56" stroke="#e7d2a6" stroke-width="5"/></svg></div><div class="no">Lot 03</div><h3>日本和服</h3><p>布料和花紋都很有份量。</p></div>
+<div class="lot rv"><div class="frame"><svg data-sp="-.14" viewBox="0 0 100 100" aria-hidden="true"><path d="M40 20h20v10q14 10 14 34v20H26V64q0-24 14-34z" fill="#c9bfa8" stroke="#2a2621" stroke-width="2"/><path d="M34 60h32" stroke="#a8874a" stroke-width="3"/></svg></div><div class="no">Lot 04</div><h3>歐洲老件</h3><p>評論提到價格實在。</p></div>
+</div><p class="rv" style="font-size:13px;color:var(--mut);margin-top:30px">插圖為示意。正式網站可以換成店內實拍，並標示「已售出」。</p></section>
+<section style="background:#efebe3;max-width:none"><div style="max-width:1160px;margin:auto">
+<p class="big rv">跟老闆聊一聊，常常就會找到喜歡的東西。很多人來過之後的感覺，是像在歐洲的小店裡尋寶。</p>
+<div class="cities" id="cities"><span>Paris</span><span>London</span><span>Kyoto</span><span>Taipei</span></div>
+<p class="rv" style="font-size:13px;color:var(--mut)">商品來源依評論描述，待店家確認。</p></div></section>
+<section id="visit"><div class="two">
+<div class="rv"><h2>Visit</h2><dl><dt>地址</dt><dd>台北市大安區師大路 93 巷 5 號 1 樓</dd><dt>電話</dt><dd><a href="tel:0223620019">02-2362-0019</a></dd><dt>時間</dt><dd>營業日與時間待店家確認</dd><dt>社群</dt><dd>Instagram</dd></dl>
+<a class="btn f" href="tel:0223620019">預約看貨</a><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Soap.VINTAGE%20%E5%B8%AB%E5%A4%A7%E8%B7%AF">Google 地圖</a></div>
+<p class="rv">正式網站可以做成每月上新的目錄頁，標上尺寸、狀況和是否還在。遠方的客人看到喜歡的，可以先預約到店看。</p></div></section>
+<footer>這是為 Soap.VINTAGE 準備的網站提案範例，尚未經店家確認或授權。插圖為示意，內容整理自公開評論，商品、價格與營業時間以店家提供為準。</footer>
+<script>{
+const rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.2});
+document.querySelectorAll('.rv,#cities').forEach(el=>io.observe(el));
+document.querySelectorAll('#cities span').forEach((s,i)=>s.style.transitionDelay=i*.3+'s');
+const art=[...document.querySelectorAll('[data-sp]')];
+function f(){if(rm)return;art.forEach(a=>{const r=a.parentNode.getBoundingClientRect();const c=(r.top+r.height/2-innerHeight/2);a.style.transform='translateY('+(c*+a.dataset.sp)+'px)'})}
+addEventListener('scroll',()=>requestAnimationFrame(f),{passive:true});f();
+}</script></body></html>

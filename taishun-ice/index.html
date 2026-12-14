@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>泰順製冰所｜豆花・剉冰・師大</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Yuji+Syuku&family=Noto+Sans+TC:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--wood:#b58a5c;--cloth:#fbf8f1;--ink:#2b2420;--sweet:#d9822b;--soy:#efe6cf}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--soy);color:var(--ink);font:16px/1.85 "Noto Sans TC",sans-serif;overflow-x:clip}
+a{color:inherit}
+.tag{position:fixed;right:12px;bottom:12px;z-index:30;background:var(--ink);color:var(--cloth);font:700 12px "Noto Sans TC";padding:5px 12px;border-radius:20px}
+.banner{min-height:92vh;display:grid;place-items:center;padding:60px 20px;background:linear-gradient(#a37a4e,#7f5c3a)}
+.cloth{background:var(--cloth);padding:60px clamp(26px,6vw,80px) 70px;text-align:center;max-width:560px;width:100%;transform-origin:top;box-shadow:0 20px 40px #0003;clip-path:polygon(0 0,100% 0,100% 94%,90% 100%,80% 95%,70% 100%,60% 95%,50% 100%,40% 95%,30% 100%,20% 95%,10% 100%,0 94%)}
+.cloth h1{font:400 clamp(48px,10vw,90px)/1.1 "Yuji Syuku",serif;margin:16px 0 10px;writing-mode:horizontal-tb}
+.cloth p{margin:0}
+.wrap{max-width:1150px;margin:auto;padding:90px clamp(18px,6vw,70px)}
+h2{font:400 clamp(32px,5vw,54px)/1.2 "Yuji Syuku",serif;margin:0 0 20px}
+.build{height:320vh;position:relative}
+.build .st{position:sticky;top:0;height:100vh;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center;max-width:1150px;margin:auto;padding:0 clamp(18px,6vw,70px)}
+#bowl{width:100%;max-width:440px;justify-self:center}
+.layer{transition:transform .6s cubic-bezier(.2,1.4,.4,1),opacity .4s;opacity:0;transform:translateY(-60px)}
+.layer.on{opacity:1;transform:none}
+.steps p{margin:0 0 12px;padding:10px 14px;border-left:4px solid #0002;opacity:.4;transition:opacity .3s,border-color .3s}
+.steps p.on{opacity:1;border-color:var(--sweet)}
+.swap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.toggle{display:inline-flex;border:2px solid var(--ink);border-radius:30px;overflow:hidden;margin:10px 0}
+.toggle button{font:700 16px "Noto Sans TC";padding:10px 20px;border:0;background:none;cursor:pointer;color:var(--ink)}
+.toggle button[aria-pressed=true]{background:var(--ink);color:var(--cloth)}
+#liquid{transition:fill .6s}
+.case{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.case span{background:var(--cloth);border:1px solid #0001;padding:14px 10px;text-align:center;font-weight:700;border-radius:4px}
+.visit{background:var(--ink);color:var(--cloth)}
+.btn{display:inline-block;margin:18px 12px 0 0;padding:12px 24px;background:var(--sweet);color:#fff;text-decoration:none;font-weight:700;border-radius:30px}
+.btn.o{background:none;border:2px solid var(--cloth)}
+footer{text-align:center;padding:30px 16px 70px;font-size:13px;color:#6a5e50}
+.rv{opacity:0;transform:translateY(20px);transition:opacity .8s,transform .8s}.rv.in{opacity:1;transform:none}
+@media(max-width:800px){.build .st,.swap{grid-template-columns:minmax(0,1fr)}.build .st{align-content:center;gap:10px}#bowl{max-width:240px}.steps p{font-size:14px;margin:0 0 6px;padding:6px 10px}.case{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(prefers-reduced-motion:reduce){.rv,.layer{opacity:1;transform:none;transition:none}}
+</style></head><body>
+<div class="tag">提案範例網站</div>
+<div class="banner"><div class="cloth" id="cloth">
+<svg width="58" height="58" viewBox="0 0 60 60" aria-label="小鹿標誌示意"><g fill="none" stroke="#2b2420" stroke-width="2.4" stroke-linecap="round"><path d="M22 18 L16 6 M16 12 L10 9 M38 18 L44 6 M44 12 L50 9"/><ellipse cx="30" cy="32" rx="11" ry="13"/><circle cx="26" cy="30" r="1.4" fill="#2b2420"/><circle cx="34" cy="30" r="1.4" fill="#2b2420"/><path d="M28 39 q2 2 4 0"/></g></svg>
+<h1>泰順製冰所</h1><p>豆花、剉冰、手作配料。<br>師大夜市旁的巷子裡，坐下來吃一碗。</p></div></div>
+<div class="build" id="build"><div class="st">
+<svg id="bowl" viewBox="0 0 300 260" role="img" aria-label="一碗豆花隨捲動逐層加上配料（示意）">
+<ellipse cx="150" cy="232" rx="90" ry="10" fill="#0001"/>
+<path d="M30 110 Q150 140 270 110 Q262 210 150 228 Q38 210 30 110Z" fill="#fff" stroke="#2b2420" stroke-width="3"/>
+<path d="M44 128 Q150 152 256 128 Q250 150 240 160 Q150 176 60 160 Q50 150 44 128Z" fill="#c9915a" opacity=".55"/>
+<g class="layer" data-i="0"><ellipse cx="150" cy="112" rx="112" ry="20" fill="#f6f0df" stroke="#d8ccb0"/></g>
+<g class="layer" data-i="1"><path d="M98 96 q14-16 32-2 q-6 14-30 8z M170 92 q18-12 34 4 q-12 12-32 2z" fill="#e29a45"/><path d="M118 104 q12-10 24 0 q-10 8-24 0z" fill="#d9822b"/></g>
+<g class="layer" data-i="2"><g fill="#c68a5a"><circle cx="86" cy="104" r="5"/><circle cx="96" cy="98" r="5"/><circle cx="210" cy="104" r="5"/><circle cx="200" cy="98" r="5"/><circle cx="150" cy="90" r="5"/></g></g>
+<g class="layer" data-i="3"><g fill="#a68aa8"><rect x="122" y="80" width="20" height="16" rx="5"/><rect x="176" y="88" width="18" height="14" rx="5"/><rect x="72" y="90" width="16" height="13" rx="5"/></g></g>
+<g class="layer" data-i="4"><g fill="#f3d27a" opacity=".85"><path d="M136 72 q8-12 16 0 q-8 6-16 0z"/><path d="M104 84 q6-10 14 0 q-7 5-14 0z"/><path d="M188 78 q6-10 14 0 q-7 5-14 0z"/></g></g>
+</svg>
+<div class="steps" id="steps">
+<h2>一層一層加上去</h2>
+<p data-i="0">嫩豆花打底。</p>
+<p data-i="1">招牌蜜地瓜，很多人每次都點。</p>
+<p data-i="2">花生，煮到軟。</p>
+<p data-i="3">芋頭，綿綿的。</p>
+<p data-i="4">還有桂花粉粿、桃膠、白木耳、青橄欖……店家說配料幾乎都是自己做的。</p>
+</div></div></div>
+<div class="wrap swap">
+<svg viewBox="0 0 200 160" role="img" aria-label="糖水或無糖豆漿的示意" style="max-width:320px;width:100%;justify-self:center"><path d="M20 60 Q100 80 180 60 Q174 136 100 146 Q26 136 20 60Z" fill="#fff" stroke="#2b2420" stroke-width="3"/><path id="liquid" d="M30 76 Q100 94 170 76 Q164 128 100 136 Q36 128 30 76Z" fill="#d9a35a"/></svg>
+<div><h2 class="rv">怕太甜？</h2><p class="rv">糖水可以換成無糖豆漿，評論說加價 NT$10 左右（待店家確認）。</p>
+<div class="toggle" role="group" aria-label="選擇湯底"><button type="button" aria-pressed="true" data-c="#d9a35a">糖水</button><button type="button" aria-pressed="false" data-c="#f4ecd8">無糖豆漿 +10</button></div>
+<p id="note" aria-live="polite" style="font-size:14px;color:#6a5e50">現在是糖水，傳統的甜。</p></div></div>
+<div class="wrap">
+<h2 class="rv">玻璃櫃裡的配料</h2>
+<div class="case rv"><span>蜜地瓜</span><span>花生</span><span>芋頭</span><span>紅豆</span><span>仙草</span><span>桃膠</span><span>白木耳</span><span>薏仁</span><span>桂花粉粿</span><span>青橄欖</span><span>燒麻糬</span><span>紅豆牛奶冰</span></div>
+<p class="rv" style="font-size:14px;color:#6a5e50">品項依季節和當天備料，價格待店家確認。評論提到的御三品豆花（地瓜、花生、芋頭）約 NT$75，待確認。</p>
+</div>
+<div class="visit"><div class="wrap" style="padding-top:70px;padding-bottom:70px">
+<h2 class="rv">在泰順街巷子裡</h2><p class="rv">台北市大安區泰順街 38 巷 38 號<br>電話 <a href="tel:0900751510">0900-751-510</a><br>營業時間待店家確認・可內用，沒有低消</p>
+<a class="btn" href="tel:0900751510">打電話</a><a class="btn o" href="https://www.google.com/maps/search/?api=1&query=%E6%B3%B0%E9%A0%86%E8%A3%BD%E5%86%B0%E6%89%80">在 Google 地圖開啟</a></div></div>
+<footer>這是為泰順製冰所準備的網站提案範例，尚未經店家確認或授權。插畫為示意，內容整理自公開評論，品項、價格與營業時間以店家提供為準。</footer>
+<script>{
+const rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.2});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const b=document.getElementById('build'),L=[...document.querySelectorAll('.layer')],P=[...document.querySelectorAll('#steps p')],cloth=document.getElementById('cloth');
+function f(){const r=b.getBoundingClientRect();const k=rm?1:Math.max(0,Math.min(1,-r.top/(b.offsetHeight-innerHeight)));const n=rm?5:Math.floor(k*5.99);
+L.forEach((l,i)=>l.classList.toggle('on',i<n||(i===0&&k>0)));P.forEach((p,i)=>p.classList.toggle('on',i<Math.max(1,n)));
+if(!rm){const s=Math.min(1,scrollY/innerHeight);cloth.style.transform='rotate('+(Math.sin(scrollY/90)*1.2*(1-s))+'deg) scaleY('+(1-s*.08)+')'}}
+addEventListener('scroll',()=>requestAnimationFrame(f),{passive:true});f();
+const liq=document.getElementById('liquid'),note=document.getElementById('note');
+document.querySelectorAll('.toggle button').forEach(bt=>bt.addEventListener('click',()=>{document.querySelectorAll('.toggle button').forEach(x=>x.setAttribute('aria-pressed',x===bt));liq.setAttribute('fill',bt.dataset.c);note.textContent=bt.textContent.includes('豆漿')?'換成無糖豆漿，甜味只剩配料本身。':'現在是糖水，傳統的甜。'}));
+}</script></body></html>

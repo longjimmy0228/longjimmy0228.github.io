@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Coffee loopy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;800&family=Outfit:wght@500;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fbfbf8;--ink:#1d1d1b;--mut:#6b6b66;--lem:#f2d43d;--line:#e4e3dc}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.tag{position:fixed;right:12px;bottom:12px;z-index:9;background:var(--ink);color:#fff;font-size:13px;padding:6px 12px;border-radius:99px}
+header{display:flex;justify-content:space-between;align-items:center;padding:18px clamp(16px,5vw,56px);position:sticky;top:0;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(6px);z-index:5}
+.logo{font:800 22px Outfit,sans-serif;letter-spacing:-.5px;display:flex;gap:8px;align-items:center}
+nav a{margin-left:18px;text-decoration:none;font-size:15px;color:var(--mut)}
+.hero{min-height:88vh;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:24px;padding:0 clamp(16px,5vw,56px);max-width:1240px;margin:auto}
+h1{font:800 clamp(40px,7vw,76px)/1.02 Outfit,"Noto Sans TC",sans-serif;margin:0 0 18px;letter-spacing:-1px}
+.hero p{font-size:18px;color:var(--mut);max-width:30em}
+.cup{width:100%;max-width:520px;justify-self:center}
+.btn{display:inline-block;margin-top:18px;padding:14px 26px;border-radius:99px;background:var(--ink);color:#fff;text-decoration:none;font-weight:500}
+#path{position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:none;z-index:0}
+main{position:relative}
+section{position:relative;z-index:1;max-width:1240px;margin:auto;padding:110px clamp(16px,5vw,56px)}
+h2{font:800 clamp(30px,4.6vw,48px)/1.1 "Noto Sans TC",sans-serif;margin:0 0 28px}
+.three{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px}
+.card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px}
+.card h3{margin:14px 0 6px;font-size:21px}
+.card p{margin:0;color:var(--mut)}
+.num{font:800 64px/1 Outfit,sans-serif;color:var(--lem);-webkit-text-stroke:1.5px var(--ink)}
+.band{background:var(--lem);max-width:none}
+.band .in-wrap{max-width:1240px;margin:auto}
+.quote{font:500 clamp(24px,3.6vw,38px)/1.45 "Noto Sans TC",sans-serif;max-width:22em}
+.small{font-size:13px;color:var(--mut)}
+.visit{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:30px;align-items:start}
+dl{margin:0;display:grid;grid-template-columns:5em minmax(0,1fr);gap:14px 10px;font-size:17px}
+dt{color:var(--mut)}dd{margin:0}
+footer{padding:40px clamp(16px,5vw,56px) 80px;color:var(--mut);font-size:14px;border-top:1px solid var(--line);max-width:1240px;margin:auto}
+.rv{opacity:0;transform:translateY(40px);transition:opacity .8s,transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.three .rv:nth-child(2){transition-delay:.12s}.three .rv:nth-child(3){transition-delay:.24s}
+@media(max-width:760px){.hero,.visit{grid-template-columns:minmax(0,1fr)}.hero{min-height:auto;padding-top:30px}nav{display:none}}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
+</style></head><body>
+<div class="tag">提案範例網站</div>
+<header><div class="logo"><svg width="34" height="20" viewBox="0 0 34 20"><path d="M10 3a7 7 0 1 0 0 14c6 0 8-14 14-14a7 7 0 1 1 0 14" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Coffee loopy</div>
+<nav><a href="#menu">喝什麼</a><a href="#why">為什麼來</a><a href="#visit">怎麼來</a></nav></header>
+<main>
+<svg id="path" preserveAspectRatio="none" viewBox="0 0 100 1000"><path id="lp" d="M80 40 C 20 120, 95 200, 50 260 S 5 380, 60 430 S 95 560, 30 620 S 10 760, 70 820 S 90 950, 50 990" fill="none" stroke="#f2d43d" stroke-width="1.6" stroke-linecap="round" pathLength="1"/></svg>
+<div class="hero">
+<div class="rv"><h1>早上七點半，<br>先繞進巷子<br>喝一杯。</h1>
+<p>羅斯福路三段 244 巷裡的小咖啡店。空間不大，但音樂放得好、座位舒服，老闆會記得你上次點了什麼。</p>
+<a class="btn" href="#visit">看位置與電話</a></div>
+<svg class="cup rv" viewBox="0 0 400 400" aria-label="咖啡杯示意插畫">
+<circle cx="200" cy="210" r="170" fill="#f2d43d"/>
+<path d="M110 170h170v70a85 85 0 0 1-170 0z" fill="#fff" stroke="#1d1d1b" stroke-width="6"/>
+<path d="M280 190h22a30 30 0 0 1 0 60h-26" fill="none" stroke="#1d1d1b" stroke-width="6"/>
+<ellipse cx="195" cy="172" rx="85" ry="14" fill="#8a5a3b" stroke="#1d1d1b" stroke-width="6"/>
+<path d="M175 170c10-14 30-14 40 0" fill="none" stroke="#f5e6d3" stroke-width="5" stroke-linecap="round"/>
+<g fill="none" stroke="#1d1d1b" stroke-width="5" stroke-linecap="round"><path class="st" d="M160 140c-12-18 12-26 0-46"/><path class="st" d="M200 140c-12-18 12-26 0-46"/><path class="st" d="M240 140c-12-18 12-26 0-46"/></g>
+<text x="200" y="370" text-anchor="middle" font-size="14" fill="#1d1d1b">示意插畫，正式版換店內照片</text></svg>
+</div>
+<section id="menu"><h2 class="rv">客人最常點的</h2>
+<div class="three">
+<div class="card rv"><div class="num">01</div><h3>三明治</h3><p>評論裡被提到最多次的一項。煙燻鮭魚口味常被點名，早上來一份剛好。</p></div>
+<div class="card rv"><div class="num">02</div><h3>松露系列</h3><p>不少客人專程為了松露口味的餐點回訪。品項名稱與價格待店家確認。</p></div>
+<div class="card rv"><div class="num">03</div><h3>手作布丁</h3><p>配咖啡的甜點首選，客人說口感扎實、甜度剛好。</p></div>
+</div>
+<p class="small rv" style="margin-top:22px">飲品：拿鐵、檸檬美式等。完整菜單與價格待店家提供。</p>
+</section>
+<section class="band" id="why"><div class="in-wrap">
+<p class="quote rv">空間小，但每個細節都有人在顧：好聽的音樂、好拍的角落，還有一個很貼心的老闆。</p>
+<p class="rv" style="margin-top:20px">整理自 Google 地圖上的顧客評論（4.8 顆星，約 280 則），以我們的話重新描述。</p>
+</div></section>
+<section><h2 class="rv">適合這樣來</h2>
+<div class="three">
+<div class="card rv"><h3>上課上班前</h3><p>早上開門，外帶一杯拿鐵加三明治就出發。</p></div>
+<div class="card rv"><h3>帶電腦坐一下</h3><p>店內有插座，評論裡常有人提到可以安靜做事。</p></div>
+<div class="card rv"><h3>懶得出門</h3><p>也有外送平台可以點，詳細平台待店家確認。</p></div>
+</div></section>
+<section id="visit"><div class="visit">
+<div class="rv"><h2>找到我們</h2>
+<dl><dt>地址</dt><dd>台北市中正區羅斯福路三段 244 巷 2 弄 2 號</dd>
+<dt>電話</dt><dd><a href="tel:0223457066">02-2345-7066</a></dd>
+<dt>時間</dt><dd>營業時間待店家確認</dd>
+<dt>社群</dt><dd>Instagram：coffee_loopy</dd></dl>
+<a class="btn" href="https://www.google.com/maps/search/?api=1&query=Coffee%20loopy%20%E7%BE%85%E6%96%AF%E7%A6%8F%E8%B7%AF%E4%B8%89%E6%AE%B5244%E5%B7%B72%E5%BC%842%E8%99%9F">在 Google 地圖開啟</a></div>
+<svg class="rv" viewBox="0 0 400 300" aria-label="周邊示意地圖"><rect width="400" height="300" rx="22" fill="#fff" stroke="#e4e3dc"/><path d="M40 260L360 40" stroke="#1d1d1b" stroke-width="14"/><text x="250" y="150" font-size="14" transform="rotate(-34 250 150)">羅斯福路三段</text><path d="M120 60v200M220 120h150" stroke="#e4e3dc" stroke-width="10"/><circle cx="160" cy="200" r="14" fill="#f2d43d" stroke="#1d1d1b" stroke-width="4"/><text x="180" y="206" font-size="15">Coffee loopy</text><text x="200" y="285" text-anchor="middle" font-size="12" fill="#6b6b66">示意圖，非實際比例</text></svg>
+</div></section>
+</main>
+<footer>這是為 Coffee loopy 準備的網站提案範例，尚未經店家確認或授權。圖片為示意插畫，菜單、價格與營業時間都以店家提供的資料為準。</footer>
+<script>{
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const p=document.getElementById('lp'),m=document.querySelector('main'),L=1;
+p.style.strokeDasharray=L;p.style.strokeDashoffset=L;
+const rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const draw=()=>{const r=m.getBoundingClientRect(),t=Math.min(1,Math.max(0,(innerHeight*.6-r.top)/r.height));p.style.strokeDashoffset=rm?0:L*(1-t)};
+addEventListener('scroll',()=>requestAnimationFrame(draw),{passive:true});draw();
+}</script></body></html>

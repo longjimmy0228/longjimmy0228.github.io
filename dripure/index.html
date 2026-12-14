@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dripure cafe 璞豆咖啡</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chocolate+Classical+Sans&family=Noto+Sans+TC:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fff;--sage:#5f7a63;--wood:#7a5235;--ink:#22261f;--mut:#61685d;--lamp:#ffd27a;--soft:#eef2ec}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 "Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+h1,h2,h3,.f{font-family:"Chocolate Classical Sans","Noto Sans TC",sans-serif;font-weight:400}
+.tag{position:fixed;right:12px;bottom:12px;z-index:9;background:var(--wood);color:#fff;font-size:13px;padding:6px 12px;border-radius:8px}
+.top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:100vh}
+.txt{background:var(--sage);color:#fff;padding:clamp(40px,8vw,100px) clamp(16px,5vw,64px);display:flex;flex-direction:column;justify-content:center}
+.txt h1{font-size:clamp(42px,6.5vw,80px);line-height:1.08;margin:0 0 20px}
+.txt p{font-size:18px;max-width:24em;opacity:.95}
+.stage{position:sticky;top:0;height:100vh;display:grid;place-items:center;background:var(--soft)}
+.house{width:min(86%,460px)}
+.win{transition:fill .6s}
+.win.on{fill:var(--lamp)}
+.steps{grid-column:2;margin-top:-100vh}
+.scene{min-height:100vh;display:flex;align-items:flex-end;padding:0 clamp(16px,4vw,40px) 60px}
+.scene .card{background:#fff;border-radius:18px;padding:24px;box-shadow:0 10px 30px rgba(0,0,0,.12);max-width:420px}
+.scene h3{font-size:26px;margin:0 0 6px;color:var(--wood)}
+.scene p{margin:0;color:var(--mut)}
+.left{grid-column:1;background:var(--sage)}
+section{max-width:1240px;margin:auto;padding:100px clamp(16px,5vw,56px)}
+h2{font-size:clamp(32px,4.8vw,50px);line-height:1.15;margin:0 0 30px;color:var(--sage)}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.pill{border:2px solid var(--sage);border-radius:16px;padding:20px}
+.pill b{display:block;font-size:30px;color:var(--wood);font-family:"Chocolate Classical Sans",sans-serif;font-weight:400}
+.bottom{background:var(--wood);color:#fff;max-width:none}
+.bottom .w{max-width:1240px;margin:auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px}
+.bottom h2{color:#fff}
+dl{display:grid;grid-template-columns:5em minmax(0,1fr);gap:12px;margin:0}dt{opacity:.75}dd{margin:0}
+.btn{display:inline-block;margin-top:22px;background:#fff;color:var(--wood);padding:13px 26px;border-radius:99px;text-decoration:none;font-weight:700}
+footer{text-align:center;padding:36px 16px 70px;color:var(--mut);font-size:14px}
+.rv{opacity:0;transform:translateY(30px);transition:opacity .8s,transform .8s}.rv.in{opacity:1;transform:none}
+@media(max-width:800px){.top{grid-template-columns:minmax(0,1fr)}.stage{grid-row:2;height:70vh;top:0;z-index:0}.steps{grid-column:1;grid-row:3;margin-top:-70vh;position:relative;z-index:1}.scene{min-height:80vh}.left{display:none}.bottom .w{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
+</style></head><body>
+<div class="tag">提案範例網站</div>
+<div class="top">
+<div class="txt"><h1>推開門，<br>像回到朋友家。</h1>
+<p>璞豆咖啡在溫州街一棟老房子裡。老闆夫妻總是笑著招呼，大桌小桌都有人在聊天、看書、慢慢喝咖啡。</p><p style="font-size:14px;opacity:.8">往下捲，看看這間房子裡在發生什麼。</p></div>
+<div class="stage"><svg class="house" viewBox="0 0 400 420" aria-label="老房子示意插畫，窗戶會隨捲動亮起">
+<path d="M40 180L200 50l160 130" fill="none" stroke="#7a5235" stroke-width="10" stroke-linejoin="round"/>
+<rect x="70" y="170" width="260" height="220" fill="#fff" stroke="#7a5235" stroke-width="8"/>
+<rect x="270" y="80" width="30" height="60" fill="#7a5235"/>
+<g class="smoke" fill="none" stroke="#9aa79b" stroke-width="5" stroke-linecap="round"><path d="M285 70c-10-14 10-20 0-34"/></g>
+<rect class="win" x="100" y="200" width="70" height="60" fill="#d9e1d6" stroke="#7a5235" stroke-width="5"/>
+<rect class="win" x="230" y="200" width="70" height="60" fill="#d9e1d6" stroke="#7a5235" stroke-width="5"/>
+<rect class="win" x="100" y="290" width="70" height="60" fill="#d9e1d6" stroke="#7a5235" stroke-width="5"/>
+<rect class="win" x="175" y="115" width="50" height="40" rx="20" fill="#d9e1d6" stroke="#7a5235" stroke-width="5"/>
+<rect x="225" y="290" width="80" height="100" fill="#5f7a63" stroke="#7a5235" stroke-width="5"/><circle cx="290" cy="345" r="5" fill="#ffd27a"/>
+<path d="M30 390h340" stroke="#7a5235" stroke-width="8"/>
+<text x="200" y="414" text-anchor="middle" font-size="13" fill="#61685d">示意插畫</text></svg></div>
+<div class="left"></div>
+<div class="steps">
+<div class="scene"><div class="card"><h3>午後的套餐</h3><p>香菇雞湯套餐配一杯拿鐵，是評論裡常見的組合。「套餐」被提到 18 次。</p></div></div>
+<div class="scene"><div class="card"><h3>一塊蛋糕</h3><p>客人說蛋糕好吃，很適合配手沖。每日品項待店家提供。</p></div></div>
+<div class="scene"><div class="card"><h3>燕麥奶拿鐵與手沖</h3><p>不喝牛奶的人也有選擇，手沖豆單可以放在這裡。</p></div></div>
+<div class="scene"><div class="card"><h3>窗邊的水晶</h3><p>店裡也販售水晶小物，是很多人第一次來會注意到的角落。</p></div></div>
+</div></div>
+<section><h2 class="rv">常被提到的小事</h2>
+<div class="row">
+<div class="pill rv"><b>環境</b>老房子改的空間，有家的感覺（20 則評論提到）</div>
+<div class="pill rv"><b>插座</b>座位有插座（16 則評論提到）</div>
+<div class="pill rv"><b>Wi-Fi</b>可以帶電腦來（13 則評論提到）</div>
+<div class="pill rv"><b>友善</b>Google 地圖標示為 LGBTQ+ 友善空間</div></div>
+<p class="rv" style="color:var(--mut);font-size:14px;margin-top:20px">整理自 Google 地圖評論（4.8 顆星，約 440 則），以我們自己的話描述。</p></section>
+<section class="bottom" id="visit"><div class="w">
+<div class="rv"><h2>來坐坐</h2><p>捷運台電大樓站步行可到，就在溫州街上。人多的時候老闆一樣笑著接待，大桌聚會可以先打電話問。</p></div>
+<div class="rv"><dl><dt>地址</dt><dd>台北市大安區溫州街 66 號</dd><dt>電話</dt><dd><a href="tel:0223689466">02-2368-9466</a></dd><dt>時間</dt><dd>營業時間與公休日待店家確認</dd><dt>社群</dt><dd>Facebook 粉絲專頁</dd></dl>
+<a class="btn" href="https://www.google.com/maps/search/?api=1&query=Dripure%20cafe%20%E7%92%9E%E8%B1%86%E5%92%96%E5%95%A1">在 Google 地圖開啟</a></div></div></section>
+<footer>這是為璞豆咖啡準備的網站提案範例，尚未經店家確認或授權。插畫為示意，菜單、價格與營業時間以店家提供為準。</footer>
+<script>{
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.2});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const wins=[...document.querySelectorAll('.win')],sc=[...document.querySelectorAll('.scene')];
+const sio=new IntersectionObserver(es=>es.forEach(e=>{const i=sc.indexOf(e.target);if(e.isIntersecting)wins.forEach((w,k)=>w.classList.toggle('on',k<=i))}),{threshold:.55});
+sc.forEach(s=>sio.observe(s));
+const sm=document.querySelector('.smoke');const rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+if(!rm)addEventListener('scroll',()=>requestAnimationFrame(()=>{sm.style.transform='translateY('+(-(scrollY%60)/3)+'px)';sm.style.opacity=1-(scrollY%60)/80}),{passive:true});
+}</script></body></html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>奇米屋烘培｜汀州路的早晨麵包店</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;900&family=Noto+Sans+TC:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--kraft:#d9b98c;--kraft2:#c9a473;--brown:#5a3a20;--red:#c8402c;--cream:#fff8ec}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;color:var(--brown);font:16px/1.85 "Noto Sans TC",system-ui,sans-serif;background:var(--cream);overflow-x:clip}
+a{color:inherit}
+.round{font-family:"Zen Maru Gothic","Noto Sans TC",sans-serif}
+.tag{position:fixed;left:12px;top:12px;z-index:20;background:var(--red);color:#fff;font-size:13px;padding:4px 12px;border-radius:30px}
+.sky{position:fixed;inset:0;z-index:-1;background:linear-gradient(#2d3a5c,#e88a5c 60%,#ffd9a0)}
+.hero{min-height:100vh;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:20px;padding:0 clamp(18px,6vw,80px);color:#fff}
+.clock{font:900 clamp(64px,12vw,150px)/1 "Zen Maru Gothic";letter-spacing:-.02em}
+.hero h1{font:900 clamp(40px,6vw,72px)/1.1 "Zen Maru Gothic";margin:.1em 0}
+.hero p{max-width:24em;font-size:18px}
+#sun{width:min(100%,380px);justify-self:center}
+.bag{background:var(--kraft);background-image:repeating-linear-gradient(90deg,transparent 0 3px,#0000000a 3px 4px);color:var(--brown)}
+section{padding:90px clamp(18px,6vw,80px)}
+.w{max-width:1150px;margin:auto}
+h2{font:900 clamp(30px,4.6vw,52px)/1.2 "Zen Maru Gothic";margin:0 0 26px}
+.tray{position:relative;background:#7d7d80;border-radius:6px;padding:22px 18px 18px;margin:30px 0;box-shadow:inset 0 3px 0 #ffffff55,0 14px 0 -6px #00000033;transform:translateX(-110%);transition:transform 1s cubic-bezier(.2,.9,.3,1)}
+.tray:nth-of-type(even){transform:translateX(110%)}
+.tray.in{transform:none}
+.tray .row{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px}
+.bread{background:var(--cream);border-radius:10px;padding:14px;text-align:center}
+.bread svg{width:96px;height:64px}
+.bread b{display:block;font:900 18px "Zen Maru Gothic"}
+.bread span{font-size:14px}
+.sticker{display:inline-block;background:#ffe04a;color:var(--brown);border-radius:50%;width:110px;height:110px;display:inline-grid;place-items:center;text-align:center;font:900 15px/1.2 "Zen Maru Gothic";transform:rotate(-12deg);box-shadow:0 4px 0 #0002;padding:10px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.quote{font:900 clamp(24px,3.4vw,36px)/1.5 "Zen Maru Gothic"}
+.white{background:var(--cream)}
+dl{display:grid;grid-template-columns:4.5em minmax(0,1fr);gap:10px 14px;margin:0;font-size:17px}dt{opacity:.7}dd{margin:0}
+.btn{display:inline-block;margin:22px 12px 0 0;background:var(--red);color:#fff;padding:12px 26px;border-radius:30px;text-decoration:none;font-weight:700}
+.btn.o{background:none;color:var(--red);border:2px solid var(--red)}
+footer{background:var(--cream);text-align:center;padding:30px 16px 60px;font-size:13px;color:#8a6a4c}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s}.rv.in{opacity:1;transform:none}
+@media(max-width:760px){.hero,.two{grid-template-columns:minmax(0,1fr)}.hero{padding-top:70px}}
+@media(prefers-reduced-motion:reduce){.rv,.tray{opacity:1;transform:none;transition:none}}
+</style></head><body>
+<div class="sky" id="sky"></div>
+<div class="tag">提案範例網站</div>
+<div class="hero">
+<div><div class="clock" id="clock">06:00</div><h1>奇米屋烘培</h1><p>汀州路二段 214 號。天亮不久就開門，玻璃櫃裡是熱狗麵包、餐包、蔥麵包、布丁。附近很多人從小吃到大。</p></div>
+<svg id="sun" viewBox="0 0 300 300" aria-hidden="true"><circle id="sunc" cx="150" cy="240" r="70" fill="#ffd25e"/><rect x="0" y="230" width="300" height="70" fill="#5a3a20" opacity=".25"/><path d="M60 230 q30 -26 60 0 M130 230 q30 -36 70 0 M210 230 q24 -20 48 0" fill="#e8b874" stroke="#5a3a20" stroke-width="3"/></svg>
+</div>
+<div class="bag">
+<section><div class="w">
+<h2 class="rv">剛出爐的幾盤</h2>
+<div class="tray"><div class="row">
+<div class="bread"><svg viewBox="0 0 96 64"><rect x="8" y="22" width="80" height="30" rx="15" fill="#d99a4e"/><rect x="14" y="28" width="68" height="12" rx="6" fill="#b5452c"/></svg><b>熱狗麵包</b><span>經典的那一種</span></div>
+<div class="bread"><svg viewBox="0 0 96 64"><circle cx="30" cy="38" r="18" fill="#e0a85c"/><circle cx="62" cy="38" r="18" fill="#e0a85c"/><circle cx="46" cy="28" r="16" fill="#eab774"/></svg><b>餐包</b><span>一袋帶回家</span></div>
+<div class="bread"><svg viewBox="0 0 96 64"><ellipse cx="48" cy="38" rx="38" ry="18" fill="#dca05a"/><path d="M20 34l8-6 8 6 8-6 8 6 8-6 8 6 8-6" stroke="#4f8a3c" stroke-width="4" fill="none"/></svg><b>蔥麵包</b><span>鹹的也有</span></div>
+</div></div>
+<div class="tray"><div class="row">
+<div class="bread"><svg viewBox="0 0 96 64"><path d="M28 54h40l-6-34H34z" fill="#f2c45c"/><path d="M34 20h28l-2-8H36z" fill="#7a3d18"/></svg><b>布丁</b><span>評論常提到</span></div>
+<div class="bread"><svg viewBox="0 0 96 64"><path d="M14 46q34-40 68 0z" fill="#e7b467"/><path d="M24 44q24-22 48 0" stroke="#b07a2a" stroke-width="3" fill="none"/></svg><b>咖哩滷肉酥餅</b><span>老派口味</span></div>
+<div class="bread"><svg viewBox="0 0 96 64"><rect x="8" y="28" width="80" height="18" rx="9" fill="#d18f45"/><path d="M22 30l8 12M40 30l8 12M58 30l8 12" stroke="#f4d9a8" stroke-width="3"/></svg><b>法國麵包</b><span>長長一條</span></div>
+</div></div>
+<div class="tray"><div class="row">
+<div class="bread"><svg viewBox="0 0 96 64"><rect x="20" y="24" width="56" height="30" fill="#fff3dc" stroke="#e0a85c" stroke-width="3"/><circle cx="48" cy="20" r="6" fill="#d9415d"/></svg><b>鮮奶油蛋糕</b><span>可問是否接訂</span></div>
+<div class="bread"><svg viewBox="0 0 96 64"><circle cx="48" cy="38" r="22" fill="#c98a4c"/><circle cx="48" cy="38" r="10" fill="#a888c8"/></svg><b>芋頭麵包</b><span>芋頭控</span></div>
+<div class="bread"><svg viewBox="0 0 96 64"><ellipse cx="48" cy="40" rx="34" ry="16" fill="#e7c08a"/><path d="M26 36h44" stroke="#8fbf5a" stroke-width="6"/></svg><b>沙拉麵包</b><span>早餐配牛奶</span></div>
+</div></div>
+<p class="rv" style="font-size:14px">品項依評論整理，每天出爐的種類與時間以店內為準。</p>
+</div></section>
+<section><div class="w two">
+<div class="rv"><span class="sticker">咖哩<br>滷肉酥餅<br>約 NT$70</span><p style="font-size:13px;margin-top:14px">價格依評論描述，待店家確認。</p></div>
+<div class="rv quote">不是網美店，是從小吃到大的那間麵包店。</div>
+</div></section></div>
+<section class="white" id="visit"><div class="w two">
+<div class="rv"><h2>早上來買</h2><dl><dt>地址</dt><dd>台北市中正區汀州路二段 214 號</dd><dt>電話</dt><dd><a href="tel:0223640029">02-2364-0029</a></dd><dt>時間</dt><dd>評論顯示約 07:30 開門，詳細時間待店家確認</dd></dl>
+<a class="btn" href="tel:0223640029">打電話訂蛋糕</a><a class="btn o" href="https://www.google.com/maps/search/?api=1&query=%E5%A5%87%E7%B1%B3%E5%B1%8B%E7%83%98%E5%9F%B9%20%E6%B1%80%E5%B7%9E%E8%B7%AF">在 Google 地圖開啟</a></div>
+<p class="rv" style="font-size:18px">正式網站可以放上每天的出爐時間表，和生日蛋糕的預訂方式。想吃某一款的人就知道幾點來。</p></div></section>
+<footer>這是為奇米屋烘培準備的網站提案範例，尚未經店家確認或授權。插畫為示意，內容整理自公開評論，品項、價格與營業時間以店家提供為準。</footer>
+<script>{
+const rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.2});
+document.querySelectorAll('.rv,.tray').forEach(el=>io.observe(el));
+const clock=document.getElementById('clock'),sun=document.getElementById('sunc'),sky=document.getElementById('sky');
+function f(){const k=rm?1:Math.min(1,scrollY/innerHeight);const m=360+k*90;
+const r=Math.round(m/10)*10;clock.textContent=String(Math.floor(r/60)).padStart(2,'0')+':'+String(r%60).padStart(2,'0');
+if(k>=1)clock.textContent='07:30';
+sun.setAttribute('cy',240-k*150);
+sky.style.background='linear-gradient(hsl('+(225-k*190)+',45%,'+(26+k*50)+'%),hsl(25,80%,'+(64+k*20)+'%) 60%,#ffe7bf)'}
+addEventListener('scroll',()=>requestAnimationFrame(f),{passive:true});f();
+}</script></body></html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>灣家喜文具店｜泰順街・師大</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Klee+One:wght@400;600&family=Noto+Sans+TC:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff7e8;--pink:#f4a3b5;--teal:#5bb5a2;--yellow:#ffd65a;--ink:#2c2a29;--stamp:#c23b3b}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.85 "Noto Sans TC",sans-serif;overflow-x:clip}
+a{color:inherit}
+.tag{position:fixed;left:12px;bottom:12px;z-index:30;background:var(--yellow);border:2px solid var(--ink);font:700 12px "Noto Sans TC";padding:3px 10px;transform:rotate(-3deg)}
+.hero{min-height:100vh;position:relative;display:grid;place-items:center;padding:60px 20px;overflow:hidden}
+.hero h1{font:600 clamp(46px,9vw,108px)/1.1 "Klee One",serif;margin:0;text-align:center;position:relative;z-index:2;background:var(--bg);padding:10px 24px;border:3px solid var(--ink);box-shadow:6px 6px 0 var(--ink)}
+.hero h1 small{display:block;font-size:.26em;font-family:"Noto Sans TC"}
+.stk{position:absolute;z-index:1;font:600 15px "Klee One";padding:10px 16px;border:2px solid var(--ink);background:#fff;border-radius:14px;box-shadow:3px 3px 0 #0002;transition:transform .2s}
+.wrap{max-width:1100px;margin:auto;padding:90px clamp(18px,6vw,70px)}
+h2{font:600 clamp(30px,4.6vw,50px)/1.2 "Klee One",serif;margin:0 0 20px}
+.rally{background:#fff;border:3px solid var(--ink);border-radius:20px;padding:28px;box-shadow:8px 8px 0 var(--teal)}
+.slots{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin:18px 0}
+.slot{aspect-ratio:1;border:2px dashed #2c2a2966;border-radius:50%;display:grid;place-items:center;background:none;cursor:pointer;font:600 13px "Klee One";color:#2c2a2988;padding:0;position:relative}
+.slot svg{position:absolute;inset:6%;width:88%;height:88%;opacity:0;transform:scale(1.6) rotate(-20deg);transition:opacity .2s,transform .25s cubic-bezier(.3,1.6,.5,1)}
+.slot[aria-pressed=true] svg{opacity:1;transform:scale(1) rotate(var(--r,0deg))}
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px;text-align:center}
+.cal div{padding:16px 4px;border:2px solid var(--ink);border-radius:10px;background:#fff;font-weight:700}
+.cal div.q{background:var(--yellow)}
+.cal div span{display:block;font-size:12px;font-weight:400}
+.makers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.makers div{background:#fff;border:2px solid var(--ink);border-radius:16px;padding:22px}
+.makers div:nth-child(2){transform:rotate(1.2deg)}.makers div:nth-child(3){transform:rotate(-1deg)}
+.btn{display:inline-block;margin:18px 12px 0 0;padding:12px 24px;background:var(--pink);border:2px solid var(--ink);color:var(--ink);text-decoration:none;font-weight:700;border-radius:30px;box-shadow:3px 3px 0 var(--ink)}
+footer{text-align:center;padding:30px 16px 70px;font-size:13px;color:#6b6460}
+.rv{opacity:0;transform:translateY(20px) rotate(-1deg);transition:opacity .7s,transform .7s cubic-bezier(.3,1.4,.5,1)}.rv.in{opacity:1;transform:none}
+@media(max-width:780px){.slots{grid-template-columns:repeat(3,minmax(0,1fr))}.makers{grid-template-columns:minmax(0,1fr)}.cal{gap:4px}.cal div{padding:10px 2px;font-size:14px}.stk{font-size:12px;padding:6px 10px}}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
+</style></head><body>
+<div class="tag">提案範例網站</div>
+<section class="hero">
+<div class="stk" data-s=".5" style="left:6%;top:14%;transform:rotate(-8deg);background:var(--pink)">手繪貼紙</div>
+<div class="stk" data-s="-.4" style="right:8%;top:18%;transform:rotate(6deg);background:var(--yellow)">台灣日常</div>
+<div class="stk" data-s=".3" style="left:10%;bottom:16%;transform:rotate(5deg)">木頭造型印章</div>
+<div class="stk" data-s="-.6" style="right:6%;bottom:20%;transform:rotate(-4deg);background:#d7efe9">創作者小物</div>
+<div class="stk" data-s=".8" style="left:42%;top:8%;transform:rotate(3deg)">閱讀角落</div>
+<h1>灣家喜<small>文具店・原針線盒</small></h1>
+</section>
+<section class="wrap">
+<h2 class="rv">集章時間</h2>
+<p class="rv">店外有榻榻米和電風扇，坐下來慢慢蓋紀念章。點點看下面的格子。</p>
+<div class="rally rv">
+<strong>灣家喜 集章卡</strong>（示意）
+<div class="slots" id="slots"></div>
+<p id="msg" aria-live="polite" style="margin:0;font-size:15px">還沒蓋章。</p>
+</div>
+</section>
+<section class="wrap" style="padding-top:20px">
+<h2 class="rv">這週有開嗎？</h2>
+<p class="rv">店只在部分日子營業，很多人來之前不知道。正式網站可以在這裡放每週的開店日。</p>
+<div class="cal rv" aria-label="開店日示意，待店家確認">
+<div class="q">一<span>待確認</span></div><div class="q">二<span>待確認</span></div><div class="q">三<span>待確認</span></div><div class="q">四<span>待確認</span></div><div class="q">五<span>待確認</span></div><div class="q">六<span>待確認</span></div><div class="q">日<span>待確認</span></div>
+</div>
+</section>
+<section class="wrap">
+<h2 class="rv">很多創作者的作品</h2>
+<div class="makers">
+<div class="rv"><b>老闆也畫畫</b><br>店主本身是插畫創作者，店裡選的東西都很用心。</div>
+<div class="rv"><b>可愛又實在</b><br>手繪小物把台灣的生活畫得很可愛，價格也不貴。</div>
+<div class="rv"><b>打卡送貼紙</b><br>評論提到打卡可以拿一張貼紙（活動待店家確認）。</div>
+</div>
+</section>
+<section class="wrap" style="padding-top:20px">
+<h2 class="rv">像在陽台上的小店</h2>
+<p class="rv">台北市大安區泰順街 50 巷 28 號<br>電話 <a href="tel:0287733213">02-8773-3213</a><br>營業日與時間待店家確認・可用手機載具</p>
+<a class="btn" href="https://www.google.com/maps/search/?api=1&query=%E7%81%A3%E5%AE%B6%E5%96%9C%E6%96%87%E5%85%B7%E5%BA%97">在 Google 地圖開啟</a><a class="btn" style="background:#d7efe9" href="tel:0287733213">打電話</a>
+</section>
+<footer>這是為灣家喜文具店準備的網站提案範例，尚未經店家確認或授權。插畫與印章為示意，內容整理自公開評論，商品、活動與營業時間以店家提供為準。</footer>
+<script>{
+const rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.2});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const shapes=['<circle cx="50" cy="50" r="40" fill="none" stroke="#c23b3b" stroke-width="5"/><path d="M30 55 q20 -30 40 0" stroke="#c23b3b" stroke-width="5" fill="none"/>','<rect x="14" y="14" width="72" height="72" rx="8" fill="none" stroke="#c23b3b" stroke-width="5"/><path d="M30 64 L50 30 L70 64Z" fill="#c23b3b"/>','<circle cx="50" cy="50" r="40" fill="none" stroke="#c23b3b" stroke-width="5"/><path d="M50 22 L58 42 L80 44 L62 58 L68 80 L50 68 L32 80 L38 58 L20 44 L42 42Z" fill="#c23b3b"/>','<path d="M50 12 L88 50 L50 88 L12 50Z" fill="none" stroke="#c23b3b" stroke-width="5"/><circle cx="50" cy="50" r="12" fill="#c23b3b"/>','<circle cx="50" cy="50" r="40" fill="none" stroke="#c23b3b" stroke-width="5" stroke-dasharray="8 5"/><path d="M34 46 q16 -22 32 0 q-16 26 -32 0Z" fill="#c23b3b"/>','<rect x="14" y="22" width="72" height="56" rx="28" fill="none" stroke="#c23b3b" stroke-width="5"/><path d="M34 50h32M50 36v28" stroke="#c23b3b" stroke-width="5"/>'];
+const box=document.getElementById('slots'),msg=document.getElementById('msg');
+shapes.forEach((s,i)=>{const b=document.createElement('button');b.type='button';b.className='slot';b.setAttribute('aria-pressed','false');b.setAttribute('aria-label','第 '+(i+1)+' 個章');b.style.setProperty('--r',((i*37)%30-15)+'deg');b.innerHTML=(i+1)+'<svg viewBox="0 0 100 100" aria-hidden="true">'+s+'</svg>';b.addEventListener('click',()=>{b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')==='true'?'false':'true');const n=box.querySelectorAll('[aria-pressed=true]').length;msg.textContent=n===6?'六個章都蓋好了！實際店裡的章待店家確認。':n?'已經蓋了 '+n+' 個章。':'還沒蓋章。'});box.appendChild(b)});
+const stk=[...document.querySelectorAll('.stk')];const base=stk.map(s=>s.style.transform);
+function f(){if(rm)return;stk.forEach((s,i)=>{s.style.transform=base[i]+' translateY('+(scrollY*parseFloat(s.dataset.s))+'px)'})}
+addEventListener('scroll',()=>requestAnimationFrame(f),{passive:true});f();
+}</script></body></html>

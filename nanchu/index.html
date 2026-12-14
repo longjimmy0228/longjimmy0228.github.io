@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>難吃 2019｜師大路的小麵店</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@500;900&family=Noto+Sans+TC:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f4ede0;--ink:#1d1a17;--chili:#c8321e;--oil:#e8a03a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.85 "Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.tag{position:fixed;right:12px;top:12px;z-index:20;background:var(--ink);color:var(--paper);font-size:13px;padding:4px 12px;border-radius:2px}
+#noodle{position:absolute;left:0;top:0;width:100%;pointer-events:none;z-index:0}
+main{position:relative}
+.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;padding:80px clamp(18px,6vw,90px);position:relative;z-index:1}
+.kicker{font-size:14px;letter-spacing:.3em;color:var(--chili)}
+.name{position:relative;display:inline-block;font:900 clamp(96px,24vw,280px)/.95 "Noto Serif TC",serif;margin:.1em 0 0;letter-spacing:-.02em}
+.name .strike{position:absolute;left:-4%;top:52%;height:.09em;width:108%;background:var(--chili);transform-origin:left;transform:scaleX(0) rotate(-4deg)}
+.name sup{font:700 .16em/1 "Noto Sans TC";vertical-align:top;margin-left:.2em}
+.after{font:500 clamp(26px,4vw,44px)/1.3 "Noto Serif TC",serif;margin:18px 0 0;opacity:0;transform:translateY(14px);transition:.6s}
+.after.on{opacity:1;transform:none}
+.after b{color:var(--chili)}
+.lead{max-width:30em;margin-top:18px;font-size:17px}
+section{position:relative;z-index:1;padding:90px clamp(18px,6vw,90px)}
+h2{font:900 clamp(32px,5vw,58px)/1.15 "Noto Serif TC",serif;margin:0 0 26px}
+.wrap{max-width:1100px;margin:auto}
+/* order slip */
+.slip{background:#fffdf8;max-width:560px;padding:34px 30px 26px;box-shadow:0 1px 0 #0002,0 20px 40px -24px #0006;position:relative;transform:rotate(-1.2deg)}
+.slip::before,.slip::after{content:"";position:absolute;left:0;right:0;height:12px;background:radial-gradient(circle at 6px 0,var(--paper) 6px,transparent 6.5px) 0 0/12px 12px repeat-x}
+.slip::before{top:-1px}.slip::after{bottom:-1px;transform:scaleY(-1)}
+.slip h3{font:900 22px "Noto Serif TC",serif;margin:0 0 4px;border-bottom:2px solid var(--ink);padding-bottom:8px;display:flex;justify-content:space-between}
+.slip h3 small{font:400 13px "Noto Sans TC";align-self:end}
+.row{display:grid;grid-template-columns:30px minmax(0,1fr);gap:10px;padding:14px 0;border-bottom:1px dashed #0003}
+.box{width:22px;height:22px;border:2px solid var(--ink);margin-top:4px;position:relative}
+.box::after{content:"";position:absolute;left:4px;top:-6px;width:10px;height:20px;border:solid var(--chili);border-width:0 4px 4px 0;transform:rotate(40deg) scale(0);transition:transform .35s cubic-bezier(.5,1.8,.5,1)}
+.row.in .box::after{transform:rotate(40deg) scale(1)}
+.row b{font-size:19px}.row p{margin:2px 0 0;color:#5a524a;font-size:15px}
+.note{font-size:13px;color:#6d645b;margin-top:14px}
+.two{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:50px;align-items:start}
+.seats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;max-width:340px;margin:20px 0}
+.seat{aspect-ratio:1;border-radius:50%;background:var(--ink);transform:scale(0);transition:transform .4s}
+.seats.in .seat{transform:scale(1)}
+.big{font:900 clamp(60px,10vw,120px)/1 "Noto Serif TC",serif;color:var(--chili)}
+.red{background:var(--chili);color:var(--paper)}
+.red h2{color:var(--paper)}
+dl{display:grid;grid-template-columns:4.5em minmax(0,1fr);gap:10px 14px;font-size:17px;margin:0}dt{opacity:.75}dd{margin:0}
+.btn{display:inline-block;margin:24px 12px 0 0;padding:13px 24px;background:var(--paper);color:var(--chili);font-weight:700;text-decoration:none;border-radius:2px}
+.btn.o{background:none;color:var(--paper);border:2px solid var(--paper)}
+footer{position:relative;z-index:1;padding:30px 18px 60px;text-align:center;font-size:13px;color:#6d645b}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s,transform .8s}.rv.in{opacity:1;transform:none}
+@media(max-width:780px){.two{grid-template-columns:minmax(0,1fr)}.slip{transform:none}}
+@media(prefers-reduced-motion:reduce){.rv,.after{opacity:1;transform:none;transition:none}.name .strike{transform:rotate(-4deg)}.row .box::after,.seat{transform:rotate(40deg) scale(1);transition:none}.seat{transform:none}}
+</style></head><body>
+<div class="tag">提案範例網站</div>
+<main id="main">
+<svg id="noodle" aria-hidden="true"><path id="np" fill="none" stroke="#e8a03a" stroke-width="7" stroke-linecap="round"/></svg>
+<div class="hero">
+<div class="kicker">師大路 125 號・2019 開店</div>
+<div class="name">難吃<span class="strike"></span><sup>2019</sup></div>
+<div class="after" id="after">店名很敢取，<b>來過的人說的卻是另一回事。</b></div>
+<p class="lead rv">一間大約十個座位的小麵店。粗麵、牛肉湯、紅油抄手、麻辣，還有一對親切的老闆夫婦。往下滑，看看客人最常點什麼。</p>
+</div>
+<section><div class="wrap two">
+<div><h2 class="rv">今天點什麼</h2><p class="rv">評論裡被提到最多次的幾樣，照我們讀到的印象排成一張點菜單。</p></div>
+<div class="slip rv"><h3>點菜單 <small>No. 125</small></h3>
+<div class="row"><span class="box"></span><div><b>紅油抄手</b><p>評論提到最多的一道，辣油香、皮滑。</p></div></div>
+<div class="row"><span class="box"></span><div><b>紅燒牛肉麵</b><p>湯頭不油，牛肉塊大，大碗據說約 NT$160（待確認）。</p></div></div>
+<div class="row"><span class="box"></span><div><b>粗麵乾拌</b><p>麵條粗又有嚼勁，能把醬汁整個掛住。</p></div></div>
+<div class="row"><span class="box"></span><div><b>麻辣麵</b><p>給敢吃辣的人。辣度可以跟老闆說。</p></div></div>
+<div class="row"><span class="box"></span><div><b>肉燥乾麵、滷味</b><p>想吃簡單一點時的搭配。</p></div></div>
+<p class="note">完整菜單與價格待店家提供。</p></div>
+</div></section>
+<section><div class="wrap two">
+<div><div class="big rv">≈10</div><h2 class="rv">個座位，所以很近</h2>
+<p class="rv">店小，客人常說位子有點擠，但也因為小，老闆夫婦會一邊煮一邊招呼，像在熟人家吃飯。尖峰時間可以考慮外帶或外送平台。</p></div>
+<div class="rv"><div class="seats" id="seats"></div><p class="note">座位數依評論描述，待店家確認。</p></div>
+</div></section>
+<section class="red" id="visit"><div class="wrap two">
+<div><h2 class="rv">來吃一碗</h2>
+<dl class="rv"><dt>地址</dt><dd>台北市大安區師大路 125 號 1 樓</dd><dt>電話</dt><dd><a href="tel:0223637861">02-2363-7861</a></dd><dt>時間</dt><dd>營業時間待店家確認</dd><dt>社群</dt><dd>Instagram（帳號待店家提供）</dd></dl>
+<a class="btn" href="tel:0223637861">打電話問</a><a class="btn o" href="https://www.google.com/maps/search/?api=1&query=%E9%9B%A3%E5%90%83%202019%20%E5%B8%AB%E5%A4%A7%E8%B7%AF">在 Google 地圖開啟</a></div>
+<p class="rv" style="font-size:18px">正式網站可以加上：今日公休公告、辣度說明、外送連結。客人出門前先看一眼，就不會撲空。</p>
+</div></section>
+</main>
+<footer>這是為「難吃 2019」準備的網站提案範例，尚未經店家確認或授權。內容整理自公開評論，菜單、價格、座位與營業時間以店家提供為準。</footer>
+<script>{
+const rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.25});
+document.querySelectorAll('.rv,.row,#seats').forEach(el=>io.observe(el));
+document.querySelectorAll('.row').forEach((r,i)=>r.style.transitionDelay=i*.12+'s');
+const seats=document.getElementById('seats');
+for(let i=0;i<10;i++){const s=document.createElement('span');s.className='seat';s.style.transitionDelay=i*.07+'s';seats.appendChild(s)}
+const strike=document.querySelector('.strike'),after=document.getElementById('after');
+const svg=document.getElementById('noodle'),p=document.getElementById('np'),main=document.getElementById('main');
+let len=0,done=false;
+function build(){const w=main.clientWidth,h=main.scrollHeight;svg.setAttribute('width',w);svg.setAttribute('height',h);svg.setAttribute('viewBox','0 0 '+w+' '+h);
+let d='M'+(w*.85)+' '+(innerHeight*.35);const step=260;
+for(let y=innerHeight*.35,i=0;y<h-200;y+=step,i++){const x1=i%2?w*.9:w*.1,x2=i%2?w*.15:w*.88;d+=' C'+x1+' '+(y+step*.3)+' '+x2+' '+(y+step*.6)+' '+(w*(i%2?.3:.7))+' '+(y+step)}
+p.setAttribute('d',d);len=p.getTotalLength();p.style.strokeDasharray=len;draw()}
+function draw(){const k=Math.min(1,scrollY/Math.max(1,main.scrollHeight-innerHeight));
+p.style.strokeDashoffset=rm?0:len*(1-k);
+const s=done?1:Math.min(1,scrollY/(innerHeight*.25));if(s>=1)done=true;strike.style.transform=rm?'rotate(-4deg)':'scaleX('+s+') rotate(-4deg)';
+if(s>.95||rm)after.classList.add('on')}
+addEventListener('scroll',()=>requestAnimationFrame(draw),{passive:true});
+addEventListener('resize',build);addEventListener('load',build);build();
+setTimeout(()=>{if(scrollY<5&&!rm){done=true;strike.style.transition='transform 1s';strike.style.transform='scaleX(1) rotate(-4deg)';after.classList.add('on')}},1600);
+}</script></body></html>

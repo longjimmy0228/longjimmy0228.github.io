@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>明台眼鏡行｜羅斯福路・古亭</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;800&family=Noto+Sans+TC:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#fdfdfb;--ink:#151515;--red:#c8362f;--mint:#d9ebe3}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.85 "Noto Sans TC",sans-serif;overflow-x:clip}
+a{color:inherit}
+.tag{position:fixed;left:50%;transform:translateX(-50%);top:10px;z-index:30;background:var(--red);color:#fff;font:700 12px "Noto Sans TC";padding:4px 12px}
+.chartwrap{height:240vh;position:relative}
+.chart{position:sticky;top:0;height:100vh;display:grid;place-items:center;text-align:center;overflow:hidden}
+.rows{font:800 clamp(20px,4vw,48px)/1.35 "Libre Franklin",sans-serif;letter-spacing:.35em;will-change:filter}
+.rows div:nth-child(1){font-size:2.6em}.rows div:nth-child(2){font-size:1.7em}.rows div:nth-child(3){font-size:1.2em}.rows div:nth-child(4){font-size:.9em}.rows div:nth-child(5){font-size:.7em}
+.caption{position:absolute;bottom:8vh;left:0;right:0;font-size:18px;padding:0 20px}
+.caption b{font-size:clamp(28px,5vw,56px);font-weight:900;display:block;line-height:1.2}
+.wrap{max-width:1150px;margin:auto;padding:90px clamp(18px,6vw,70px)}
+h2{font:900 clamp(30px,4.6vw,52px)/1.2 "Noto Sans TC";margin:0 0 22px}
+.lens{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}
+.card{border:2px solid var(--ink);border-radius:999px 999px 30px 30px;padding:46px 30px 30px;text-align:center}
+.card h3{margin:0 0 8px;font-size:22px}
+.cat{position:relative;background:var(--mint);overflow:hidden}
+#catsvg{position:absolute;right:6%;bottom:-10px;width:min(260px,40vw);transform:translateY(100%);transition:transform 1s cubic-bezier(.2,1.3,.4,1)}
+.cat.in #catsvg{transform:none}
+.free{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:2px solid var(--ink)}
+.free div{padding:22px 18px 22px 0}
+.free b{display:block;font:800 40px "Libre Franklin";color:var(--red)}
+.btn{display:inline-block;margin:18px 12px 0 0;padding:12px 26px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;border-radius:30px}
+.btn.o{background:none;color:var(--ink);border:2px solid var(--ink)}
+footer{text-align:center;padding:30px 16px 60px;font-size:13px;color:#666}
+.rv{opacity:0;transform:translateY(20px);transition:opacity .8s,transform .8s}.rv.in{opacity:1;transform:none}
+@media(max-width:800px){.lens,.free{grid-template-columns:minmax(0,1fr)}.cat .wrap{padding-bottom:200px}.rows{letter-spacing:.2em}}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}#catsvg{transform:none;transition:none}}
+</style></head><body>
+<div class="tag">提案範例網站</div>
+<div class="chartwrap" id="cw"><div class="chart">
+<div class="rows" id="rows" aria-hidden="true"><div>E</div><div>明 台</div><div>眼 鏡 行</div><div>羅 斯 福 路</div><div>慢 慢 看 清 楚</div></div>
+<div class="caption"><b id="cap">往下滑，看清楚一點。</b>古亭站和台電大樓站之間的老眼鏡行。</div>
+</div></div>
+<section class="wrap">
+<h2 class="rv">不趕時間的驗光</h2>
+<div class="lens">
+<div class="card rv"><h3>慢慢驗</h3>很多人說驗光很有耐心，不會讓你覺得被催。</div>
+<div class="card rv"><h3>幫你挑框</h3>老闆娘會幫忙挑適合臉型的鏡框，給很直接的建議。</div>
+<div class="card rv"><h3>教你保養</h3>順便告訴你怎麼照顧眼睛，也教你怎麼清眼鏡。</div>
+<div class="card rv"><h3>價格實在</h3>評論常提到價格合理。鏡片和鏡框價格待店家確認。</div>
+</div>
+</section>
+<section class="cat" id="cat"><div class="wrap">
+<h2 class="rv">店貓也在</h2>
+<p class="rv" style="max-width:26em">店裡的貓是很多人回來的理由之一。來調眼鏡，順便跟牠打招呼。</p>
+</div>
+<svg id="catsvg" viewBox="0 0 200 160" role="img" aria-label="店貓插畫示意"><path d="M30 160 Q24 80 60 64 L52 22 L84 52 Q100 48 116 52 L148 22 L140 64 Q176 80 170 160Z" fill="#3a3330"/><g fill="#f2d16b"><ellipse cx="80" cy="92" rx="9" ry="11"/><ellipse cx="120" cy="92" rx="9" ry="11"/></g><g fill="#151515"><ellipse cx="80" cy="93" rx="3" ry="9"/><ellipse cx="120" cy="93" rx="3" ry="9"/></g><path d="M96 110 L104 110 L100 116Z" fill="#e9a2a2"/><g stroke="#ddd" stroke-width="1.2"><path d="M70 114 L40 108 M70 118 L40 122 M130 114 L160 108 M130 118 L160 122"/></g><g fill="none" stroke="#151515" stroke-width="3"><circle cx="80" cy="92" r="17"/><circle cx="120" cy="92" r="17"/><path d="M97 92 L103 92"/></g></svg>
+</section>
+<section class="wrap">
+<h2 class="rv">眼鏡歪了，拿來調</h2>
+<div class="free">
+<div class="rv"><b>01</b>換鼻墊</div>
+<div class="rv"><b>02</b>清洗、鎖緊鏡框</div>
+<div class="rv"><b>03</b>調整歪掉的鏡腳</div>
+</div>
+<p class="rv">評論提到，不是在這裡買的眼鏡，也常常免費幫忙調整（實際服務待店家確認）。</p>
+</section>
+<section class="wrap" style="padding-top:20px">
+<h2 class="rv">來店裡</h2>
+<p class="rv">台北市大安區羅斯福路三段 21 號<br>電話 <a href="tel:0223636093">02-2363-6093</a><br>營業時間待店家確認</p>
+<a class="btn" href="tel:0223636093">預約驗光</a><a class="btn o" href="https://www.google.com/maps/search/?api=1&query=%E6%98%8E%E5%8F%B0%E7%9C%BC%E9%8F%A1%E8%A1%8C%20%E7%BE%85%E6%96%AF%E7%A6%8F%E8%B7%AF">在 Google 地圖開啟</a>
+</section>
+<footer>這是為明台眼鏡行準備的網站提案範例，尚未經店家確認或授權。插畫為示意，內容整理自公開評論，服務、價格與營業時間以店家提供為準。</footer>
+<script>{
+const rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.25});
+document.querySelectorAll('.rv,#cat').forEach(el=>io.observe(el));
+const cw=document.getElementById('cw'),rows=document.getElementById('rows'),cap=document.getElementById('cap');
+function f(){const k=rm?1:Math.max(0,Math.min(1,scrollY/(cw.offsetHeight-innerHeight)));rows.style.filter='blur('+((1-k)*9).toFixed(2)+'px)';rows.style.transform='scale('+(1.15-k*.15)+')';cap.textContent=k>.9?'看清楚了。':'往下滑，看清楚一點。'}
+addEventListener('scroll',()=>requestAnimationFrame(f),{passive:true});f();
+}</script></body></html>
