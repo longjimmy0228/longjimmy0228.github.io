@@ -1,52 +1,215 @@
 <!DOCTYPE html>
 <html lang="zh-Hant"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>泰順製冰所｜豆花・剉冰・師大</title>
+<title>泰順製冰所 Dragon Bowl｜豆花・燒麻糬・紅豆湯・師大泰順街</title>
+<meta name="description" content="師大泰順街 38 巷的豆花、刨冰和燒麻糬小店。手作配料、糖水可換無糖豆漿。">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Yuji+Syuku&family=Noto+Sans+TC:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Huninn&family=Noto+Serif+TC:wght@500;700&family=Noto+Sans+TC:wght@400;700&family=Cormorant+Garamond:wght@500&display=swap" rel="stylesheet">
 <style>
-:root{--wood:#b58a5c;--cloth:#fbf8f1;--ink:#2b2420;--sweet:#d9822b;--soy:#efe6cf}
+:root{--cloth:#f1e8d4;--cloth2:#fbf8f1;--red:#c41f2a;--ink:#26211e;--mah:#6e2d24;--navy:#22336a;--steel:#cfd2d3;--wood:#b98d5f;--paper:#f7f2e8;--mut:#6d6157}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--soy);color:var(--ink);font:16px/1.85 "Noto Sans TC",sans-serif;overflow-x:clip}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.85 "Noto Sans TC",sans-serif;overflow-x:clip}
 a{color:inherit}
-.tag{position:fixed;right:12px;bottom:12px;z-index:30;background:var(--ink);color:var(--cloth);font:700 12px "Noto Sans TC";padding:5px 12px;border-radius:20px}
-.banner{min-height:92vh;display:grid;place-items:center;padding:60px 20px;background:linear-gradient(#a37a4e,#7f5c3a)}
-.cloth{background:var(--cloth);padding:60px clamp(26px,6vw,80px) 70px;text-align:center;max-width:560px;width:100%;transform-origin:top;box-shadow:0 20px 40px #0003;clip-path:polygon(0 0,100% 0,100% 94%,90% 100%,80% 95%,70% 100%,60% 95%,50% 100%,40% 95%,30% 100%,20% 95%,10% 100%,0 94%)}
-.cloth h1{font:400 clamp(48px,10vw,90px)/1.1 "Yuji Syuku",serif;margin:16px 0 10px;writing-mode:horizontal-tb}
-.cloth p{margin:0}
-.wrap{max-width:1150px;margin:auto;padding:90px clamp(18px,6vw,70px)}
-h2{font:400 clamp(32px,5vw,54px)/1.2 "Yuji Syuku",serif;margin:0 0 20px}
-.build{height:320vh;position:relative}
-.build .st{position:sticky;top:0;height:100vh;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center;max-width:1150px;margin:auto;padding:0 clamp(18px,6vw,70px)}
+h2{font:700 clamp(28px,4.6vw,46px)/1.25 "Noto Serif TC",serif;margin:0 0 16px;letter-spacing:.04em}
+.hand{font-family:"Huninn","Noto Sans TC",sans-serif}
+.eyebrow{font:500 14px "Cormorant Garamond",serif;letter-spacing:.3em;color:var(--red);text-transform:uppercase;margin:0 0 6px}
+.wrap{max-width:1100px;margin:auto;padding:90px clamp(18px,6vw,64px)}
+.lead{color:var(--mut);max-width:560px}
+
+/* ---------- 店門口 ---------- */
+.front{position:relative;background:linear-gradient(#e9e3d8,#d9d2c6 70%,#cfc7ba);padding-bottom:70px;overflow:hidden}
+.awning{position:relative;background:var(--red);color:#fff;height:64px;display:flex;align-items:center;justify-content:space-between;padding:0 clamp(16px,4vw,40px);z-index:3}
+.awning b{font:700 18px "Noto Serif TC",serif;letter-spacing:.2em}
+.awning .tag{font:700 12px "Noto Sans TC";background:#fff;color:var(--red);padding:4px 12px;border-radius:20px;white-space:nowrap}
+.awning::after{content:"";position:absolute;left:0;right:0;top:100%;height:12px;background:radial-gradient(circle at 12px 0,var(--red) 11px,transparent 12px) 0 0/24px 12px repeat-x}
+.rail{height:10px;background:#8c6a47;margin:14px clamp(10px,3vw,30px) 0;border-radius:4px;position:relative;z-index:2}
+.noren{display:flex;gap:4px;margin:0 clamp(10px,3vw,30px);position:relative;z-index:1}
+.nr{flex:1;transform-origin:50% 0;transform:skewX(var(--w,0deg));transition:transform .5s cubic-bezier(.2,1.5,.4,1)}
+.nr>div{height:clamp(170px,30vw,250px);background:var(--cloth);border-radius:0 0 3px 3px;box-shadow:inset 0 -14px 18px -14px #0002,0 6px 10px -6px #0003;display:flex;justify-content:center;padding-top:clamp(16px,3vw,30px);transform-origin:50% 0;animation:sway 5s ease-in-out infinite}
+.nr:nth-child(2)>div{animation-delay:-1s}.nr:nth-child(3)>div{animation-delay:-2.3s}.nr:nth-child(4)>div{animation-delay:-.6s}.nr:nth-child(5)>div{animation-delay:-3.1s}.nr:nth-child(6)>div{animation-delay:-1.7s}
+.nr span{writing-mode:vertical-rl;text-orientation:upright;font:400 clamp(15px,2.6vw,26px)/1.25 "Huninn","Noto Sans TC",sans-serif;letter-spacing:.12em;color:var(--ink)}
+@keyframes sway{0%,100%{transform:rotate(-.6deg)}50%{transform:rotate(.6deg)}}
+.sign{position:relative;z-index:2;max-width:640px;margin:-34px auto 0;padding:0 18px;display:flex;gap:clamp(12px,3vw,26px);align-items:flex-start}
+.flag{flex:0 0 auto;width:clamp(54px,11vw,86px);background:#fbfbf8;border:1px solid #0001;border-radius:2px;padding:16px 0 18px;display:flex;justify-content:center;box-shadow:0 8px 16px -8px #0004;transform-origin:50% 0;animation:sway 4s ease-in-out infinite -.8s;margin-top:40px}
+.flag span{writing-mode:vertical-rl;text-orientation:upright;font:700 clamp(26px,5vw,42px)/1 "Noto Serif TC",serif;color:var(--navy);letter-spacing:.08em}
+.cloth{flex:1;background:var(--cloth2);border:1px solid #0000000d;padding:clamp(26px,5vw,44px) clamp(18px,4vw,40px) clamp(24px,4vw,36px);text-align:center;box-shadow:0 18px 34px -16px #0005;border-radius:2px}
+.cloth svg{width:clamp(54px,11vw,74px);height:auto}
+.cloth h1{font:500 clamp(40px,8.6vw,72px)/1.15 "Noto Serif TC",serif;margin:10px 0 4px;letter-spacing:.06em;color:#3a2620}
+.cloth .en{font:500 clamp(14px,2.4vw,18px) "Cormorant Garamond",serif;letter-spacing:.35em;color:#5c4b43;margin:0}
+.cloth p.sub{margin:16px 0 0;font-size:15px;color:var(--mut)}
+.scrollhint{display:block;text-align:center;margin-top:28px;font-size:13px;letter-spacing:.3em;color:var(--mut)}
+
+/* ---------- 門簾菜單 ---------- */
+.menu{background:var(--cloth2)}
+.tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin:30px 0 0;align-items:start;border-top:8px solid #8c6a47;padding-top:0}
+.tabs button{appearance:none;border:0;cursor:pointer;background:var(--cloth);color:var(--ink);height:150px;display:flex;justify-content:center;padding-top:16px;border-radius:0 0 3px 3px;box-shadow:inset 0 -12px 16px -12px #0002;transform-origin:50% 0;transition:height .45s cubic-bezier(.2,1.3,.4,1),background .3s,color .3s;font:400 22px/1.2 "Huninn","Noto Sans TC",sans-serif}
+.tabs button span{writing-mode:vertical-rl;text-orientation:upright;letter-spacing:.14em}
+.tabs button[aria-selected=true]{height:96px;background:var(--red);color:#fff}
+.tabs button:focus-visible{outline:3px solid var(--navy);outline-offset:2px}
+.hint{font-size:13px;color:var(--mut);margin:10px 0 0}
+.panel{margin-top:26px;display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}
+.panel[hidden]{display:none}
+.item{background:#fff;border:1px solid #0000000f;border-radius:4px;padding:16px 18px;display:flex;gap:14px;align-items:flex-start;animation:up .5s both}
+.item:nth-child(2){animation-delay:.06s}.item:nth-child(3){animation-delay:.12s}.item:nth-child(4){animation-delay:.18s}
+@keyframes up{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.item svg{flex:0 0 44px;width:44px;height:44px}
+.item h3{font:400 19px/1.3 "Huninn","Noto Sans TC",sans-serif;margin:2px 0 4px}
+.item p{margin:0;font-size:14px;line-height:1.7;color:var(--mut)}
+.small{font-size:13px;color:var(--mut)}
+
+/* ---------- 加料動畫（保留） ---------- */
+.build{height:320vh;position:relative;background:var(--paper)}
+.build .st{position:sticky;top:0;height:100vh;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center;max-width:1100px;margin:auto;padding:0 clamp(18px,6vw,64px)}
 #bowl{width:100%;max-width:440px;justify-self:center}
 .layer{transition:transform .6s cubic-bezier(.2,1.4,.4,1),opacity .4s;opacity:0;transform:translateY(-60px)}
 .layer.on{opacity:1;transform:none}
 .steps p{margin:0 0 12px;padding:10px 14px;border-left:4px solid #0002;opacity:.4;transition:opacity .3s,border-color .3s}
-.steps p.on{opacity:1;border-color:var(--sweet)}
+.steps p.on{opacity:1;border-color:var(--red)}
+.steps p.eyebrow{opacity:1;border:0;padding:0;margin:0 0 6px}
+
+/* ---------- 無糖豆漿（保留） ---------- */
+.soy{background:var(--cloth)}
 .swap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
 .toggle{display:inline-flex;border:2px solid var(--ink);border-radius:30px;overflow:hidden;margin:10px 0}
 .toggle button{font:700 16px "Noto Sans TC";padding:10px 20px;border:0;background:none;cursor:pointer;color:var(--ink)}
-.toggle button[aria-pressed=true]{background:var(--ink);color:var(--cloth)}
+.toggle button[aria-pressed=true]{background:var(--ink);color:var(--cloth2)}
 #liquid{transition:fill .6s}
-.case{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
-.case span{background:var(--cloth);border:1px solid #0001;padding:14px 10px;text-align:center;font-weight:700;border-radius:4px}
-.visit{background:var(--ink);color:var(--cloth)}
-.btn{display:inline-block;margin:18px 12px 0 0;padding:12px 24px;background:var(--sweet);color:#fff;text-decoration:none;font-weight:700;border-radius:30px}
-.btn.o{background:none;border:2px solid var(--cloth)}
-footer{text-align:center;padding:30px 16px 70px;font-size:13px;color:#6a5e50}
+
+/* ---------- 燒麻糬 ---------- */
+.mochi{background:#2a2420;color:var(--cloth2)}
+.mochi .lead{color:#cdbfae}
+.mochi .eyebrow{color:#e7b25a}
+.mgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+#mochiSvg{width:100%;max-width:400px;justify-self:center}
+.dust circle{opacity:0}
+.mochi.go .dust circle{animation:fall 1.4s ease-in forwards}
+@keyframes fall{0%{opacity:0;transform:translateY(-70px)}25%{opacity:1}100%{opacity:1;transform:none}}
+.coat{opacity:0;transition:opacity 1.2s 1s}
+.mochi.go .coat{opacity:1}
+.pill{display:inline-block;border:1px solid #fff4;border-radius:20px;padding:4px 14px;margin:6px 8px 0 0;font-size:14px}
+
+/* ---------- 玻璃櫃 ---------- */
+.case{background:linear-gradient(#fff 0 62%,var(--steel) 62%);border:3px solid #b9bdbf;border-radius:6px;padding:22px 18px 30px;position:relative;margin-top:26px}
+.case::before{content:"";position:absolute;left:10px;right:10px;top:12px;height:4px;background:#e8c547;border-radius:2px}
+.bowls{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px;margin-top:14px}
+.bw{background:#fff;border:1px solid #0000001a;border-radius:6px;padding:10px 6px 8px;text-align:center;box-shadow:0 4px 8px -4px #0003;opacity:0;transform:translateY(16px) scale(.94);transition:opacity .5s,transform .5s}
+.case.in .bw{opacity:1;transform:none}
+.bw svg{width:100%;max-width:64px;height:auto}
+.bw b{display:block;font:400 15px/1.3 "Huninn","Noto Sans TC",sans-serif;margin-top:4px}
+
+/* ---------- 來店 ---------- */
+.visit{background:var(--red);color:#fff}
+.vgrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:start}
+.visit .eyebrow{color:#ffd9a8}
+dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 18px}
+dt{font-weight:700;opacity:.8}dd{margin:0}
+.btn{display:inline-block;margin:22px 10px 0 0;padding:12px 24px;background:#fff;color:var(--red);text-decoration:none;font-weight:700;border-radius:30px}
+.btn.o{background:none;color:#fff;border:2px solid #fff}
+.mapcard{background:var(--cloth2);color:var(--ink);border-radius:8px;padding:14px}
+.mapcard svg{width:100%;height:auto;display:block}
+.mapcard p{margin:8px 4px 0;font-size:12px;color:var(--mut)}
+footer{text-align:center;padding:30px 16px 40px;font-size:13px;color:var(--mut);background:var(--paper)}
 .rv{opacity:0;transform:translateY(20px);transition:opacity .8s,transform .8s}.rv.in{opacity:1;transform:none}
-@media(max-width:800px){.build .st,.swap{grid-template-columns:minmax(0,1fr)}.build .st{align-content:center;gap:10px}#bowl{max-width:240px}.steps p{font-size:14px;margin:0 0 6px;padding:6px 10px}.case{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(prefers-reduced-motion:reduce){.rv,.layer{opacity:1;transform:none;transition:none}}
+
+@media(max-width:820px){
+ .build .st,.swap,.mgrid,.vgrid{grid-template-columns:minmax(0,1fr)}
+ .build .st{align-content:center;gap:8px}
+ #bowl{max-width:230px;max-height:34vh}
+ .steps h2{font-size:24px;margin-bottom:8px}
+ .steps p.eyebrow{display:none}
+ .steps p{font-size:14px;margin:0 0 6px;padding:5px 10px;line-height:1.6}
+ .tabs button{height:120px;font-size:19px}.tabs button[aria-selected=true]{height:78px}
+ .bowls{grid-template-columns:repeat(3,minmax(0,1fr))}
+ #mochiSvg{max-width:280px}
+ .awning b{font-size:15px;letter-spacing:.12em}
+}
+@media(max-width:420px){.noren{gap:3px}.nr span{font-size:14px;letter-spacing:.06em}.awning .tag{font-size:11px;padding:3px 9px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.nr>div,.flag{animation:none}.nr{transform:none}.rv,.layer,.bw{opacity:1;transform:none;transition:none}.item{animation:none}.mochi .dust circle,.coat{animation:none;opacity:1;transition:none}}
 </style></head><body>
-<div class="tag">提案範例網站</div>
-<div class="banner"><div class="cloth" id="cloth">
-<svg width="58" height="58" viewBox="0 0 60 60" aria-label="小鹿標誌示意"><g fill="none" stroke="#2b2420" stroke-width="2.4" stroke-linecap="round"><path d="M22 18 L16 6 M16 12 L10 9 M38 18 L44 6 M44 12 L50 9"/><ellipse cx="30" cy="32" rx="11" ry="13"/><circle cx="26" cy="30" r="1.4" fill="#2b2420"/><circle cx="34" cy="30" r="1.4" fill="#2b2420"/><path d="M28 39 q2 2 4 0"/></g></svg>
-<h1>泰順製冰所</h1><p>豆花、剉冰、手作配料。<br>師大夜市旁的巷子裡，坐下來吃一碗。</p></div></div>
-<div class="build" id="build"><div class="st">
+
+<!-- 店門口 -->
+<header class="front">
+ <div class="awning"><b>泰順製冰所</b><span class="tag">提案範例網站</span></div>
+ <div class="rail" aria-hidden="true"></div>
+ <div class="noren" id="noren" aria-label="店門口布簾上寫的品項">
+  <div class="nr"><div><span>銀耳湯</span></div></div>
+  <div class="nr"><div><span>黑糖刨冰</span></div></div>
+  <div class="nr"><div><span>黑糖豆花</span></div></div>
+  <div class="nr"><div><span>自製雪花冰</span></div></div>
+  <div class="nr"><div><span>紅豆湯<br>綠豆湯</span></div></div>
+  <div class="nr"><div><span>厚片吐司<br>燒仙草</span></div></div>
+ </div>
+ <div class="sign">
+  <div class="flag" aria-hidden="true"><span>刨冰豆花</span></div>
+  <div class="cloth">
+   <svg viewBox="0 0 80 80" role="img" aria-label="龍的方印標誌（示意）">
+    <rect x="4" y="4" width="72" height="72" fill="none" stroke="#6e2d24" stroke-width="2.6"/>
+    <g fill="none" stroke="#6e2d24" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+     <path d="M16 62c6-2 10-8 16-8s9 6 15 5 8-8 7-15-6-12-4-19"/>
+     <path d="M50 25c2-6 8-9 14-8"/>
+     <path d="M50 25c6 0 11 1 14-2"/>
+     <path d="M53 20l-2-7M58 19l1-7"/>
+     <path d="M22 59l-3 7M36 55l-1 9M46 58l2 7"/>
+     <path d="M14 63c-4-2-6-6-4-11"/>
+    </g>
+    <path d="M24 52l3-5 3 5M34 49l3-5 3 5M43 47l3-5 3 5" fill="none" stroke="#6e2d24" stroke-width="2"/>
+    <circle cx="57" cy="21" r="1.6" fill="#6e2d24"/>
+    <path d="M58 40h12l-3 9h-6z" fill="none" stroke="#6e2d24" stroke-width="2.2" stroke-linejoin="round"/>
+   </svg>
+   <h1>泰順製冰所</h1>
+   <p class="en">DRAGON BOWL</p>
+   <p class="sub">豆花、燒麻糬、紅豆湯、刨冰。<br>師大泰順街 38 巷，掀開布簾坐下來吃一碗。</p>
+  </div>
+ </div>
+ <span class="scrollhint">往下滑，走進店裡</span>
+</header>
+
+<!-- 門簾菜單 -->
+<section class="menu"><div class="wrap">
+ <p class="eyebrow rv">Menu</p>
+ <h2 class="rv">掀開門簾，看今天吃什麼</h2>
+ <p class="lead rv">店門口的布簾上寫著品項。點一片布簾，看看那一類有什麼。</p>
+ <div class="tabs" role="tablist" aria-label="品項分類">
+  <button role="tab" id="t0" aria-selected="true" aria-controls="p0"><span>豆花</span></button>
+  <button role="tab" id="t1" aria-selected="false" aria-controls="p1" tabindex="-1"><span>冰品</span></button>
+  <button role="tab" id="t2" aria-selected="false" aria-controls="p2" tabindex="-1"><span>湯品</span></button>
+  <button role="tab" id="t3" aria-selected="false" aria-controls="p3" tabindex="-1"><span>點心</span></button>
+ </div>
+ <p class="hint">價格與當天品項以店內菜單為準。</p>
+
+ <div class="panel" id="p0" role="tabpanel" aria-labelledby="t0">
+  <div class="item"><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M5 18h34q-2 18-17 20Q7 36 5 18z" fill="#fff" stroke="#22336a" stroke-width="2"/><ellipse cx="22" cy="18" rx="17" ry="4" fill="#f4ecd8"/><path d="M14 16q4-5 8 0M24 17q4-4 7 0" stroke="#d9822b" stroke-width="3" fill="none" stroke-linecap="round"/></svg><div><h3>御三品豆花</h3><p>地瓜、花生、芋頭三樣一起放，評論裡常被點名，約 NT$75（待確認）。</p></div></div>
+  <div class="item"><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M5 18h34q-2 18-17 20Q7 36 5 18z" fill="#fff" stroke="#22336a" stroke-width="2"/><ellipse cx="22" cy="18" rx="17" ry="4" fill="#7a4a24"/></svg><div><h3>黑糖豆花</h3><p>布簾上寫的那一碗，黑糖口味。</p></div></div>
+  <div class="item"><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M5 18h34q-2 18-17 20Q7 36 5 18z" fill="#fff" stroke="#22336a" stroke-width="2"/><ellipse cx="22" cy="18" rx="17" ry="4" fill="#f4ecd8"/><circle cx="15" cy="16" r="3" fill="#e3a36b"/><circle cx="24" cy="15" r="3" fill="#f1e6c8"/><circle cx="30" cy="17" r="2.6" fill="#d9c48a"/></svg><div><h3>桃膠、白木耳、薏仁豆花</h3><p>評論說份量給得很大方。</p></div></div>
+  <div class="item"><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M5 18h34q-2 18-17 20Q7 36 5 18z" fill="#fff" stroke="#22336a" stroke-width="2"/><ellipse cx="22" cy="18" rx="17" ry="4" fill="#f6f1e4"/><path d="M16 13h12" stroke="#bfae8a" stroke-width="2"/></svg><div><h3>糖水換無糖豆漿</h3><p>怕太甜可以換，下面有一段專門介紹。</p></div></div>
+ </div>
+ <div class="panel" id="p1" role="tabpanel" aria-labelledby="t1" hidden>
+  <div class="item"><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M8 24h28l-4 14H12z" fill="#fff" stroke="#22336a" stroke-width="2"/><path d="M9 24q13-20 26 0z" fill="#efe6d0"/><path d="M14 20q8-6 16 0" stroke="#7a4a24" stroke-width="3" fill="none"/></svg><div><h3>黑糖刨冰</h3><p>布簾上寫的招牌冰品之一。</p></div></div>
+  <div class="item"><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M8 24h28l-4 14H12z" fill="#fff" stroke="#22336a" stroke-width="2"/><path d="M9 24q4-8 7-6 3-6 6-4 3-5 7 0 4-1 6 10z" fill="#f6e6bf"/></svg><div><h3>自製雪花冰</h3><p>店名叫製冰所，雪花冰是自己做的。</p></div></div>
+  <div class="item"><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M8 24h28l-4 14H12z" fill="#fff" stroke="#22336a" stroke-width="2"/><path d="M9 24q13-20 26 0z" fill="#fbf7ee"/><g fill="#8e2c2c"><circle cx="16" cy="20" r="2"/><circle cx="22" cy="16" r="2"/><circle cx="28" cy="20" r="2"/></g></svg><div><h3>紅豆牛奶冰</h3><p>評論裡有人特別推的一碗。</p></div></div>
+  <div class="item"><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M8 24h28l-4 14H12z" fill="#fff" stroke="#22336a" stroke-width="2"/><path d="M9 24q13-20 26 0z" fill="#eef2f3"/><circle cx="18" cy="18" r="3" fill="#e3a36b"/><circle cx="26" cy="19" r="3" fill="#a68aa8"/></svg><div><h3>剉冰</h3><p>傳統剉冰，配料看玻璃櫃裡當天有什麼。</p></div></div>
+ </div>
+ <div class="panel" id="p2" role="tabpanel" aria-labelledby="t2" hidden>
+  <div class="item"><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M5 18h34q-2 18-17 20Q7 36 5 18z" fill="#fff" stroke="#22336a" stroke-width="2"/><ellipse cx="22" cy="18" rx="17" ry="4" fill="#8e2c2c"/></svg><div><h3>紅豆湯</h3><p>店名裡也寫著的一道。</p></div></div>
+  <div class="item"><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M5 18h34q-2 18-17 20Q7 36 5 18z" fill="#fff" stroke="#22336a" stroke-width="2"/><ellipse cx="22" cy="18" rx="17" ry="4" fill="#8fae5c"/></svg><div><h3>綠豆湯</h3><p>布簾上和紅豆湯寫在一起。</p></div></div>
+  <div class="item"><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M5 18h34q-2 18-17 20Q7 36 5 18z" fill="#fff" stroke="#22336a" stroke-width="2"/><ellipse cx="22" cy="18" rx="17" ry="4" fill="#f3ead0"/><path d="M15 17q3-4 6 0 3-4 6 0" stroke="#e5dbbf" stroke-width="3" fill="none"/></svg><div><h3>銀耳湯</h3><p>白木耳煮的甜湯。</p></div></div>
+  <div class="item"><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M5 18h34q-2 18-17 20Q7 36 5 18z" fill="#fff" stroke="#22336a" stroke-width="2"/><ellipse cx="22" cy="18" rx="17" ry="4" fill="#2b2420"/><circle cx="17" cy="17" r="2.4" fill="#f6efe0"/><circle cx="26" cy="18" r="2.4" fill="#e3a36b"/></svg><div><h3>燒仙草、嫩仙草</h3><p>熱的燒仙草，和口感比較軟的嫩仙草。</p></div></div>
+ </div>
+ <div class="panel" id="p3" role="tabpanel" aria-labelledby="t3" hidden>
+  <div class="item"><svg viewBox="0 0 44 44" aria-hidden="true"><ellipse cx="22" cy="30" rx="18" ry="7" fill="#fff" stroke="#22336a" stroke-width="2"/><circle cx="16" cy="24" r="7" fill="#3a3330"/><circle cx="28" cy="24" r="7" fill="#d6a865"/></svg><div><h3>手工燒麻糬</h3><p>店名裡的燒麻糬，下面有一段專門介紹。</p></div></div>
+  <div class="item"><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M8 32V18q0-8 14-8t14 8v14z" fill="#e9c48d" stroke="#a5703c" stroke-width="2"/><path d="M12 30V19q0-5 10-5t10 5v11z" fill="#f8ecd4"/></svg><div><h3>厚片吐司</h3><p>布簾最右邊那一片寫的就是它。</p></div></div>
+ </div>
+</div></section>
+
+<!-- 加料動畫（保留） -->
+<section class="build" id="build"><div class="st">
 <svg id="bowl" viewBox="0 0 300 260" role="img" aria-label="一碗豆花隨捲動逐層加上配料（示意）">
 <ellipse cx="150" cy="232" rx="90" ry="10" fill="#0001"/>
-<path d="M30 110 Q150 140 270 110 Q262 210 150 228 Q38 210 30 110Z" fill="#fff" stroke="#2b2420" stroke-width="3"/>
-<path d="M44 128 Q150 152 256 128 Q250 150 240 160 Q150 176 60 160 Q50 150 44 128Z" fill="#c9915a" opacity=".55"/>
+<path d="M30 110 Q150 140 270 110 Q262 210 150 228 Q38 210 30 110Z" fill="#fff" stroke="#22336a" stroke-width="3"/>
+<path d="M36 132 Q150 160 264 132" fill="none" stroke="#22336a" stroke-width="2"/>
+<path d="M40 146 Q150 172 260 146" fill="none" stroke="#22336a" stroke-width="1.2" stroke-dasharray="3 5"/>
+<path d="M110 222 Q150 226 190 222" fill="none" stroke="#22336a" stroke-width="2"/>
 <g class="layer" data-i="0"><ellipse cx="150" cy="112" rx="112" ry="20" fill="#f6f0df" stroke="#d8ccb0"/></g>
 <g class="layer" data-i="1"><path d="M98 96 q14-16 32-2 q-6 14-30 8z M170 92 q18-12 34 4 q-12 12-32 2z" fill="#e29a45"/><path d="M118 104 q12-10 24 0 q-10 8-24 0z" fill="#d9822b"/></g>
 <g class="layer" data-i="2"><g fill="#c68a5a"><circle cx="86" cy="104" r="5"/><circle cx="96" cy="98" r="5"/><circle cx="210" cy="104" r="5"/><circle cx="200" cy="98" r="5"/><circle cx="150" cy="90" r="5"/></g></g>
@@ -54,36 +217,130 @@ footer{text-align:center;padding:30px 16px 70px;font-size:13px;color:#6a5e50}
 <g class="layer" data-i="4"><g fill="#f3d27a" opacity=".85"><path d="M136 72 q8-12 16 0 q-8 6-16 0z"/><path d="M104 84 q6-10 14 0 q-7 5-14 0z"/><path d="M188 78 q6-10 14 0 q-7 5-14 0z"/></g></g>
 </svg>
 <div class="steps" id="steps">
+<p class="eyebrow">Toppings</p>
 <h2>一層一層加上去</h2>
 <p data-i="0">嫩豆花打底。</p>
 <p data-i="1">招牌蜜地瓜，很多人每次都點。</p>
 <p data-i="2">花生，煮到軟。</p>
 <p data-i="3">芋頭，綿綿的。</p>
 <p data-i="4">還有桂花粉粿、桃膠、白木耳、青橄欖……店家說配料幾乎都是自己做的。</p>
-</div></div></div>
-<div class="wrap swap">
-<svg viewBox="0 0 200 160" role="img" aria-label="糖水或無糖豆漿的示意" style="max-width:320px;width:100%;justify-self:center"><path d="M20 60 Q100 80 180 60 Q174 136 100 146 Q26 136 20 60Z" fill="#fff" stroke="#2b2420" stroke-width="3"/><path id="liquid" d="M30 76 Q100 94 170 76 Q164 128 100 136 Q36 128 30 76Z" fill="#d9a35a"/></svg>
-<div><h2 class="rv">怕太甜？</h2><p class="rv">糖水可以換成無糖豆漿，評論說加價 NT$10 左右（待店家確認）。</p>
+</div></div></section>
+
+<!-- 無糖豆漿（保留） -->
+<section class="soy"><div class="wrap swap">
+<svg viewBox="0 0 200 160" role="img" aria-label="糖水或無糖豆漿的示意" style="max-width:320px;width:100%;justify-self:center"><path d="M20 60 Q100 80 180 60 Q174 136 100 146 Q26 136 20 60Z" fill="#fff" stroke="#22336a" stroke-width="3"/><path d="M26 92 Q100 110 174 92" fill="none" stroke="#22336a" stroke-width="1.6"/><path id="liquid" d="M30 76 Q100 94 170 76 Q164 128 100 136 Q36 128 30 76Z" fill="#d9a35a"/></svg>
+<div><p class="eyebrow rv">Less sweet</p><h2 class="rv">怕太甜？</h2><p class="rv">糖水可以換成無糖豆漿，評論說加價 NT$10 左右（待店家確認）。</p>
 <div class="toggle" role="group" aria-label="選擇湯底"><button type="button" aria-pressed="true" data-c="#d9a35a">糖水</button><button type="button" aria-pressed="false" data-c="#f4ecd8">無糖豆漿 +10</button></div>
-<p id="note" aria-live="polite" style="font-size:14px;color:#6a5e50">現在是糖水，傳統的甜。</p></div></div>
-<div class="wrap">
+<p id="note" aria-live="polite" style="font-size:14px;color:var(--mut)">現在是糖水，傳統的甜。</p></div></div></section>
+
+<!-- 燒麻糬 -->
+<section class="mochi" id="mochi"><div class="wrap mgrid">
+<svg id="mochiSvg" viewBox="0 0 300 220" role="img" aria-label="兩顆燒麻糬分別裹上芝麻粉和花生粉的示意插畫">
+ <ellipse cx="150" cy="170" rx="130" ry="34" fill="#f7f3ea"/>
+ <ellipse cx="150" cy="166" rx="112" ry="26" fill="none" stroke="#22336a" stroke-width="2" stroke-dasharray="2 6"/>
+ <ellipse cx="108" cy="140" rx="52" ry="34" fill="#fbfaf6"/>
+ <ellipse cx="192" cy="140" rx="52" ry="34" fill="#fbfaf6"/>
+ <path class="coat" d="M58 140q8-34 50-36t52 30q-20 26-52 24t-50-18z" fill="#3b3532"/>
+ <path class="coat" d="M140 136q10-32 52-32t52 34q-16 22-52 22t-52-24z" fill="#d6a865"/>
+ <g class="dust" fill="#2f2a28"><circle cx="80" cy="110" r="3" style="animation-delay:0s"/><circle cx="96" cy="100" r="2.5" style="animation-delay:.15s"/><circle cx="114" cy="104" r="3" style="animation-delay:.3s"/><circle cx="128" cy="112" r="2.5" style="animation-delay:.1s"/><circle cx="90" cy="120" r="2" style="animation-delay:.45s"/><circle cx="120" cy="124" r="2.4" style="animation-delay:.6s"/></g>
+ <g class="dust" fill="#c99552"><circle cx="170" cy="106" r="3" style="animation-delay:.2s"/><circle cx="186" cy="98" r="2.5" style="animation-delay:.35s"/><circle cx="204" cy="102" r="3" style="animation-delay:.05s"/><circle cx="220" cy="112" r="2.5" style="animation-delay:.5s"/><circle cx="182" cy="120" r="2" style="animation-delay:.65s"/><circle cx="210" cy="124" r="2.4" style="animation-delay:.25s"/></g>
+</svg>
+<div><p class="eyebrow rv">Mochi</p><h2 class="rv">店名裡的那個燒麻糬</h2>
+<p class="lead rv">店門口的海報寫著手工燒麻糬 2 顆 NT$55（待店家確認），照片上一顆裹黑芝麻粉、一顆裹花生粉。</p>
+<p class="rv"><span class="pill">黑芝麻</span><span class="pill">花生</span></p></div>
+</div></section>
+
+<!-- 玻璃櫃 -->
+<section><div class="wrap">
+<p class="eyebrow rv">Glass case</p>
 <h2 class="rv">玻璃櫃裡的配料</h2>
-<div class="case rv"><span>蜜地瓜</span><span>花生</span><span>芋頭</span><span>紅豆</span><span>仙草</span><span>桃膠</span><span>白木耳</span><span>薏仁</span><span>桂花粉粿</span><span>青橄欖</span><span>燒麻糬</span><span>紅豆牛奶冰</span></div>
-<p class="rv" style="font-size:14px;color:#6a5e50">品項依季節和當天備料，價格待店家確認。評論提到的御三品豆花（地瓜、花生、芋頭）約 NT$75，待確認。</p>
+<p class="lead rv">櫃台前一排白色小碗，裝著今天的配料。評論提到，店家說配料幾乎都是自己做的。</p>
+<div class="case" id="case">
+<div class="bowls">
+ <div class="bw" style="transition-delay:0s"><svg viewBox="0 0 64 44" aria-hidden="true"><rect x="4" y="6" width="56" height="34" rx="6" fill="#fff" stroke="#ddd"/><path d="M14 22q8-10 18-2 8-8 18 2-10 10-18 4-8 6-18-4z" fill="#e29a45"/></svg><b>蜜地瓜</b></div>
+ <div class="bw" style="transition-delay:.06s"><svg viewBox="0 0 64 44" aria-hidden="true"><rect x="4" y="6" width="56" height="34" rx="6" fill="#fff" stroke="#ddd"/><g fill="#c68a5a"><circle cx="22" cy="20" r="5"/><circle cx="32" cy="26" r="5"/><circle cx="42" cy="20" r="5"/></g></svg><b>花生</b></div>
+ <div class="bw" style="transition-delay:.12s"><svg viewBox="0 0 64 44" aria-hidden="true"><rect x="4" y="6" width="56" height="34" rx="6" fill="#fff" stroke="#ddd"/><g fill="#a68aa8"><rect x="16" y="16" width="14" height="12" rx="4"/><rect x="34" y="18" width="14" height="12" rx="4"/></g></svg><b>芋頭</b></div>
+ <div class="bw" style="transition-delay:.18s"><svg viewBox="0 0 64 44" aria-hidden="true"><rect x="4" y="6" width="56" height="34" rx="6" fill="#fff" stroke="#ddd"/><g fill="#8e2c2c"><circle cx="22" cy="20" r="3"/><circle cx="30" cy="26" r="3"/><circle cx="38" cy="19" r="3"/><circle cx="44" cy="26" r="3"/></g></svg><b>紅豆</b></div>
+ <div class="bw" style="transition-delay:.24s"><svg viewBox="0 0 64 44" aria-hidden="true"><rect x="4" y="6" width="56" height="34" rx="6" fill="#fff" stroke="#ddd"/><g fill="#2b2420"><rect x="16" y="15" width="12" height="12"/><rect x="34" y="18" width="12" height="12"/></g></svg><b>仙草</b></div>
+ <div class="bw" style="transition-delay:.3s"><svg viewBox="0 0 64 44" aria-hidden="true"><rect x="4" y="6" width="56" height="34" rx="6" fill="#fff" stroke="#ddd"/><path d="M18 22q6-8 12 0-6 6-12 0zM34 24q6-8 12 0-6 6-12 0z" fill="#e3b56a" opacity=".85"/></svg><b>桃膠</b></div>
+ <div class="bw" style="transition-delay:.36s"><svg viewBox="0 0 64 44" aria-hidden="true"><rect x="4" y="6" width="56" height="34" rx="6" fill="#fff" stroke="#ddd"/><path d="M18 22q4-8 8 0 4-8 8 0 4-8 8 0 4-8 6 0" stroke="#e2d6b4" stroke-width="4" fill="none"/></svg><b>白木耳</b></div>
+ <div class="bw" style="transition-delay:.42s"><svg viewBox="0 0 64 44" aria-hidden="true"><rect x="4" y="6" width="56" height="34" rx="6" fill="#fff" stroke="#ddd"/><g fill="#e6dcc2"><circle cx="22" cy="21" r="3"/><circle cx="30" cy="26" r="3"/><circle cx="38" cy="20" r="3"/><circle cx="44" cy="26" r="3"/></g></svg><b>薏仁</b></div>
+ <div class="bw" style="transition-delay:.48s"><svg viewBox="0 0 64 44" aria-hidden="true"><rect x="4" y="6" width="56" height="34" rx="6" fill="#fff" stroke="#ddd"/><g fill="#f3d27a" opacity=".85"><rect x="16" y="16" width="12" height="12" rx="2"/><rect x="34" y="18" width="12" height="12" rx="2"/></g><circle cx="22" cy="21" r="1" fill="#d08a1e"/><circle cx="40" cy="23" r="1" fill="#d08a1e"/></svg><b>桂花粉粿</b></div>
+ <div class="bw" style="transition-delay:.54s"><svg viewBox="0 0 64 44" aria-hidden="true"><rect x="4" y="6" width="56" height="34" rx="6" fill="#fff" stroke="#ddd"/><g fill="#9bb05a"><ellipse cx="24" cy="22" rx="6" ry="5"/><ellipse cx="40" cy="24" rx="6" ry="5"/></g></svg><b>青橄欖</b></div>
+ <div class="bw" style="transition-delay:.6s"><svg viewBox="0 0 64 44" aria-hidden="true"><rect x="4" y="6" width="56" height="34" rx="6" fill="#fff" stroke="#ddd"/><path d="M16 26q16-12 32 0" stroke="#3b302b" stroke-width="7" fill="none" stroke-linecap="round" opacity=".85"/></svg><b>嫩仙草</b></div>
+ <div class="bw" style="transition-delay:.66s"><svg viewBox="0 0 64 44" aria-hidden="true"><rect x="4" y="6" width="56" height="34" rx="6" fill="#fff" stroke="#ddd"/><g fill="#8fae5c"><circle cx="22" cy="21" r="2.6"/><circle cx="30" cy="26" r="2.6"/><circle cx="38" cy="20" r="2.6"/><circle cx="44" cy="26" r="2.6"/></g></svg><b>綠豆</b></div>
 </div>
-<div class="visit"><div class="wrap" style="padding-top:70px;padding-bottom:70px">
-<h2 class="rv">在泰順街巷子裡</h2><p class="rv">台北市大安區泰順街 38 巷 38 號<br>電話 <a href="tel:0900751510">0900-751-510</a><br>營業時間待店家確認・可內用，沒有低消</p>
-<a class="btn" href="tel:0900751510">打電話</a><a class="btn o" href="https://www.google.com/maps/search/?api=1&query=%E6%B3%B0%E9%A0%86%E8%A3%BD%E5%86%B0%E6%89%80">在 Google 地圖開啟</a></div></div>
-<footer>這是為泰順製冰所準備的網站提案範例，尚未經店家確認或授權。插畫為示意，內容整理自公開評論，品項、價格與營業時間以店家提供為準。</footer>
+</div>
+<p class="small rv" style="margin-top:12px">配料依季節和當天備料，以店內為準。</p>
+</div></section>
+
+<!-- 來店 -->
+<section class="visit" id="visit"><div class="wrap vgrid">
+<div>
+<p class="eyebrow rv">Visit</p>
+<h2 class="rv">在泰順街 38 巷</h2>
+<dl class="rv">
+ <dt>地址</dt><dd>台北市大安區泰順街 38 巷 38 號<br><small>龍泉街旁的巷子，師大夜市附近</small></dd>
+ <dt>電話</dt><dd><a href="tel:0900751510">0900-751-510</a></dd>
+ <dt>時間</dt><dd>13:00 開門，晚上約 23:00 打烊<br><small>依 Google 地圖資料，公休日以店家 IG 公告為準</small></dd>
+ <dt>店裡</dt><dd>可以內用，沒有低消；也能外帶</dd>
+ <dt>IG</dt><dd>tai.ice38</dd>
+</dl>
+<a class="btn" href="tel:0900751510">打電話</a><a class="btn o" href="https://www.google.com/maps/search/?api=1&query=%E6%B3%B0%E9%A0%86%E8%A3%BD%E5%86%B0%E6%89%80">在 Google 地圖開啟</a>
+</div>
+<div class="mapcard rv">
+<svg viewBox="0 0 360 280" role="img" aria-label="店家位置示意圖：泰順街 38 巷，靠近龍泉街與師大路，北邊是和平東路與臺灣師大">
+ <rect width="360" height="280" rx="6" fill="#efe9dc"/>
+ <rect x="0" y="0" width="360" height="46" fill="#e2dccd"/>
+ <path d="M0 52H360" stroke="#fff" stroke-width="16"/>
+ <text x="300" y="56" font-size="11" fill="#6d6157" text-anchor="middle">和平東路</text>
+ <text x="90" y="30" font-size="12" fill="#6d6157" text-anchor="middle">臺灣師大</text>
+ <path d="M70 52V280" stroke="#fff" stroke-width="12"/>
+ <text x="70" y="268" font-size="11" fill="#6d6157" text-anchor="middle" transform="rotate(-90 70 268)" dy="4">師大路</text>
+ <path d="M168 52V280" stroke="#fff" stroke-width="10"/>
+ <text x="158" y="250" font-size="11" fill="#6d6157" text-anchor="end">龍泉街</text>
+ <path d="M290 52V280" stroke="#fff" stroke-width="10"/>
+ <text x="300" y="250" font-size="11" fill="#6d6157">泰順街</text>
+ <path d="M168 150H290" stroke="#fff" stroke-width="8"/>
+ <text x="246" y="140" font-size="10.5" fill="#6d6157" text-anchor="middle">泰順街 38 巷</text>
+ <path d="M70 120H168" stroke="#fff" stroke-width="6" stroke-dasharray="1 0"/>
+ <g fill="#c41f2a" opacity=".16"><rect x="76" y="64" width="86" height="104" rx="6"/></g>
+ <text x="119" y="96" font-size="11" fill="#9a2a24" text-anchor="middle">師大夜市</text>
+ <text x="119" y="111" font-size="10" fill="#9a2a24" text-anchor="middle">一帶</text>
+ <g transform="translate(196 150)"><path d="M0 0c-9-12-14-20-14-27a14 14 0 1 1 28 0c0 7-5 15-14 27z" fill="#c41f2a"/><circle cy="-27" r="5" fill="#fff"/></g>
+ <text x="196" y="180" font-size="13" font-weight="700" fill="#26211e" text-anchor="middle">泰順製冰所</text>
+</svg>
+<p>示意圖，非實際比例。</p>
+</div>
+</div></section>
+
+<footer>這是為泰順製冰所準備的網站提案範例，尚未經店家確認或授權。<br>插畫與標誌為示意，品項、價格與營業時間整理自店門口照片、Google 地圖與公開評論，以店家提供為準。</footer>
+
 <script>{
 const rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.2});
-document.querySelectorAll('.rv').forEach(el=>io.observe(el));
-const b=document.getElementById('build'),L=[...document.querySelectorAll('.layer')],P=[...document.querySelectorAll('#steps p')],cloth=document.getElementById('cloth');
+document.querySelectorAll('.rv,#case').forEach(el=>io.observe(el));
+const mio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('go');mio.unobserve(e.target)}}),{threshold:.35});
+mio.observe(document.getElementById('mochi'));
+
+/* 布簾隨捲動速度被風吹動 */
+const nr=document.getElementById('noren');let lastY=scrollY,w=0,raf=0;
+function wind(){const v=scrollY-lastY;lastY=scrollY;w+=(Math.max(-14,Math.min(14,v*.35))-w)*.25;nr.style.setProperty('--w',w.toFixed(2)+'deg');
+ if(Math.abs(w)>.05){raf=requestAnimationFrame(wind)}else{w=0;nr.style.setProperty('--w','0deg');raf=0}}
+if(!rm)addEventListener('scroll',()=>{if(!raf)raf=requestAnimationFrame(wind)},{passive:true});
+
+/* 門簾菜單 tabs */
+const tabs=[...document.querySelectorAll('[role=tab]')];
+function sel(t,focus){tabs.forEach(x=>{const on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;document.getElementById(x.getAttribute('aria-controls')).hidden=!on});if(focus)t.focus()}
+tabs.forEach((t,i)=>{t.addEventListener('click',()=>sel(t));t.addEventListener('keydown',e=>{let j=null;if(e.key==='ArrowRight')j=(i+1)%tabs.length;if(e.key==='ArrowLeft')j=(i-1+tabs.length)%tabs.length;if(e.key==='Home')j=0;if(e.key==='End')j=tabs.length-1;if(j!==null){e.preventDefault();sel(tabs[j],true)}})});
+
+/* 加料動畫（保留） */
+const b=document.getElementById('build'),L=[...document.querySelectorAll('.layer')],P=[...document.querySelectorAll('#steps p[data-i]')];
 function f(){const r=b.getBoundingClientRect();const k=rm?1:Math.max(0,Math.min(1,-r.top/(b.offsetHeight-innerHeight)));const n=rm?5:Math.floor(k*5.99);
-L.forEach((l,i)=>l.classList.toggle('on',i<n||(i===0&&k>0)));P.forEach((p,i)=>p.classList.toggle('on',i<Math.max(1,n)));
-if(!rm){const s=Math.min(1,scrollY/innerHeight);cloth.style.transform='rotate('+(Math.sin(scrollY/90)*1.2*(1-s))+'deg) scaleY('+(1-s*.08)+')'}}
-addEventListener('scroll',()=>requestAnimationFrame(f),{passive:true});f();
+ L.forEach((l,i)=>l.classList.toggle('on',i<n||(i===0&&k>0)));P.forEach((p,i)=>p.classList.toggle('on',i<Math.max(1,n)))}
+addEventListener('scroll',()=>requestAnimationFrame(f),{passive:true});addEventListener('resize',f);f();
+
+/* 無糖豆漿（保留） */
 const liq=document.getElementById('liquid'),note=document.getElementById('note');
 document.querySelectorAll('.toggle button').forEach(bt=>bt.addEventListener('click',()=>{document.querySelectorAll('.toggle button').forEach(x=>x.setAttribute('aria-pressed',x===bt));liq.setAttribute('fill',bt.dataset.c);note.textContent=bt.textContent.includes('豆漿')?'換成無糖豆漿，甜味只剩配料本身。':'現在是糖水，傳統的甜。'}));
 }</script></body></html>
