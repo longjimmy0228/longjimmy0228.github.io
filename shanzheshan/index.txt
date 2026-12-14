@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>山摺山甜點坊｜393 Patisserie Bakehouse・公館</title>
+<meta name="description" content="山摺山甜點坊，台大對面羅斯福路三段的千層酥與可頌小店。山型千層、小花千層蛋塔、可頌與整模蛋糕。">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@500;700;900&family=Noto+Sans+TC:wght@400;500;700&family=Cormorant+Garamond:ital,wght@1,500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--pis:#4a6528;--pis2:#a9c46c;--pis3:#e8efd6;--berry:#c8263a;--berry2:#f6d3d6;--gold:#c48a32;--gold2:#f3e3c4;--cream:#fffaf1;--ink:#22261a;--mut:#62674f;--line:#e5dcc8}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.85 "Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+svg{display:block}
+h1,h2,h3{font-family:"Noto Serif TC",serif;font-weight:900;letter-spacing:.02em}
+.en{font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:500;letter-spacing:.04em}
+.tag{display:inline-block;vertical-align:middle;margin-left:10px;background:rgba(0,0,0,.35);color:#fff;font:500 11px/1 "Noto Sans TC",sans-serif;letter-spacing:0;padding:5px 9px;border-radius:99px}
+nav.solid .tag{background:var(--ink)}
+nav{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:14px clamp(16px,4vw,48px);transition:background .4s,box-shadow .4s,color .4s;color:#fff}
+nav.solid{background:rgba(255,250,241,.95);color:var(--ink);box-shadow:0 1px 0 var(--line)}
+nav b{font-family:"Noto Serif TC",serif;font-size:20px;letter-spacing:.1em}
+nav ul{display:flex;gap:clamp(12px,2.4vw,28px);list-style:none;margin:0;padding:0;font-size:15px}
+nav a{text-decoration:none}
+@media(max-width:640px){nav ul li:not(:last-child){display:none}}
+.hero{position:relative;min-height:100vh;background:linear-gradient(180deg,#3d5620 0%,var(--pis) 55%,#5d7a33 100%);color:#fff;overflow:hidden;display:flex;flex-direction:column;justify-content:center;padding:110px clamp(16px,6vw,80px) calc(clamp(180px,32vw,360px) + 20px)}
+.hero .copy{position:relative;z-index:2;max-width:640px}
+.hero .en{font-size:clamp(18px,2.4vw,24px);opacity:.85;margin:0}
+.hero h1{font-size:clamp(68px,13vw,170px);line-height:.92;margin:.08em 0 .18em}
+.hero p{font-size:clamp(16px,2vw,19px);max-width:26em;margin:0 0 30px;opacity:.94}
+.cta{display:inline-flex;align-items:center;gap:8px;background:#fff;color:var(--pis);font-weight:700;padding:13px 26px;border-radius:99px;text-decoration:none;margin:0 10px 12px 0;transition:transform .2s}
+.cta:hover{transform:translateY(-2px)}
+.cta.ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.7)}
+.ranges{position:absolute;left:0;right:0;bottom:-2px;height:clamp(180px,32vw,360px)}
+.ranges svg{position:absolute;bottom:0;left:0;width:100%;height:100%}
+.scrollhint{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);z-index:3;font-size:13px;color:var(--pis);letter-spacing:.2em;animation:bob 2s ease-in-out infinite}
+@keyframes bob{50%{transform:translate(-50%,6px)}}
+section{padding:clamp(80px,12vw,140px) clamp(16px,6vw,80px)}
+.wrap{max-width:1180px;margin:auto}
+.eyebrow{display:block;font-size:13px;letter-spacing:.3em;color:var(--gold);font-weight:700;margin-bottom:10px}
+h2{font-size:clamp(34px,5.2vw,60px);line-height:1.15;margin:0 0 22px}
+.lead{font-size:clamp(16px,1.9vw,19px);color:var(--mut);max-width:34em}
+.shapes{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:28px;margin-top:50px}
+.shape{background:#fff;border:1px solid var(--line);border-radius:22px;padding:28px}
+.shape svg{width:100%;max-width:280px;height:170px;margin:0 auto 10px}
+.shape h3{margin:0 0 6px;font-size:24px}
+.shape p{margin:0;color:var(--mut)}
+.build{background:var(--pis3);padding:0}
+.buildwrap{height:330vh;position:relative}
+.stage{position:sticky;top:0;height:100vh;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,60px);align-items:center;max-width:1180px;margin:auto;padding:70px clamp(16px,6vw,80px) 20px}
+.stage svg{width:100%;max-width:520px;justify-self:center;overflow:visible}
+.ly{transition:transform .7s cubic-bezier(.2,1.25,.4,1),opacity .45s}
+.ly.off{transform:translateY(-50px);opacity:0}
+.bar{height:4px;background:rgba(74,101,40,.15);border-radius:4px;margin:20px 0 18px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--berry);border-radius:4px}
+.steps{list-style:none;margin:0;padding:0}
+.steps li{display:flex;gap:14px;align-items:baseline;padding:7px 0;opacity:.3;transition:opacity .4s,transform .4s;transform:translateX(-6px)}
+.steps li.on{opacity:1;transform:none}
+.steps li span{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:22px;color:var(--gold);width:1.6em;flex:none}
+.steps li b{font-size:17px}
+.steps li small{display:block;color:var(--mut);font-size:14px;font-weight:400}
+.note{font-size:13px;color:var(--mut);margin-top:16px}
+.matcha{background:#2f4219;color:#f1f4e6}
+.matcha .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,5vw,70px);align-items:center}
+.matcha .lead{color:#cdd8b4}
+.matcha .eyebrow{color:var(--pis2)}
+.brands{display:flex;gap:14px;flex-wrap:wrap;margin-top:24px}
+.brands div{border:1px solid rgba(255,255,255,.25);border-radius:14px;padding:14px 18px}
+.brands b{display:block;font-family:"Noto Serif TC",serif;font-size:20px}
+.brands small{color:#b9c79c}
+.whisk{width:100%;max-width:380px;justify-self:center}
+.leaf{transform-box:fill-box;transform-origin:center;animation:sway 6s ease-in-out infinite}
+@keyframes sway{50%{transform:rotate(6deg) translateY(-6px)}}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:34px 0 28px}
+.tabs button{font:inherit;font-weight:700;border:1.5px solid var(--pis);background:transparent;color:var(--pis);padding:9px 20px;border-radius:99px;cursor:pointer;transition:background .25s,color .25s}
+.tabs button[aria-selected=true]{background:var(--pis);color:#fff}
+.panel{display:none;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+.panel.show{display:grid;animation:fade .5s}
+@keyframes fade{from{opacity:0;transform:translateY(12px)}}
+.item{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px 20px 18px;display:flex;flex-direction:column;gap:4px;transition:transform .25s,box-shadow .25s}
+.item:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(60,50,20,.08)}
+.item h3{margin:0;font-size:19px;font-family:"Noto Sans TC",sans-serif;font-weight:700}
+.item p{margin:0;color:var(--mut);font-size:14.5px;line-height:1.7}
+.pill{align-self:flex-start;font-size:12px;font-weight:700;padding:2px 10px;border-radius:99px;margin-bottom:6px}
+.p-keep{background:var(--pis3);color:var(--pis)}.p-season{background:var(--berry2);color:var(--berry)}.p-gold{background:var(--gold2);color:#8a5a14}
+.dot{width:34px;height:34px;border-radius:50%;margin-bottom:8px}
+.cake{background:var(--berry);color:#fff}
+.cake .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,5vw,70px);align-items:center}
+.cake .lead{color:#ffe3e6}
+.cake .eyebrow{color:#ffd0d6}
+.sizes{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:26px}
+.sizes div{background:rgba(255,255,255,.12);border-radius:16px;padding:18px}
+.sizes b{font-family:"Noto Serif TC",serif;font-size:30px;display:block;line-height:1.2}
+.cake svg{max-width:360px;width:100%;justify-self:center}
+.candle{transform-box:fill-box;transform-origin:bottom center;animation:flick 1.4s ease-in-out infinite}
+@keyframes flick{50%{transform:scaleY(.82)}}
+.voices{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:40px}
+.voice{border-left:3px solid var(--gold);padding:4px 0 4px 18px}
+.voice h3{margin:0 0 4px;font-size:20px}
+.voice p{margin:0;color:var(--mut)}
+.tip{margin-top:44px;background:var(--gold2);border-radius:20px;padding:24px 26px;display:flex;gap:18px;align-items:center}
+.tip svg{flex:none;width:56px;height:56px}
+.tip p{margin:0}
+.visit{background:#fff;border-top:1px solid var(--line)}
+.visit .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(30px,5vw,60px)}
+dl{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:14px 10px;margin:0;font-size:17px}
+dt{color:var(--mut)}dd{margin:0}
+.week{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin-top:8px;max-width:360px}
+.week span{text-align:center;font-size:13px;padding:8px 0;border-radius:10px;background:var(--pis3);color:var(--pis);font-weight:700}
+.week span.off{background:#eee;color:#999;text-decoration:line-through}
+.btns{margin-top:30px}
+.btn{display:inline-block;margin:0 10px 12px 0;background:var(--pis);color:#fff;padding:13px 26px;border-radius:99px;text-decoration:none;font-weight:700}
+.btn.o{background:none;color:var(--pis);border:1.5px solid var(--pis)}
+.mapcard{background:var(--pis3);border-radius:22px;padding:24px}
+.mapcard svg{width:100%;height:auto}
+footer{text-align:center;padding:40px 16px 80px;color:var(--mut);font-size:13.5px;background:#fff}
+.rv{opacity:0;transform:translateY(34px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+.rv.d1{transition-delay:.1s}.rv.d2{transition-delay:.2s}.rv.d3{transition-delay:.3s}
+@media(max-width:820px){.stage,.matcha .wrap,.cake .wrap,.visit .wrap{grid-template-columns:minmax(0,1fr)}.stage{align-content:center;gap:6px;padding-top:74px;padding-bottom:12px}.stage svg{max-width:190px;max-height:30vh}.stage .eyebrow,.stage .lead,.stage .note{display:none}.stage h2{font-size:24px}.bar{margin:8px 0 10px}.steps{display:grid;grid-template-columns:1fr 1fr;column-gap:12px}.steps li{padding:3px 0;gap:8px}.steps li span{font-size:17px;width:1.4em}.steps li small{display:none}.steps li b{font-size:14px;line-height:1.5}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}.ly.off{transform:none;opacity:1}.buildwrap{height:auto}.stage{position:static;height:auto}.steps li{opacity:1;transform:none}.leaf,.candle,.scrollhint,.panel.show{animation:none}}
+</style></head><body>
+
+<nav id="nav"><div><b>山摺山</b><span class="tag">提案範例網站</span></div><ul><li><a href="#layers">千層</a></li><li><a href="#menu">品項</a></li><li><a href="#cake">整模蛋糕</a></li><li><a href="#visit">來店</a></li></ul></nav>
+
+<header class="hero">
+<div class="copy">
+<p class="en rv">393 Patisserie Bakehouse</p>
+<h1 class="rv d1">山摺山</h1>
+<p class="rv d2">一層一層反覆摺起的酥皮，疊成一座小山。<br>台大對面、羅斯福路三段上的千層酥與可頌小店。</p>
+<a class="cta rv d3" href="#menu">看櫃子裡有什麼</a><a class="cta ghost rv d3" href="#visit">怎麼去</a>
+</div>
+<div class="ranges" aria-hidden="true">
+<svg viewBox="0 0 1200 360" preserveAspectRatio="none"><path class="r1" data-speed="0.25" d="M0 360L0 210 140 120 250 190 400 70 560 200 680 130 820 220 980 90 1110 170 1200 130 1200 360z" fill="#6f8c3e" opacity=".55"/></svg>
+<svg viewBox="0 0 1200 360" preserveAspectRatio="none"><g class="r1" data-speed="0.12"><path d="M0 360L0 260 200 160 330 230 520 110 700 250 860 170 1040 250 1200 190 1200 360z" fill="#a9c46c"/><path d="M492 132l28-22 30 26-16-4-14 10-14-8z" fill="#fff"/></g></svg>
+<svg viewBox="0 0 1200 360" preserveAspectRatio="none"><path d="M0 360L0 310 300 280 600 300 900 270 1200 300 1200 360z" fill="#fffaf1"/></svg>
+</div>
+<span class="scrollhint">往下滑</span>
+</header>
+
+<section>
+<div class="wrap">
+<span class="eyebrow rv">THREE SHAPES</span>
+<h2 class="rv">先從可頌開始，<br>後來把千層疊成了山</h2>
+<p class="lead rv">店裡最早賣的是三角形的可頌，後來才推出千層酥。千層有兩種樣子：長條的，和像富士山一樣尖尖的山型，放在玻璃櫃裡特別顯眼。</p>
+<div class="shapes">
+<div class="shape rv">
+<svg viewBox="0 0 280 170" aria-label="山型千層示意插畫"><path d="M40 150L140 30 240 150z" fill="#c48a32"/><path d="M60 126h160M80 102h120M100 78h80" stroke="#fff4dc" stroke-width="9"/><path d="M118 56l22-26 22 26-11-4-11 7-11-6z" fill="#fff"/><circle cx="140" cy="24" r="9" fill="#c8263a"/><path d="M30 152h220" stroke="#e5dcc8" stroke-width="3"/></svg>
+<h3>山型千層</h3><p>立起來的三角形，頂端堆上香緹和水果，就是店名裡那座「山」。</p></div>
+<div class="shape rv d1">
+<svg viewBox="0 0 280 170" aria-label="長型千層示意插畫"><rect x="40" y="108" width="200" height="22" rx="5" fill="#c48a32"/><rect x="44" y="86" width="192" height="22" rx="8" fill="#fff4dc"/><rect x="40" y="64" width="200" height="22" rx="5" fill="#c48a32"/><path d="M52 64q12-22 24 0q12-22 24 0q12-22 24 0q12-22 24 0q12-22 24 0q12-22 24 0q12-22 24 0q12-22 24 0" fill="#fff"/><path d="M30 132h220" stroke="#e5dcc8" stroke-width="3"/></svg>
+<h3>長型千層</h3><p>一層派皮、一層餡，切面看得到一條一條的層次。</p></div>
+<div class="shape rv d2">
+<svg viewBox="0 0 280 170" aria-label="小花千層蛋塔示意插畫"><g transform="translate(140 92)"><g fill="#c48a32"><ellipse rx="22" ry="46"/><ellipse rx="22" ry="46" transform="rotate(45)"/><ellipse rx="22" ry="46" transform="rotate(90)"/><ellipse rx="22" ry="46" transform="rotate(135)"/></g><circle r="34" fill="#f6c95e"/><circle r="34" fill="none" stroke="#e0a83a" stroke-width="4"/><circle cx="-8" cy="-8" r="6" fill="#fff" opacity=".5"/></g></svg>
+<h3>小花千層蛋塔</h3><p>千層酥皮做成小花的形狀，裡面是蛋奶餡，原味之外還有好幾種口味。</p></div>
+</div>
+</div>
+</section>
+
+<section class="build" id="layers">
+<div class="buildwrap" id="bw"><div class="stage">
+<svg viewBox="0 0 320 320" aria-label="草莓開心小屋山型千層隨捲動一層層疊起的示意插畫">
+<defs><clipPath id="mt"><path d="M30 290L160 40 290 290z"/></clipPath></defs>
+<path d="M20 296h280" stroke="#b9c79c" stroke-width="4" stroke-linecap="round"/>
+<g clip-path="url(#mt)">
+<g class="ly"><rect x="0" y="262" width="320" height="28" fill="#c48a32"/><path d="M0 270h320M0 280h320" stroke="#a86f1f" stroke-width="2.5"/></g>
+<g class="ly"><rect x="0" y="228" width="320" height="34" fill="#a9c46c"/><g fill="#4a6528"><circle cx="110" cy="244" r="3.5"/><circle cx="160" cy="250" r="3.5"/><circle cx="205" cy="242" r="3.5"/></g></g>
+<g class="ly"><rect x="0" y="202" width="320" height="26" fill="#c48a32"/><path d="M0 210h320M0 220h320" stroke="#a86f1f" stroke-width="2.5"/></g>
+<g class="ly"><rect x="0" y="172" width="320" height="30" fill="#6f8c3e"/><path d="M0 186h320" stroke="#4a6528" stroke-width="3"/></g>
+<g class="ly"><rect x="0" y="148" width="320" height="24" fill="#c48a32"/><path d="M0 156h320M0 164h320" stroke="#a86f1f" stroke-width="2.5"/></g>
+<g class="ly"><rect x="0" y="116" width="320" height="32" fill="#fff1e8"/><g fill="#c8263a"><circle cx="140" cy="130" r="5"/><circle cx="175" cy="136" r="5"/><circle cx="158" cy="124" r="4"/></g></g>
+<g class="ly"><rect x="0" y="96" width="320" height="20" fill="#c8263a" opacity=".85"/><path d="M120 104q10-6 20 0t20 0 20 0" stroke="#7c1422" stroke-width="2" fill="none"/></g>
+<g class="ly"><rect x="0" y="40" width="320" height="56" fill="#ffffff"/><path d="M100 96q20-14 40 0q20-14 40 0q20-14 40 0" fill="none" stroke="#efe6d6" stroke-width="3"/></g>
+</g>
+<g class="ly"><path d="M145 52q15-34 30 0q-15 22-30 0z" fill="#c8263a"/><path d="M152 30l8-12 8 12-8-3z" fill="#4a6528"/><g fill="#ffe08a"><circle cx="156" cy="44" r="1.6"/><circle cx="164" cy="44" r="1.6"/><circle cx="160" cy="52" r="1.6"/></g></g>
+</svg>
+<div>
+<span class="eyebrow">LAYER BY LAYER</span>
+<h2 style="margin-bottom:6px">一座山，是這樣疊起來的</h2>
+<p class="lead" style="margin:0">以冬季的「草莓開心小屋」為例，往下滑，看它從底層一路疊到山頂。</p>
+<div class="bar"><i id="barfill"></i></div>
+<ol class="steps" id="steps">
+<li><span>01</span><b>反折千層派皮<small>奶油包在麵團外反覆摺疊，烤到金黃</small></b></li>
+<li><span>02</span><b>開心果奶餡<small>開心果香氣最直接的一層</small></b></li>
+<li><span>03</span><b>再一層派皮<small>每一口都有酥脆的聲音</small></b></li>
+<li><span>04</span><b>開心果生巧克力與果仁糖<small>濃一點、香一點的開心果</small></b></li>
+<li><span>05</span><b>派皮<small>第三層酥皮</small></b></li>
+<li><span>06</span><b>草莓乳酪餡<small>帶一點酸，平衡開心果的濃</small></b></li>
+<li><span>07</span><b>草莓紫蘇果醬<small>紫蘇讓草莓的味道更亮</small></b></li>
+<li><span>08</span><b>香緹鮮奶油與草莓<small>堆成山頂，最後放上一顆草莓</small></b></li>
+</ol>
+<p class="note">層次依公開食記描述整理成示意，季節品項的內容以店家實際製作為準。</p>
+</div>
+</div></div>
+</section>
+
+<section class="matcha">
+<div class="wrap">
+<div>
+<span class="eyebrow rv">MATCHA</span>
+<h2 class="rv">抹茶控，<br>這一塊是給你的</h2>
+<p class="lead rv">濃抹茶小山園千層用了兩家日本老字號的抹茶。抹茶香緹比較輕，抹茶卡士達和抹茶生巧克力比較濃，再加上杏仁抹茶巧克力脆片，一口吃下去是好幾種深淺不同的綠。</p>
+<div class="brands rv d1"><div><b>丸久小山園</b><small>京都宇治</small></div><div><b>利休</b><small>日本抹茶</small></div></div>
+</div>
+<svg class="whisk rv" viewBox="0 0 300 300" aria-hidden="true"><circle cx="150" cy="170" r="110" fill="#3c5422"/><ellipse cx="150" cy="150" rx="96" ry="34" fill="#7fa043"/><ellipse cx="150" cy="148" rx="80" ry="24" fill="#a9c46c"/><g fill="#d8e6b2" opacity=".8"><circle cx="120" cy="146" r="4"/><circle cx="160" cy="142" r="3"/><circle cx="185" cy="150" r="5"/><circle cx="140" cy="155" r="3"/></g><g class="leaf"><path d="M210 60q50 0 40 50q-50 0-40-50z" fill="#a9c46c"/><path d="M212 62l36 46" stroke="#4a6528" stroke-width="2"/></g><g class="leaf" style="animation-delay:-3s"><path d="M60 70q-40 10-20 50q40-10 20-50z" fill="#7fa043"/><path d="M58 72l-16 46" stroke="#2f4219" stroke-width="2"/></g></svg>
+</div>
+</section>
+
+<section id="menu">
+<div class="wrap">
+<span class="eyebrow rv">MENU</span>
+<h2 class="rv">櫃子裡有什麼</h2>
+<p class="lead rv">常態口味一直都有，季節口味會跟著水果輪替。價格與當天品項以店內為準。</p>
+<div class="tabs" role="tablist">
+<button role="tab" aria-selected="true" aria-controls="p1" data-p="p1">千層</button>
+<button role="tab" aria-selected="false" aria-controls="p2" data-p="p2">可頌</button>
+<button role="tab" aria-selected="false" aria-controls="p3" data-p="p3">蛋塔</button>
+<button role="tab" aria-selected="false" aria-controls="p4" data-p="p4">飲品</button>
+</div>
+<div class="panel show" id="p1" role="tabpanel">
+<div class="item"><span class="pill p-keep">常態</span><div class="dot" style="background:#fff1d9;border:2px solid #e8d6b0"></div><h3>北海道純生乳千層</h3><p>鮮奶油、香草卡士達、焦糖和杏仁餅乾一層層疊起，最單純，也最能吃出派皮。</p></div>
+<div class="item"><span class="pill p-keep">常態</span><div class="dot" style="background:#f3e27a"></div><h3>柚子檸檬千層</h3><p>柚子和檸檬的酸香，吃完嘴裡是清爽的。</p></div>
+<div class="item"><span class="pill p-keep">常態</span><div class="dot" style="background:#7fa043"></div><h3>濃抹茶小山園千層</h3><p>抹茶香緹、抹茶卡士達、抹茶生巧克力，好幾種濃淡的抹茶。</p></div>
+<div class="item"><span class="pill p-season">冬季</span><div class="dot" style="background:linear-gradient(90deg,#c8263a 50%,#a9c46c 50%)"></div><h3>草莓開心小屋</h3><p>紅色草莓配綠色開心果，像一間小小的薑餅屋。</p></div>
+<div class="item"><span class="pill p-season">季節</span><div class="dot" style="background:linear-gradient(90deg,#c8263a 50%,#7fa043 50%)"></div><h3>草莓抹茶千層</h3><p>草莓的酸甜在前，抹茶在後面撐住整個味道。</p></div>
+<div class="item"><span class="pill p-season">輪替</span><div class="dot" style="background:#8c6b4a"></div><h3>伯爵開心果、提拉米蘇、榛果巧克力</h3><p>其他會輪流出現的口味，來之前可以先問問今天有哪些。</p></div>
+</div>
+<div class="panel" id="p2" role="tabpanel">
+<div class="item"><span class="pill p-gold">店的起點</span><div class="dot" style="background:#c48a32"></div><h3>楓糖原味可頌</h3><p>店裡最早開始賣的東西，三角形、層次分明。</p></div>
+<div class="item"><span class="pill p-gold">可頌</span><div class="dot" style="background:#e8c27a"></div><h3>法式吐司可頌</h3><p>可頌剖半抹上餡料再疊回去，是這裡的做法。</p></div>
+<div class="item"><span class="pill p-gold">可頌</span><div class="dot" style="background:#d9586b"></div><h3>覆盆子杏仁可頌</h3><p>酸甜的覆盆子配杏仁香。</p></div>
+<div class="item"><span class="pill p-gold">可頌</span><div class="dot" style="background:#a9c46c"></div><h3>開心果可頌</h3><p>開心果控的另一個選擇。</p></div>
+<div class="item"><span class="pill p-gold">可頌</span><div class="dot" style="background:#8a5a2a"></div><h3>肉桂核桃可頌</h3><p>肉桂和核桃，冬天特別對味。</p></div>
+<div class="item"><span class="pill p-season">季節</span><div class="dot" style="background:#f6d3d6;border:2px solid #c8263a"></div><h3>草莓鮮奶油可頌</h3><p>草莓季才有。</p></div>
+</div>
+<div class="panel" id="p3" role="tabpanel">
+<div class="item"><span class="pill p-gold">招牌</span><div class="dot" style="background:#f6c95e"></div><h3>小花千層蛋塔（原味）</h3><p>千層酥皮做成小花，咬下去外酥內滑。</p></div>
+<div class="item"><span class="pill p-gold">蛋塔</span><div class="dot" style="background:#e9c98f"></div><h3>巴斯克乳酪、伯爵乳酪</h3><p>乳酪系的兩種口味。</p></div>
+<div class="item"><span class="pill p-gold">蛋塔</span><div class="dot" style="background:#b7865a"></div><h3>奶茶、桂圓核桃</h3><p>台味一點的組合。</p></div>
+<div class="item"><span class="pill p-gold">蛋塔</span><div class="dot" style="background:#5e3a22"></div><h3>巧克力餅乾、杜拜開心果、開心果麻糬乳酪</h3><p>口感更多層次的幾款。</p></div>
+</div>
+<div class="panel" id="p4" role="tabpanel">
+<div class="item"><span class="pill p-keep">咖啡</span><div class="dot" style="background:#b68a5e"></div><h3>咖啡</h3><p>配一塊千層剛好。</p></div>
+<div class="item"><span class="pill p-keep">茶</span><div class="dot" style="background:#7fa043"></div><h3>抹茶拿鐵、紅茶拿鐵</h3><p>不喝咖啡的人也有得選。</p></div>
+<div class="item"><span class="pill p-keep">無咖啡因</span><div class="dot" style="background:#f3e27a"></div><h3>洋甘菊茶</h3><p>晚一點來也不怕睡不著。</p></div>
+<div class="item"><span class="pill p-keep">氣泡</span><div class="dot" style="background:#cfe7f0"></div><h3>氣泡飲</h3><p>想吃甜又想清爽的時候。</p></div>
+</div>
+</div>
+</section>
+
+<section class="cake" id="cake">
+<div class="wrap">
+<div>
+<span class="eyebrow rv">WHOLE CAKE</span>
+<h2 class="rv">生日、聚會，<br>整模的千層蛋糕</h2>
+<p class="lead rv">純生乳和柚子檸檬兩種口味也有整模的版本，分 4 吋和 6 吋。整模需要提早預訂，訂之前先打電話問。</p>
+<div class="sizes rv d1"><div><b>4 吋</b>小聚會</div><div><b>6 吋</b>人多一點</div></div>
+<a class="cta rv d2" style="margin-top:26px;color:var(--berry)" href="tel:0233653337">打電話預訂</a>
+</div>
+<svg class="rv" viewBox="0 0 300 300" aria-hidden="true"><ellipse cx="150" cy="250" rx="120" ry="18" fill="#a81d2f"/><rect x="50" y="160" width="200" height="86" rx="10" fill="#c48a32"/><path d="M50 184h200M50 208h200M50 230h200" stroke="#fff4dc" stroke-width="10"/><path d="M50 166q16-22 33 0q16-22 33 0q16-22 34 0q16-22 33 0q16-22 33 0q16-22 34 0" fill="#fff"/><g fill="#fff"><circle cx="90" cy="150" r="7"/><circle cx="150" cy="146" r="7"/><circle cx="210" cy="150" r="7"/></g><rect x="146" y="104" width="8" height="40" rx="3" fill="#fff"/><path class="candle" d="M150 78q12 16 0 26q-12-10 0-26z" fill="#ffd66b"/></svg>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+<span class="eyebrow rv">WHAT PEOPLE SAY</span>
+<h2 class="rv">吃過的人怎麼說</h2>
+<p class="lead rv">整理自網路上的評論與食記。</p>
+<div class="voices">
+<div class="voice rv"><h3>派皮很酥</h3><p>反折的派皮層次清楚，咬下去酥脆，跟奶餡一起吃很順。</p></div>
+<div class="voice rv d1"><h3>不會太甜</h3><p>開心果和抹茶都很香，甜度收得剛好。</p></div>
+<div class="voice rv d2"><h3>造型好拍</h3><p>尖尖的山型和紅綠配色，放上桌就想先拍一張。</p></div>
+</div>
+<div class="tip rv">
+<svg viewBox="0 0 56 56" aria-hidden="true"><rect x="6" y="14" width="44" height="32" rx="6" fill="#c48a32"/><rect x="12" y="20" width="32" height="20" rx="3" fill="#fff4dc"/><path d="M18 30q5-8 10 0t10 0" stroke="#c8263a" stroke-width="3" fill="none"/><circle cx="46" cy="10" r="4" fill="#ffd66b"/></svg>
+<p><b>小提醒：</b>可頌買回家隔天再吃的話，放進烤箱回烤一下，外皮會重新變脆。</p>
+</div>
+</div>
+</section>
+
+<section class="visit" id="visit">
+<div class="wrap">
+<div>
+<span class="eyebrow rv">VISIT</span>
+<h2 class="rv">來買一塊</h2>
+<dl class="rv d1">
+<dt>地址</dt><dd>台北市大安區羅斯福路三段 337 號 1 樓<br><small style="color:var(--mut)">台大對面，捷運公館站走路約 5 分鐘</small></dd>
+<dt>電話</dt><dd><a href="tel:0233653337">02-3365-3337</a></dd>
+<dt>時間</dt><dd>週三至週日 12:30 開門，週一、週二公休
+<div class="week" aria-label="每週營業日：週三到週日"><span class="off">一</span><span class="off">二</span><span>三</span><span>四</span><span>五</span><span>六</span><span>日</span></div>
+<small style="color:var(--mut)">打烊時間與臨時公休以店家公告為準</small></dd>
+<dt>店裡</dt><dd>以外帶為主，座位很少，想內用請先問；可以刷卡和行動支付</dd>
+</dl>
+<div class="btns rv d2"><a class="btn" href="tel:0233653337">打電話預訂</a><a class="btn o" href="https://www.google.com/maps/search/?api=1&amp;query=%E5%B1%B1%E6%91%BA%E5%B1%B1%E7%94%9C%E9%BB%9E%E5%9D%8A">在 Google 地圖開啟</a></div>
+</div>
+<div class="mapcard rv">
+<svg viewBox="0 0 360 280" aria-label="店家位置示意圖：羅斯福路三段上，台大正門斜對面，從捷運公館站沿羅斯福路往北走">
+<rect width="360" height="280" rx="14" fill="#e8efd6"/>
+<path d="M205 0H360V252L186 146 176 124z" fill="#cfdcae" stroke="#cfdcae" stroke-width="10" stroke-linejoin="round"/>
+<text x="262" y="66" font-size="13" text-anchor="middle" fill="#4a6528">國立臺灣大學</text>
+<path d="M160 133L360 118" stroke="#fff" stroke-width="8"/>
+<text x="290" y="110" font-size="11" text-anchor="middle" fill="#62674f">椰林大道</text>
+<path d="M190 -10L150 132" stroke="#fff" stroke-width="16"/>
+<text x="148" y="40" font-size="11" text-anchor="end" fill="#62674f">新生南路</text>
+<path d="M-10 0L330 280" stroke="#fff" stroke-width="24"/>
+<text transform="translate(34 40) rotate(39.5)" font-size="11" fill="#62674f">羅斯福路三段</text>
+<path d="M276 248L132 129" stroke="#c48a32" stroke-width="3" stroke-dasharray="5 6" stroke-linecap="round"/>
+<rect x="160" y="122" width="12" height="12" rx="2" fill="#c48a32"/>
+<text x="200" y="150" font-size="11" fill="#8a5a14">台大正門</text>
+<circle cx="282" cy="240" r="11" fill="#4a6528"/><text x="282" y="244" font-size="11" font-weight="700" text-anchor="middle" fill="#fff">M</text>
+<text x="268" y="270" font-size="12" text-anchor="end" fill="#4a6528">捷運公館站</text>
+<text x="212" y="214" font-size="11" text-anchor="middle" fill="#8a5a14">走路約 5 分鐘</text>
+<g transform="translate(124 130)"><path d="M0 0c-14-18-14-34 0-34s14 16 0 34z" fill="#c8263a"/><circle cy="-22" r="5" fill="#fff"/></g>
+<text x="76" y="150" font-size="13" font-weight="700" text-anchor="middle" fill="#22261a">山摺山甜點坊</text>
+<text x="76" y="167" font-size="11" text-anchor="middle" fill="#62674f">臺大名廈大樓 1 樓</text>
+</svg>
+<p class="note" style="margin:8px 0 0">示意圖，非實際比例。</p>
+</div>
+</div>
+</section>
+
+<footer>這是為山摺山甜點坊準備的網站提案範例，尚未經店家確認或授權。<br>品項、價格、營業時間與層次內容整理自公開資料，以店家提供為準；插畫為示意。</footer>
+
+<script>
+(function(){
+var rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.15});
+document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+var nav=document.getElementById('nav'),bw=document.getElementById('bw');
+var ls=[].slice.call(document.querySelectorAll('.ly')),st=[].slice.call(document.querySelectorAll('#steps li')),bar=document.getElementById('barfill');
+var ranges=[].slice.call(document.querySelectorAll('.r1'));
+function f(){
+ nav.classList.toggle('solid',scrollY>innerHeight*.7);
+ if(!rm){ranges.forEach(function(p){p.style.transform='translateY('+(scrollY*parseFloat(p.dataset.speed))+'px)'});}
+ var r=bw.getBoundingClientRect();
+ var t=rm?1:Math.min(1,Math.max(0,-r.top/(r.height-innerHeight)));
+ var n=Math.ceil(t*ls.length*1.04);
+ ls.forEach(function(l,i){l.classList.toggle('off',i>=n)});
+ st.forEach(function(s,i){s.classList.toggle('on',i<Math.min(n,st.length))});
+ bar.style.width=(t*100)+'%';
+}
+var tick=false;
+addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(function(){f();tick=false})}},{passive:true});
+addEventListener('resize',f);f();
+var tabs=[].slice.call(document.querySelectorAll('.tabs button'));
+tabs.forEach(function(b){b.addEventListener('click',function(){
+ tabs.forEach(function(x){x.setAttribute('aria-selected',x===b?'true':'false')});
+ document.querySelectorAll('.panel').forEach(function(p){p.classList.toggle('show',p.id===b.dataset.p)});
+})});
+})();
+</script>
+</body></html>
